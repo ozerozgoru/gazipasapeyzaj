@@ -1,0 +1,95 @@
+{
+  "topic": "Kış Bahçe Bakımı",
+  "pillar": "plant_care",
+  "cover_headline": "*Kış* bahçenizi korumanın 5 yolu",
+  "cover_image_query": "mediterranean garden winter",
+  "slides": [
+    {
+      "title": "Toprak Örtüsü Ekleyin",
+      "text": "Çam iğnesi, çam kabuğu ya da saman gibi organik malzemeler sererek nem kaybını azaltın.",
+      "image_query": "pine mulch"
+    },
+    {
+      "title": "Düşük Su İhtiyacı Bitkiler",
+      "text": "Lavanta, adaçayı ve kekik gibi Akdeniz otları kışta su tasarrufu sağlar.",
+      "image_query": "lavender thyme"
+    },
+    {
+      "title": "Rüzgâr Koruması",
+      "text": "Tuzlu deniz rüzgarından korumak için rüzgâr kesici çit kurun.",
+      "image_query": "windbreak fence"
+    },
+    {
+      "title": "Kış Budaması",
+      "text": "Ölü dalları kesin, yeni sürgünlerin hava almasını sağlayın.",
+      "image_query": "winter pruning"
+    },
+    {
+      "title": "Drenaj Kontrolü",
+      "text": "Su birikmesini önlemek için drenaj çukurları temizleyin.",
+      "image_query": "garden drainage"
+    }
+  ],
+  "caption": "Kışın bahçeniz susuz kalmasın! Toprak örtüsüyle nemi koruyun, su tasarrufu sağlayan Akdeniz otlarını tercih edin. Tuzlu deniz rüzgarına karşı rüzgâr kesiciler kurun ve drenajı temiz tutun. Böylece bitkileriniz sağlıklı kalarak yeni büyüme dönemine hazır olur. Kaydedin, lazım olacak. Siz bahçenizde hangi koruma yöntemini uyguluyorsunuz?",
+  "hashtags": [
+    "#gazipaşa",
+    "#alanya",
+    "#antalya",
+    "#peyzaj",
+    "#bahçe",
+    "#kışbakım",
+    "#mediterranean",
+    "#bitki",
+    "#sulama",
+    "#doğadanilham"
+  ],
+  "story_poll": {
+    "question": "Bu önerilerden hangisi en çok işinize yarar?",
+    "options": [
+      "Toprak örtüsü",
+      "Rüzgâr kesici"
+    ]
+  },
+  "review_notes": [
+    "Slide 1: 'çamur yosunu' ifadesi bölgeye uygun olmadığından 'çam iğnesi, çam kabuğu ya da saman' olarak düzeltildi."
+  ],
+  "reject": false,
+  "format": "reel",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "fietzfotos",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/lemons-fruits-citrus-mediterranean-8594421/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Samsule2",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pine_Bark_Mulch_at_Bakin_Dogo_Market,_Kaduna_North.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Freja",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/balcony-herbs-cicada-garden-397785/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "aXer1",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/cutting-scissors-wood-tool-work-3502660/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Efraimstochter",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/granules-stones-pebbles-pebble-233750/"
+    }
+  ],
+  "final_caption": "Kışın bahçeniz susuz kalmasın! Toprak örtüsüyle nemi koruyun, su tasarrufu sağlayan Akdeniz otlarını tercih edin. Tuzlu deniz rüzgarına karşı rüzgâr kesiciler kurun ve drenajı temiz tutun. Böylece bitkileriniz sağlıklı kalarak yeni büyüme dönemine hazır olur. Kaydedin, lazım olacak. Siz bahçenizde hangi koruma yöntemini uyguluyorsunuz?\n\n🌿 GAZİPAŞA PEYZAJ · Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Bitkisel tasarım · Uygulama · Bakım\n📍 Gazipaşa · Alanya · Antalya\n💬 Projeniz için DM\n\n📷 Görseller temsilidir: Efraimstochter (Pixabay), Freja (Pixabay), Samsule2 (Wikimedia Commons), aXer1 (Pixabay), fietzfotos (Pixabay)\n\n#gazipaşa #alanya #antalya #peyzaj #bahçe #kışbakım #mediterranean #bitki #sulama #doğadanilham",
+  "slot": "19:45",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

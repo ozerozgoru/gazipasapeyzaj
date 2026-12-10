@@ -1,0 +1,126 @@
+{
+  "topic": "Aralık Çim Sulama Tasarrufu",
+  "pillar": "irrigation_lawn",
+  "cover_headline": "*Aralık*’ta çim *sulama* tasarrufu",
+  "cover_image_query": "lawn irrigation",
+  "slides": [
+    {
+      "title": "Yağmur suyu toplama",
+      "text": "Aralık yağmurlarını oluklarla toplayıp çim sulamasında kullanın. Depoyu kapalı tutun.",
+      "image_query": "rainwater harvesting"
+    },
+    {
+      "title": "Erken sabah su ver",
+      "text": "Sulamayı 05:00‑07:00 arası yapın; buharlaşma azalır, kökler suyu daha iyi çeker.",
+      "image_query": "morning irrigation"
+    },
+    {
+      "title": "Damla sulama tercih edin",
+      "text": "Damla sistemle suyu doğrudan kök bölgesine yönlendirerek su tüketimini önemli ölçüde azaltabilirsiniz.",
+      "image_query": "drip irrigation"
+    },
+    {
+      "title": "Çim yüksekliğini artırın",
+      "text": "Kırpmayı 5‑7 cm arasında tutun; uzun çim kökleri derinleşir, suyu daha uzun tutar.",
+      "image_query": "tall lawn mowing"
+    },
+    {
+      "title": "Toprak havalandırması yapın",
+      "text": "Havalandırma iğneleriyle toprağı gevşetin; suyun yayılımı ve kök oksijen alımı artar.",
+      "image_query": "lawn aeration"
+    },
+    {
+      "title": "Su kaçaklarını kontrol edin",
+      "text": "Boru ve sprinkler başlıklarını gözden geçirin; sızıntı %10‑15 su kaybına yol açar.",
+      "image_query": "leaking pipe garden"
+    },
+    {
+      "title": "Doğal malçla örtün",
+      "text": "Çim kenarlarına çam kozalağı veya çam kabuğu gibi doğal malçlar serin; nem buharlaşması azalır.",
+      "image_query": "mulch garden"
+    }
+  ],
+  "caption": "Aralık ayında çimlerinizi yeşil tutmak zor mu? Yağmur suyunu toplayın, damla sulamayla su tüketimini azaltın. Erken sabah sulayın, çim yüksekliğini artırın ve kaçakları kontrol edin. Kaydedin, lazım olacak. Siz hangisini uygulamayı planlıyorsunuz?",
+  "hashtags": [
+    "#gazipaşa",
+    "#alanya",
+    "#antalya",
+    "#peyzaj",
+    "#bahçe",
+    "#çimsulama",
+    "#sutarrufu",
+    "#irrigation",
+    "#lawncare",
+    "#droughtfree",
+    "#wintergarden"
+  ],
+  "story_poll": {
+    "question": "Aralık ayında çim sulama yönteminiz?",
+    "options": [
+      "Yağmur suyu",
+      "Damla sulama"
+    ]
+  },
+  "review_notes": [
+    "%50 tasarruf iddiası çıkarıldı, niteliksel ifade eklendi",
+    "Slide 3 image_query 'drone irrigation' yerine 'drip irrigation' yapıldı",
+    "Doğal malç açıklaması daha yerel malç türleriyle güncellendi"
+  ],
+  "reject": false,
+  "format": "carousel",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "JJ Harrison (https://www.jjharrison.com.au/)\n\n\n\n\n   If you e",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Impact_Sprinkler_Mechanism_2.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Southend-on-Sea Borough Council",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rainwater_harvesting_tank_-_flood_management_water_butt.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "ArtTower",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/forest-trees-sunlight-woods-56930/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Alan.ca",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Drip_emitter.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Shixart1985",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Man_mowing_lawn_in_a_lush_garden.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Lovesgreenlawn",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Lawn_aerator_attachment_on_a_garden_tiller.JPG"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Yuri Samoylov",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2024-12-25_Leaking_pipe_in_Lisi_Park.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Jmalo",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Garden_Mulch.JPG"
+    }
+  ],
+  "final_caption": "Aralık ayında çimlerinizi yeşil tutmak zor mu? Yağmur suyunu toplayın, damla sulamayla su tüketimini azaltın. Erken sabah sulayın, çim yüksekliğini artırın ve kaçakları kontrol edin. Kaydedin, lazım olacak. Siz hangisini uygulamayı planlıyorsunuz?\n\n🌿 GAZİPAŞA PEYZAJ · Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Bitkisel tasarım · Uygulama · Bakım\n📍 Gazipaşa · Alanya · Antalya\n💬 Projeniz için DM\n\n📷 Görseller temsilidir: Alan.ca (Wikimedia Commons), ArtTower (Pixabay), JJ Harrison (https://www.jjharrison.com.au/)\n\n\n\n\n   If you e (Wikimedia Commons), Jmalo (Wikimedia Commons), Lovesgreenlawn (Wikimedia Commons), Shixart1985 (Wikimedia Commons), Southend-on-Sea Borough Council (Wikimedia Commons), Yuri Samoylov (Wikimedia Commons)\n\n#gazipaşa #alanya #antalya #peyzaj #bahçe #çimsulama #sutarrufu #irrigation #lawncare #droughtfree #wintergarden",
+  "slot": "12:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
