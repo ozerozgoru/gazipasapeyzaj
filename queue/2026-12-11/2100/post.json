@@ -1,0 +1,17 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Yeni Yıl İçin Hazır mısınız?",
+    "text": "Kış bahçenizi planlamak için bize DM atın, ücretsiz danışmanlık alın.",
+    "image_query": "winter garden concept",
+    "ai_prompt": "Elegant winter garden with evergreen conifers, low‑level garden lights, subtle snow‑kissed ground, dusk lighting, frontal composition, photorealistic, no people"
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Gazipaşa Peyzaj Hizmetleri"
+}

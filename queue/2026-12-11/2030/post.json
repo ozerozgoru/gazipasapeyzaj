@@ -1,0 +1,139 @@
+{
+  "topic": "Gazipaşa Peyzaj Hizmetleri",
+  "category": "hizmet",
+  "cover_headline": "*Doğadan* ilham, *tasarımla* yaşam",
+  "subtitle": "Kış bahçeleri ve yeni yıl planlaması için hizmetlerimiz",
+  "cover_image_query": "landscape design studio",
+  "cover_ai_prompt": "Photorealistic render of a modern landscape architecture studio interior, wooden desk, rolled plans, natural stone models, Mediterranean color palette, soft natural light from large windows, no people, no logos, high detail, architectural visualization",
+  "slides": [
+    {
+      "title": "Firma Kimliği",
+      "text": "Gazipaşa Peyzaj, Akdeniz iklimine uygun tasarımlar sunar.",
+      "image_query": "Mediterranean garden design",
+      "ai_prompt": "Concept garden on a gentle slope, native rosemary, lavender, oleander, limestone paving, terracotta pots, warm golden light, aerial view, photorealistic landscape render, no people, no text",
+      "scene": "Kamera yavaşça geniş açıdan plan çizimlerine odaklanır, sabit zoom"
+    },
+    {
+      "title": "Kentsel Tasarım",
+      "text": "Şehir alanları için sürdürülebilir peyzaj çözümleri.",
+      "image_query": "urban green space",
+      "ai_prompt": "Urban plaza with corten steel benches, dwarf olive trees, gridded stone pavers, soft evening light, side view, photorealistic, no people, no logos",
+      "scene": "Kamera düşük açıdan yürüyen bir yol boyunca pan yapar"
+    },
+    {
+      "title": "Bitkisel Tasarım",
+      "text": "Yerel türlerle su tasarrufu sağlayan bahçeler.",
+      "image_query": "drought tolerant Mediterranean plants",
+      "ai_prompt": "Close‑up of lavender, rosemary, sage, and stone pine on a sun‑baked terrace, dry soil, bright daylight, macro lens view, photorealistic, no humans",
+      "scene": "Kamera yavaşça bitkilerin üzerine odaklanır, hafif tilt‑up"
+    },
+    {
+      "title": "Uygulama ve Bakım",
+      "text": "Profesyonel ekibimiz, bakım ve hafriyat hizmeti verir.",
+      "image_query": "mini excavator garden work",
+      "ai_prompt": "Mini excavator operating on a garden site, natural stone edging, mulch piles, early morning light, side angle, photorealistic, no people",
+      "scene": "Kamera yan taraftan hareketli çekim, excavator çalışırken"
+    },
+    {
+      "title": "Yeni Yıl Planlaması",
+      "text": "Kış bahçeniz için ısıtmalı tasarım seçenekleri.",
+      "image_query": "winter garden heated",
+      "ai_prompt": "Winter garden with heated stone paving, evergreen shrubs, low‑level garden lights, soft dusk ambience, frontal view, photorealistic, no humans",
+      "scene": "Kamera sabit açı, hafif zoom out"
+    }
+  ],
+  "caption": "Kışın da bahçeniz canlı kalmalı. Gazipaşa Peyzaj, Akdeniz iklimine uygun kentsel tasarım, bitki seçimi, uygulama ve bakım hizmetleri sunar. Isıtmalı kış bahçeleriyle konforu doğayla birleştiriyoruz. Detay için bize ulaşın.",
+  "cta": "Bahçeniz için profesyonel peyzaj çözümleri hakkında bizimle iletişime geçebilirsiniz.",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#PeyzajTasarımı",
+    "#AkdenizPeyzaj",
+    "#BahçeBakımı"
+  ],
+  "summary": "Gazipaşa Peyzaj, kış bahçeleri ve yeni yıl planlaması için tüm hizmetleri sunar.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Kış Bahçesi Bitkisi",
+      "text": "Lavanta (Lavandula angustifolia) kışın yapraklarını korur; hafif sulama yeterlidir.",
+      "image_query": "lavender plant",
+      "ai_prompt": "Close‑up of lavender stems and purple buds, soft winter light, rocky Mediterranean soil, photorealistic macro, no people"
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Tasarım Tercihi",
+      "text": "Kış bahçenizde sıcak zemin mi, yoksa doğal taş mı tercih edersiniz?",
+      "options": [
+        "Sıcak Zemin",
+        "Doğal Taş"
+      ],
+      "image_query": "heated garden vs stone garden",
+      "ai_prompt": "Split screen: left side heated stone paving glowing softly, right side natural limestone tiles, both with evergreen shrubs, winter atmosphere, photorealistic, no text"
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Yeni Yıl İçin Hazır mısınız?",
+      "text": "Kış bahçenizi planlamak için bize DM atın, ücretsiz danışmanlık alın.",
+      "image_query": "winter garden concept",
+      "ai_prompt": "Elegant winter garden with evergreen conifers, low‑level garden lights, subtle snow‑kissed ground, dusk lighting, frontal composition, photorealistic, no people"
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Caption sadeleştirildi ve İngilizce kısım kaldırıldı",
+    "Story 1'de lavanta çiçeklenme bilgisi düzeltildi",
+    "Hashtag sayısı 4 ile sınırlandırıldı"
+  ],
+  "reject": false,
+  "pillar": "hizmet",
+  "plan_source": "takvim",
+  "plan_topic": "Gazipaşa Peyzaj kimdir? Hizmetlerimiz nelerdir?",
+  "credits": [
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    }
+  ],
+  "final_caption": "Kışın da bahçeniz canlı kalmalı. Gazipaşa Peyzaj, Akdeniz iklimine uygun kentsel tasarım, bitki seçimi, uygulama ve bakım hizmetleri sunar. Isıtmalı kış bahçeleriyle konforu doğayla birleştiriyoruz. Detay için bize ulaşın.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller yapay zekâ ile hazırlanmış konsept tasarımlardır, gerçek bir uygulama değildir.\n\n#GazipaşaPeyzaj #PeyzajTasarımı #AkdenizPeyzaj #BahçeBakımı",
+  "kind": "post",
+  "time": "20:30",
+  "slot": "20:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": true
+}

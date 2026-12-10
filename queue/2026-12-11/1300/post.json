@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Tasarım Tercihi",
+    "text": "Kış bahçenizde sıcak zemin mi, yoksa doğal taş mı tercih edersiniz?",
+    "options": [
+      "Sıcak Zemin",
+      "Doğal Taş"
+    ],
+    "image_query": "heated garden vs stone garden",
+    "ai_prompt": "Split screen: left side heated stone paving glowing softly, right side natural limestone tiles, both with evergreen shrubs, winter atmosphere, photorealistic, no text"
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Gazipaşa Peyzaj Hizmetleri"
+}

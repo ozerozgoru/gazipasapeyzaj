@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Kış Bahçesi Bitkisi",
+    "text": "Lavanta (Lavandula angustifolia) kışın yapraklarını korur; hafif sulama yeterlidir.",
+    "image_query": "lavender plant",
+    "ai_prompt": "Close‑up of lavender stems and purple buds, soft winter light, rocky Mediterranean soil, photorealistic macro, no people"
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Gazipaşa Peyzaj Hizmetleri"
+}
