@@ -1,0 +1,91 @@
+# Gazipaşa Peyzaj — Instagram otomasyon ayarları
+brand:
+  name: "GAZİPAŞA PEYZAJ"
+  handle: "@gazipasapeyzaj"
+  logo_text: "GP"
+  slogan: "Doğadan ilham, tasarımla yaşam."
+  # Kurumsal palet
+  background: "#233D30"   # orman yeşili
+  accent: "#879779"       # zeytin yeşili (vurgu kelimeleri, çizgiler)
+  beige: "#E5DDCA"        # doğal bej (logo, rozet, buton)
+  text: "#F5F3EE"         # kırık beyaz
+  dark: "#282828"         # antrasit
+  # Gönderi sonundaki iletişim karesi ve açıklamada görünür. Boş bırakırsan yazılmaz.
+  phone: ""               # ör. "0532 000 00 00"
+  area: "Gazipaşa · Alanya · Antalya"
+  services: "Peyzaj tasarımı · Bitkisel tasarım · Uygulama · Bakım"
+
+language: "tr"
+timezone: "Europe/Istanbul"
+
+# Günlük plan: her slotun bir biçimi var.
+#   carousel -> kaydırmalı gönderi + "Yeni gönderi" hikayesi
+#   reel     -> fotoğraflardan otomatik video (Reels) + videonun kendisi hikaye olarak
+schedule:
+  weekday:
+    - {time: "12:30", format: carousel}
+    - {time: "19:45", format: reel}
+  weekend:
+    - {time: "11:00", format: carousel}
+    - {time: "20:15", format: reel}
+jitter_minutes: 3
+
+# İçerik sütunları (ağırlık = haftalık sıklık oranı)
+pillars:
+  - {id: design_ideas, name: "Bahçe ve villa peyzaj tasarım fikirleri", weight: 6}
+  - {id: plant_spotlight, name: "Bitki tanıtımı (Akdeniz iklimine uygun türler)", weight: 5}
+  - {id: plant_care, name: "Bitki bakım ipuçları", weight: 4}
+  - {id: seasonal, name: "Bu ay bahçede yapılacaklar (Akdeniz iklimi)", weight: 3}
+  - {id: irrigation_lawn, name: "Sulama, çim ve su tasarrufu", weight: 3}
+  - {id: hotel_commercial, name: "Otel, site ve ticari alan peyzajı", weight: 3}
+  - {id: landscape_arch, name: "Peyzaj mimarlığı ilkeleri ve terimleri (mimarlar ve öğrenciler için)", weight: 3}
+  - {id: urban_design, name: "Kentsel tasarım ve yeşil altyapı", weight: 2}
+  - {id: mistakes, name: "Sık yapılan bahçe/peyzaj hataları", weight: 3}
+
+# Öğrenen ağırlıklar: haftalık raporda erişimi + kaydetmesi yüksek sütunlar daha sık seçilir.
+learning:
+  enabled: true
+  min_posts_per_pillar: 3
+  max_boost: 2.0
+  min_factor: 0.5
+
+llm:
+  order: ["groq", "gemini"]
+  gemini_models: ["gemini-flash-lite-latest", "gemini-flash-latest"]
+  groq_model: "openai/gpt-oss-120b"
+  fact_check: true
+  use_web_search: false
+
+images:
+  # Bahçe/bitki fotoğraflarında Pixabay daha iyi sonuç verir; yoksa Wikimedia.
+  order: ["pixabay", "wikimedia"]
+  min_width: 1080
+
+render:
+  width: 1080
+  height: 1350
+  slides_min: 5
+  slides_max: 7
+
+reel:
+  scenes_min: 4
+  scenes_max: 6
+  seconds_per_scene: 3.6
+  fade_seconds: 0.5
+  # music/ klasörüne telifsiz mp3 koyarsan rastgele biri kullanılır;
+  # boşsa sakin, sentezlenmiş bir fon sesi üretilir.
+  music_volume: 0.35
+
+require_approval: false   # tam otomatik
+
+instagram:
+  enabled: true
+  api_host: "https://graph.instagram.com"
+  api_version: "v24.0"
+  post_story: true
+
+storage:
+  provider: "jsdelivr"       # ücretsiz; depo herkese açık olmalı
+  github_repo: "ozerozgoru/gazipasapeyzaj"
+  public_base_url: ""
+  bucket: ""

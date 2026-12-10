@@ -1,0 +1,93 @@
+name: Gazipaşa Peyzaj otomasyonu
+
+# Tüm saatler UTC. Türkiye = UTC+3.
+on:
+  schedule:
+    # Her saat :23'te (TR 06:23–23:23): kuyruk yoksa üretir, saati gelen gönderiyi/Reels'i yayınlar.
+    # GitHub zamanlayıcısı gecikebilir; cron-job.org ile workflow_dispatch tetiklemesi önerilir (README).
+    - cron: "23 3-20 * * *"
+    - cron: "10 4 * * 1"          # Pazartesi 07:10 TR -> rapor + token yenileme
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "auto | generate | test-instagram | report"
+        required: true
+        default: "auto"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: gazipasapeyzaj
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter ffmpeg && pip install -r requirements.txt && python src/fonts.py
+
+      - name: Görevi seç
+        id: task
+        run: |
+          S="${{ github.event.schedule }}"
+          T="${{ github.event.inputs.task }}"
+          if [ -z "$T" ]; then
+            case "$S" in
+              "10 4 * * 1") T=weekly ;;
+              *) T=auto ;;
+            esac
+          fi
+          echo "task=$T" >> "$GITHUB_OUTPUT"
+          git config user.name "gazipasapeyzaj-bot"
+          git config user.email "bot@users.noreply.github.com"
+
+      # Yeni üretilen video/görseller önce depoya gönderilir ki Instagram onları indirebilsin.
+      - name: Gerekirse üret ve kaydet
+        if: steps.task.outputs.task == 'auto' || steps.task.outputs.task == 'generate'
+        run: |
+          python src/main.py generate || echo "Üretim hatası, yayın adımı yine denenecek"
+          git add queue data || true
+          if ! git diff --cached --quiet; then
+            git commit -m "otomasyon: üretim $(date -u +%F' '%H:%M)"
+            git push || (git pull --rebase && git push)
+            echo "GITHUB_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          fi
+
+      - name: Yayınla
+        if: steps.task.outputs.task == 'auto' || steps.task.outputs.task == 'test-instagram'
+        run: python src/main.py ${{ steps.task.outputs.task }}
+
+      - name: Rapor
+        if: steps.task.outputs.task == 'weekly' || steps.task.outputs.task == 'report'
+        run: python src/main.py report
+
+      - name: Instagram token yenile
+        if: steps.task.outputs.task == 'weekly'
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          [ -z "$GH_TOKEN" ] && { echo "GH_PAT yok, token yenileme atlandı"; exit 0; }
+          NEW=$(python src/main.py refresh-ig-token)
+          gh secret set IG_ACCESS_TOKEN --body "$NEW" --repo "$GITHUB_REPOSITORY"
+
+      - name: Kuyruğu kaydet
+        if: always()
+        run: |
+          git add queue data || true
+          git diff --cached --quiet || git commit -m "otomasyon: ${{ steps.task.outputs.task }} $(date -u +%F' '%H:%M)"
+          git push || (git pull --rebase && git push)
