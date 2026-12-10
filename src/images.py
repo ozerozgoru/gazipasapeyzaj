@@ -72,7 +72,9 @@ def wikimedia(query: str, used: set[str]) -> tuple[Image.Image, dict]:
             continue
         img = _download(info.get("thumburl") or info["url"])
         used.add(title)
-        artist = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")).strip()[:60] or "Wikimedia"
+        artist = re.sub(r"<[^>]+>", " ", meta.get("Artist", {}).get("value", ""))
+        artist = re.sub(r"\(?https?://\S+\)?", "", artist)
+        artist = re.sub(r"\s+", " ", artist.split("\n")[0] if "\n" in artist.strip() else artist).strip(" ,;-")[:40] or "Wikimedia"
         return img, {"provider": "Wikimedia Commons", "photographer": artist, "license": lic,
                      "url": info.get("descriptionurl", "")}
     raise LookupError(f"Wikimedia'da görsel yok: {query}")
