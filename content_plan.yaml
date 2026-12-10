@@ -1,0 +1,114 @@
+# GAZİPAŞA PEYZAJ — İçerik planı
+# Bu dosyayı GitHub'da düzenleyerek konuları, sırayı ve dağılımı değiştirebilirsin.
+#
+# Her gün 1 ana paylaşım (Reels 20:30, kaydırmalı 19:00, tek görsel 18:30) + 3 hikâye (09:00, 13:00, 21:00).
+# Takvim bitince sistem havuzdan, ayın gün sayısı kadar yeni ve özgün bir takvim yazar
+# (data/calendar_auto.json) ve önceki konuları tekrar etmez.
+
+start_date: "2026-12-11"
+
+# Kategori dağılımı (havuzdan seçimde ağırlık olarak kullanılır)
+categories:
+  egitici:  {name: "Eğitici / teknik bilgi", weight: 40, images: stock}
+  tasarim:  {name: "Tasarım ve ilham", weight: 30, images: ai}
+  bitki:    {name: "Bitki tanıtımı", weight: 20, images: stock}   # botanik doğruluk için gerçek fotoğraf
+  hizmet:   {name: "Hizmet tanıtımı ve müşteri kazanımı", weight: 10, images: ai}
+
+# İlk 30 günlük takvim (format: reel | carousel | image)
+calendar:
+  - {day: 1,  topic: "Gazipaşa Peyzaj kimdir? Hizmetlerimiz nelerdir?", format: reel, category: hizmet}
+  - {day: 2,  topic: "Peyzaj mimarlığı nedir, neden önemlidir?", format: carousel, category: egitici}
+  - {day: 3,  topic: "Akdeniz iklimine uygun 5 bahçe bitkisi", format: carousel, category: bitki}
+  - {day: 4,  topic: "Modern villa bahçesi tasarımı", format: reel, category: tasarim}
+  - {day: 5,  topic: "Bahçe düzenlemesinde yapılan 5 büyük hata", format: carousel, category: egitici}
+  - {day: 6,  topic: "Bitki tanıtımı: Strelitzia – Cennet kuşu", format: image, category: bitki}
+  - {day: 7,  topic: "A veya B: Hangi bahçeyi tercih ederdiniz?", format: reel, category: tasarim}
+  - {day: 8,  topic: "Küçük bahçeleri büyük gösteren tasarım teknikleri", format: carousel, category: tasarim}
+  - {day: 9,  topic: "Otomatik sulama sistemi nasıl çalışır?", format: reel, category: egitici}
+  - {day: 10, topic: "Bitki tanıtımı: Begonvil", format: image, category: bitki}
+  - {day: 11, topic: "100 m² bahçe için örnek peyzaj tasarımı", format: reel, category: tasarim}
+  - {day: 12, topic: "Rulo çim mi, tohum çim mi?", format: carousel, category: egitici}
+  - {day: 13, topic: "Mini ekskavatör ile bahçe düzenleme", format: reel, category: hizmet}
+  - {day: 14, topic: "Bitki tanıtımı: Zeytin ağacı", format: image, category: bitki}
+  - {day: 15, topic: "Bahçe tasarımı öncesi ve sonrası konsepti", format: reel, category: tasarim}
+  - {day: 16, topic: "Bahçe aydınlatması nasıl planlanmalıdır?", format: carousel, category: egitici}
+  - {day: 17, topic: "Bitki tanıtımı: Lavanta", format: image, category: bitki}
+  - {day: 18, topic: "Tropikal bahçe tasarımı nasıl yapılır?", format: reel, category: tasarim}
+  - {day: 19, topic: "Peyzaj uygulamasında toprak hazırlığı", format: carousel, category: egitici}
+  - {day: 20, topic: "Bahçelerde drenaj neden önemlidir?", format: carousel, category: egitici}
+  - {day: 21, topic: "Gazipaşa'da peyzaj ve hafriyat hizmetlerimiz", format: reel, category: hizmet}
+  - {day: 22, topic: "Havuz çevresi peyzaj tasarım önerileri", format: reel, category: tasarim}
+  - {day: 23, topic: "Bitki tanıtımı: Areka palmiyesi", format: image, category: bitki}
+  - {day: 24, topic: "Az bakım gerektiren bahçeler nasıl tasarlanır?", format: carousel, category: egitici}
+  - {day: 25, topic: "Doğal taşlı modern bahçe tasarımı", format: reel, category: tasarim}
+  - {day: 26, topic: "Bahçe düzenleme maliyetini belirleyen faktörler", format: carousel, category: egitici}
+  - {day: 27, topic: "Bitki tanıtımı: Agave", format: image, category: bitki}
+  - {day: 28, topic: "Hayalinizdeki bahçe nasıl olmalı?", format: image, category: hizmet}
+  - {day: 29, topic: "Arazi tesviyesi ve mini ekskavatör hizmetleri", format: reel, category: hizmet}
+  - {day: 30, topic: "Modern Akdeniz villa bahçesi konsepti", format: reel, category: tasarim}
+
+# Gelecek aylar ve boş saatler için konu havuzu (kategori -> başlıklar)
+pool:
+  egitici:
+    - Kurakçıl peyzaj
+    - Bitki hastalıkları
+    - Budama teknikleri
+    - Gübreleme
+    - Çim bakımı
+    - Otomatik sulama
+    - Drenaj sistemleri
+    - Bahçe aydınlatması
+    - Sert zemin uygulamaları
+    - Sürdürülebilir peyzaj
+    - Peyzaj mimarlığında sık yapılan hatalar
+    - Peyzaj hakkında doğru bilinen yanlışlar
+    - Mevsimsel bahçe bakım takvimi
+    - Peyzaj maliyetleri
+  tasarim:
+    - Modern peyzaj tasarımları
+    - Akdeniz bahçeleri
+    - Tropikal bahçeler
+    - Japon bahçeleri
+    - Minimalist bahçeler
+    - Villa bahçeleri
+    - Küçük bahçe tasarımları
+    - Havuz çevresi peyzajı
+    - Teras ve balkon peyzajı
+    - Çatı bahçeleri
+    - Dikey bahçeler
+    - Doğal taş uygulamaları
+    - Yürüyüş yolları
+    - Pergola ve kameriye tasarımları
+    - Bahçe mobilyaları
+    - Süs havuzları
+    - Öncesi ve sonrası konsept tasarımları
+  bitki:
+    - Bitki tanıtımları
+    - Ağaç ve palmiye türleri
+    - Çalı ve yer örtücü bitkiler
+    - Mevsimlik çiçekler
+  hizmet:
+    - Arazi tesviyesi
+    - Mini ekskavatör uygulamaları
+    - Peyzaj tasarım ve uygulama süreci
+    - Bahçe bakım hizmeti
+
+# Ay ay mevsim teması (Gazipaşa iklimi)
+seasons:
+  1: "Kış bakımı, soğuktan korunma ve budama"
+  2: "Bahar hazırlıkları ve toprak düzenleme"
+  3: "İlkbahar bitkilendirmesi ve çim hazırlığı"
+  4: "Çiçekli bahçeler ve sulama hazırlıkları"
+  5: "Tropikal bitkiler ve yazlık bahçeler"
+  6: "Sulama ve sıcak havalarda bitki bakımı"
+  7: "Kurakçıl peyzaj ve su tasarrufu"
+  8: "Sıcaklığa dayanıklı bitkiler ve gölgelendirme"
+  9: "Sonbahar dikim hazırlıkları"
+  10: "Ağaç dikimi ve bahçe yenileme"
+  11: "Sonbahar bakımı ve drenaj"
+  12: "Kış bahçeleri ve yeni yıl peyzaj planlaması"
+
+# Hashtag havuzu (her paylaşımda konuya uygun olanlar seçilir; toplam en fazla 5)
+hashtag_pool: ["#Gazipaşa", "#GazipaşaPeyzaj", "#PeyzajMimarlığı", "#PeyzajTasarımı", "#BahçeTasarımı",
+  "#BahçeDüzenleme", "#Alanya", "#Antalya", "#VillaPeyzaj", "#AkdenizPeyzaj", "#TropikalBahçe",
+  "#BahçeBakımı", "#BitkiTasarımı", "#Hafriyat", "#LandscapeArchitecture", "#LandscapeDesign", "#GardenDesign"]

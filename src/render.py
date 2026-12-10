@@ -137,11 +137,15 @@ def brand_layer(d: ImageDraw.ImageDraw, page: str | None, cover: bool) -> None:
         d.text((W - PAD, H - 56), hint, font=font("Bold", 28), fill=BEIGE, anchor="rs")
 
 
-def render_cover(img: Image.Image, headline: str, out: Path) -> Path:
+def render_cover(img: Image.Image, headline: str, out: Path, subtitle: str = "") -> Path:
     base = gradient(cover_crop(img), start=0.3)
     d = ImageDraw.Draw(base)
+    bottom = H - 120
+    if subtitle:
+        sf, slines = fit_text(subtitle, "Medium", 38, 30, W - 2 * PAD, 2)
+        bottom = draw_lines(d, slines, sf, PAD, bottom, leading=1.3) - 22
     f, lines = fit_text(headline, "ExtraBold", 92, 60, W - 2 * PAD, 4)
-    top = draw_lines(d, lines, f, PAD, H - 120)
+    top = draw_lines(d, lines, f, PAD, bottom)
     d.rectangle([PAD, top - 34, PAD + 120, top - 24], fill=ACCENT)
     brand_layer(d, None, cover=True)
     base.save(out, "JPEG", quality=92, optimize=True)
@@ -203,4 +207,123 @@ def render_story(cover_path: Path, out: Path) -> Path:
     d.text((540, 1660), "Tamamı profilde, kaydırarak okuyun", font=font("Bold", 40), fill=TEXT, anchor="mm")
     d.text((540, 1740), B.get("slogan", ""), font=font("Serif", 36), fill=BEIGE, anchor="mm")
     story.save(out, "JPEG", quality=90)
+    return out
+
+
+def render_summary(img: Image.Image, summary: str, cta: str, out: Path) -> Path:
+    """Kaydırmalı gönderinin son sayfası: özet + etkileşim çağrısı + iletişim."""
+    base = cover_crop(img).filter(ImageFilter.GaussianBlur(26))
+    base = Image.blend(base, Image.new("RGB", (W, H), BG), 0.78)
+    d = ImageDraw.Draw(base)
+    d.text((PAD, 250), "Özetle", font=font("Serif", 44), fill=BEIGE, anchor="ls")
+    d.line([PAD, 280, PAD + 90, 280], fill=ACCENT, width=3)
+    # (özet bloğu dikeyde ortalanır)
+    sf, slines = fit_text(summary or "", "ExtraBold", 64, 44, W - 2 * PAD, 5)
+    cf, clines = fit_text(cta or "", "Medium", 40, 32, W - 2 * PAD, 3)
+    block = int(sf.size * 1.15) * len(slines) + 60 + int(cf.size * 1.3) * len(clines)
+    start = max(330, (H - block) // 2 - 40)
+    top_y = start + int(sf.size * 1.15) * len(slines)
+    draw_lines(d, slines, sf, PAD, top_y, leading=1.15)
+    draw_lines(d, clines, cf, PAD, top_y + 60 + int(cf.size * 1.3) * len(clines), leading=1.3)
+    contact = f"DM: {B['handle']}" + (f"   ·   {B['phone']}" if B.get("phone") else "")
+    bf = font("Bold", 34)
+    tw = bf.getlength(contact) + 70
+    y = H - 190
+    d.rounded_rectangle([PAD, y - 38, PAD + tw, y + 38], radius=38, fill=BEIGE)
+    d.text((PAD + tw / 2, y), contact, font=bf, fill=BG, anchor="mm")
+    brand_layer(d, None, cover=False)
+    base.save(out, "JPEG", quality=92, optimize=True)
+    return out
+
+
+def render_single(img: Image.Image, headline: str, subtitle: str, facts: list[dict], out: Path) -> Path:
+    """Tek görsel gönderi (ör. bitki tanıtımı): başlık, alt başlık ve 2-3 kısa bilgi satırı."""
+    base = gradient(cover_crop(img), start=0.42, strength=248)
+    d = ImageDraw.Draw(base)
+    y = H - 120
+    rows = [f for f in facts[:3] if f.get("title")]
+    if rows:
+        lf = font("Bold", 26)
+        col_w = (W - 2 * PAD) / len(rows)
+        for i, r in enumerate(rows):
+            x = PAD + i * col_w
+            d.text((x, H - 205), r["title"].upper()[:16], font=lf, fill=BEIGE, anchor="ls")
+            vfont, vl = fit_text(r.get("text", ""), "Medium", 30, 24, int(col_w - 24), 2)
+            lh = int(vfont.size * 1.2)
+            draw_lines(d, vl, vfont, int(x), H - 190 + lh * len(vl), leading=1.2)
+        d.line([PAD, H - 250, W - PAD, H - 250], fill=ACCENT, width=2)
+        y = H - 278
+    if subtitle:
+        sf, sl = fit_text(subtitle, "Serif", 40, 30, W - 2 * PAD, 2)
+        y = draw_lines(d, sl, sf, PAD, y, leading=1.2) - 18
+    f, lines = fit_text(headline, "ExtraBold", 88, 58, W - 2 * PAD, 3)
+    draw_lines(d, lines, f, PAD, y)
+    brand_layer(d, None, cover=False)
+    base.save(out, "JPEG", quality=92, optimize=True)
+    return out
+
+
+STORY_LABEL = {"bilgi": "GÜNÜN BİLGİSİ", "etkilesim": "SİZ HANGİSİ?", "tanitim": "BUGÜN PROFİLDE"}
+
+
+def render_story_card(img: Image.Image, story: dict, out: Path) -> Path:
+    """1080x1920 hikâye kartı. Instagram API anket/etiket eklemeye izin vermediği için seçenekler
+    görselde yazılır ve yanıt DM'e/yoruma davet edilir."""
+    SW, SH = 1080, 1920
+    bg = ImageOps.fit(img, (SW, SH), method=Image.LANCZOS, centering=(0.5, 0.45))
+    col = Image.new("L", (1, SH))
+    for yy in range(SH):
+        t = max(0.0, (yy / SH - 0.35) / 0.65)
+        col.putpixel((0, yy), int(235 * (t ** 1.2)) if yy > 300 else int(120 * (1 - yy / 300)))
+    bg = Image.composite(Image.new("RGB", (SW, SH), BG), bg, col.resize((SW, SH)))
+    d = ImageDraw.Draw(bg)
+    r = 40
+    d.ellipse([80, 120 - r, 80 + 2 * r, 120 + r], fill=BEIGE)
+    d.text((80 + r, 120), B["logo_text"], font=font("ExtraBold", 34), fill=BG, anchor="mm")
+    d.text((80 + 2 * r + 18, 120), B["name"], font=font("Bold", 30), fill=TEXT, anchor="lm", stroke_width=2, stroke_fill=BG)
+    label = STORY_LABEL.get(story.get("type", ""), "")
+    y = SH - 420
+    opts = [o for o in (story.get("options") or []) if o][:2]
+    if opts:
+        of = font("Bold", 38)
+        for i, o in enumerate(reversed(opts)):
+            yy = y - i * 110
+            txt = f"{'AB'[len(opts) - 1 - i]}  ·  {o}"[:40]
+            d.rounded_rectangle([80, yy - 44, SW - 80, yy + 44], radius=44, outline=BEIGE, width=3)
+            d.text((SW / 2, yy), txt, font=of, fill=TEXT, anchor="mm")
+        y -= 110 * len(opts) + 40
+        d.text((SW / 2, SH - 300), "Yanıtınızı yorumlarda ya da DM'den yazın", font=font("Medium", 32),
+               fill=BEIGE, anchor="mm")
+    tf, tl = fit_text(story.get("text", ""), "Medium", 46, 36, SW - 160, 5)
+    y = draw_lines(d, tl, tf, 80, y, leading=1.3) - 26
+    hf, hl = fit_text(story.get("title", ""), "ExtraBold", 84, 58, SW - 160, 3)
+    y = draw_lines(d, hl, hf, 80, y) - 30
+    if label:
+        lf = font("Bold", 30)
+        lw = lf.getlength(label) + 56
+        d.rounded_rectangle([80, y - 64, 80 + lw, y - 4], radius=30, fill=BEIGE)
+        d.text((80 + lw / 2, y - 34), label, font=lf, fill=BG, anchor="mm")
+    bg.save(out, "JPEG", quality=90)
+    return out
+
+
+def render_story_promo(cover_path: Path, story: dict, out: Path) -> Path:
+    """21:00 hikâyesi: günün paylaşımının kapağı + kısa davet metni."""
+    st = Image.new("RGB", (1080, 1920), BG)
+    cover = Image.open(cover_path).convert("RGB")
+    cover = ImageOps.fit(cover, (880, 1100), method=Image.LANCZOS)
+    st.paste(cover, (100, 330))
+    d = ImageDraw.Draw(st)
+    lf = font("Bold", 32)
+    label = "BUGÜN PROFİLDE"
+    lw = lf.getlength(label) + 56
+    d.rounded_rectangle([100, 220, 100 + lw, 284], radius=32, fill=BEIGE)
+    d.text((100 + lw / 2, 252), label, font=lf, fill=BG, anchor="mm")
+    tf, tl = fit_text(story.get("title") or story.get("text", ""), "ExtraBold", 64, 44, 880, 2)
+    draw_lines(d, tl, tf, 100, 1600, leading=1.12)
+    sf, sl = fit_text(story.get("text", "") if story.get("title") else "", "Medium", 38, 30, 880, 2)
+    if sl:
+        draw_lines(d, sl, sf, 100, 1720, leading=1.25)
+    d.text((540, 1820), B.get("slogan", ""), font=font("Serif", 32), fill=BEIGE, anchor="mm")
+    st.save(out, "JPEG", quality=90)
     return out

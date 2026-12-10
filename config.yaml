@@ -13,41 +13,29 @@ brand:
   # Gönderi sonundaki iletişim karesi ve açıklamada görünür. Boş bırakırsan yazılmaz.
   phone: ""               # ör. "0532 000 00 00"
   area: "Gazipaşa · Alanya · Antalya"
-  services: "Peyzaj tasarımı · Bitkisel tasarım · Uygulama · Bakım"
+  services: "Peyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör"
 
 language: "tr"
 timezone: "Europe/Istanbul"
 
-# Günlük plan: her slotun bir biçimi var.
-#   carousel -> kaydırmalı gönderi + "Yeni gönderi" hikayesi
-#   reel     -> fotoğraflardan otomatik video (Reels) + videonun kendisi hikaye olarak
-schedule:
-  weekday:
-    - {time: "12:30", format: carousel}
-    - {time: "19:45", format: reel}
-  weekend:
-    - {time: "11:00", format: carousel}
-    - {time: "20:15", format: reel}
+# Paylaşım saatleri (Türkiye). Günde 1 ana paylaşım (biçimine göre saat) + 3 hikâye.
+# Konular, 30 günlük takvim ve mevsim temaları: content_plan.yaml
+post_times:
+  reel: "20:30"
+  carousel: "19:00"
+  image: "18:30"
+story_times:
+  - {time: "09:00", type: bilgi}        # günün bitkisi / bakım tavsiyesi / kısa teknik bilgi
+  - {time: "13:00", type: etkilesim}    # tasarım örneği, A/B, soru
+  - {time: "21:00", type: tanitim}      # günün paylaşımını öne çıkarma / iletişim çağrısı
 jitter_minutes: 3
 
-# İçerik sütunları (ağırlık = haftalık sıklık oranı)
-pillars:
-  - {id: design_ideas, name: "Bahçe ve villa peyzaj tasarım fikirleri", weight: 6}
-  - {id: plant_spotlight, name: "Bitki tanıtımı (Akdeniz iklimine uygun türler)", weight: 5}
-  - {id: plant_care, name: "Bitki bakım ipuçları", weight: 4}
-  - {id: seasonal, name: "Bu ay bahçede yapılacaklar (Akdeniz iklimi)", weight: 3}
-  - {id: irrigation_lawn, name: "Sulama, çim ve su tasarrufu", weight: 3}
-  - {id: hotel_commercial, name: "Otel, site ve ticari alan peyzajı", weight: 3}
-  - {id: landscape_arch, name: "Peyzaj mimarlığı ilkeleri ve terimleri (mimarlar ve öğrenciler için)", weight: 3}
-  - {id: urban_design, name: "Kentsel tasarım ve yeşil altyapı", weight: 2}
-  - {id: mistakes, name: "Sık yapılan bahçe/peyzaj hataları", weight: 3}
-
-# Öğrenen ağırlıklar: haftalık raporda erişimi + kaydetmesi yüksek sütunlar daha sık seçilir.
+# Öğrenen ağırlıklar: erişimi + kaydetmesi yüksek kategoriler havuzdan daha sık seçilir.
 learning:
   enabled: true
-  min_posts_per_pillar: 3
-  max_boost: 2.0
-  min_factor: 0.5
+  min_posts_per_category: 3
+  max_boost: 1.6
+  min_factor: 0.6
 
 llm:
   order: ["groq", "gemini"]
@@ -57,20 +45,29 @@ llm:
   use_web_search: false
 
 images:
-  # Bahçe/bitki fotoğraflarında Pixabay daha iyi sonuç verir; yoksa Wikimedia.
+  # Stok fotoğraf sırası (bitki tanıtımı ve eğitici içerik)
   order: ["pixabay", "wikimedia"]
   min_width: 1080
+  # Yapay zekâ görseli (tasarım/hizmet içerikleri). Sırayla denenir; anahtarı olmayan atlanır.
+  # Hiçbir anahtar yoksa ya da üretim başarısız olursa stok fotoğrafa dönülür.
+  #   cloudflare  -> CF_ACCOUNT_ID + CF_API_TOKEN (Workers AI, FLUX.1 schnell, ücretsiz günlük kota)
+  #   pollinations -> POLLINATIONS_API_KEY (enter.pollinations.ai)
+  ai_order: ["cloudflare", "pollinations"]
+  ai_style: "photorealistic architectural landscape photography, professional landscape architecture render, natural daylight, high detail, no text, no watermark, no people"
 
 render:
   width: 1080
   height: 1350
-  slides_min: 5
-  slides_max: 7
+  # Kaydırmalı gönderi toplam 5-8 sayfa: kapak + 3-6 bilgi sayfası + özet/çağrı sayfası
+  slides_min: 3
+  slides_max: 6
+hashtags_max: 5             # Instagram sınırı (Aralık 2025'ten beri gönderi ve Reels başına 5)
+brand_hashtag: "#GazipaşaPeyzaj"
 
 reel:
   scenes_min: 4
   scenes_max: 6
-  seconds_per_scene: 3.6
+  seconds_per_scene: 3.4      # 4-6 sahne + kapak + kapanış = ~17-27 sn
   fade_seconds: 0.5
   # music/ klasörüne telifsiz mp3 koyarsan rastgele biri kullanılır;
   # boşsa sakin, sentezlenmiş bir fon sesi üretilir.
@@ -82,7 +79,7 @@ instagram:
   enabled: true
   api_host: "https://graph.instagram.com"
   api_version: "v24.0"
-  post_story: true
+  # Hikâyeler config > story_times ile ayrı planlanır (09:00, 13:00, 21:00)
 
 storage:
   provider: "jsdelivr"       # ücretsiz; depo herkese açık olmalı

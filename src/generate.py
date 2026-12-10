@@ -1,4 +1,4 @@
-"""Ücretsiz LLM (Groq, yedek Gemini) ile günün gönderi ve Reels planlarını üretir."""
+"""Ücretsiz LLM (Groq, yedek Gemini) ile içerik takvimine göre günün gönderi ve Reels içeriklerini üretir."""
 from __future__ import annotations
 
 import json
@@ -13,92 +13,218 @@ from common import CFG, DATA, env, log, read_json, write_json
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 
-SYSTEM = """Sen Gazipaşa'da (Antalya) hizmet veren GAZİPAŞA PEYZAJ'ın (peyzaj mimarlığı, peyzaj tasarımı,
-kentsel tasarım, bitkisel tasarım ve uygulama) Instagram içerik editörüsün. Slogan: "Doğadan ilham, tasarımla yaşam."
-Kitle: villa ve bahçe sahipleri, otel işletmeleri, mimarlık ofisleri, müteahhit ve inşaat firmaları,
-peyzaj mimarları ve mimarlık öğrencileri, bitki meraklıları, gayrimenkul yatırımcıları; özellikle
-Antalya, Alanya ve Gazipaşa bölgesi. Ton: minimalist, profesyonel, uzman ama anlaşılır; "siz" hitabı.
-Sütun profesyonellere yönelikse (ilkeler, kentsel tasarım, ticari alan) doğru mesleki terimleri kullan.
-Uygun düşerse açıklamanın sonuna tek satırlık kısa bir İngilizce özet ekle ("EN: …"). Yerel iklim: sıcak ve kurak yaz, ılık ve yağışlı kış,
-deniz kenarı (tuzlu rüzgâr), kireçli toprak ve su tasarrufu önemli.
+SYSTEM = """Sen GAZİPAŞA PEYZAJ'ın (Gazipaşa, Antalya) Instagram içerik yöneticisi ve kıdemli peyzaj mimarısın.
+Firma: peyzaj mimarlığı, peyzaj tasarımı, kentsel tasarım, bitkisel tasarım ve uygulama, bakım, hafriyat,
+arazi tesviyesi ve mini ekskavatör hizmetleri. Slogan: "Doğadan ilham, tasarımla yaşam."
+Hesap profesyonel bir peyzaj mimarlığı ofisi gibi görünmeli: minimalist, uzman, güven veren; "siz" hitabı.
+Kitle: villa ve bahçe sahipleri, oteller, mimarlık ofisleri, müteahhitler, inşaat firmaları, peyzaj mimarları,
+mimarlık öğrencileri, bitki meraklıları, gayrimenkul yatırımcıları; özellikle Gazipaşa, Alanya, Antalya.
+Yerel iklim: sıcak-kurak yaz, ılık-yağışlı kış, deniz kenarı (tuzlu rüzgâr), kireçli toprak, su tasarrufu önemli.
 
 Kurallar:
-- Amaç: işe yarar, kaydedilmeye değer bilgi. Her karede tek, uygulanabilir bir öneri.
-- DOĞRULUK: Yalnızca bahçecilikte yaygın kabul gören, emin olduğun bilgileri yaz. Kesin olmadığın
+- DOĞRULUK: Yalnızca peyzajda yaygın kabul gören, emin olduğun bilgileri yaz. Kesin olmadığın
   dozaj, ölçü ve tarihleri yazma; "ilkbaharda", "toprak kuruyunca" gibi niteliksel anlat.
-  Yüzde, oran ve istatistik (ör. "%10 tasarruf") HİÇ yazma.
-  Zehirli bitkiler konusunda (çocuk/evcil hayvan) dikkatli ol, emin değilsen o bitkiyi seçme.
-- FİRMA HAKKINDA UYDURMA YASAK: Fiyat, kampanya, indirim, müşteri yorumu, "X projemiz",
-  yıl/tecrübe, ödül, garanti, referans yazma. Görseller stok fotoğraftır; onları firmanın işi gibi
-  sunma ("yaptığımız bahçe" deme). Hizmet çağrısı genel olsun: "Projeniz için bize yazın".
-- Kapak başlığı merak uyandırsın ama yanıltmasın; en fazla 60 karakter. Örnek kalıplar
-  (kelimeleri kendin seç): "Bahçenizi yazın yeşil tutmanın [N] yolu", "[Bitki] neden sararır?",
-  "Aralık'ta bahçede yapılacak [N] iş", "Az su isteyen [N] bitki". Sahte aciliyet yok.
-  Vurgulanacak 1-3 kelimeyi *yıldız* içine al.
-- Sayılı listede kare sayısı başlıktaki sayıya eşit olsun.
-- image_query: Pixabay'de aranacak 1-3 İngilizce kelime; o karede anlatılan bitkiyi/sahneyi
-  göstersin (ör: "bougainvillea", "lavender garden", "drip irrigation", "lawn mowing",
-  "mediterranean garden"). İnsan portresi, marka, logo yazma.
-- Açıklama: ilk satır kanca, sonra 2-4 cümle, sonra "Kaydedin, lazım olacak." ve bir soru.
-- 8-12 hashtag; yerel olanları ekle (#gazipaşa #alanya #antalya #peyzaj #bahçe ...).
+  Yüzde, oran ve istatistik (ör. "%10 tasarruf") HİÇ yazma. Bitkilerin botanik özellikleri doğru olsun;
+  zehirli bitkilerde (çocuk/evcil hayvan) uyar.
+- FİRMA HAKKINDA UYDURMA YASAK: Fiyat, rakam, kampanya, indirim, müşteri yorumu, "X projemiz",
+  kuruluş yılı, tecrübe yılı, ödül, garanti, referans yazma. Maliyet konusunda yalnızca maliyeti etkileyen
+  etkenleri anlat, tutar verme. Görseller stok fotoğraf ya da yapay zekâ konsept görselidir; firmanın
+  gerçek işi gibi sunma ("yaptığımız bahçe", "projemiz" deme; "konsept", "örnek tasarım" de).
+- Başlık dikkat çekici ama yanıltıcı değil, en fazla 55 karakter; vurgulanacak 1-3 kelimeyi *yıldız* içine al.
+  Sayılı başlıkta kare sayısı başlıktaki sayıya eşit olsun. Sahte aciliyet yok.
+- image_query: stok fotoğraf için 1-3 İngilizce kelime; karede anlatılan bitkiyi/sahneyi göstersin
+  (ör. "strelitzia reginae", "drip irrigation", "mini excavator garden"). İnsan, marka, logo yazma.
+- ai_prompt: aynı kare için AYRINTILI İngilizce görsel üretim promptu (40-80 kelime): sahne, bitki türleri
+  (Latince adlarıyla), malzemeler (doğal taş, ahşap, corten), ışık, kamera açısı, mevsim; fotogerçekçi
+  mimari peyzaj render kalitesi; metin, logo, filigran, insan yüzü YOK. Akdeniz/Antalya bağlamı.
+- Görsel çeşitliliği: her içerikte farklı kompozisyon, malzeme, bitki ve mimari üslup kullan; aynı villa/havuz
+  sahnesini tekrar etme. Bitkilendirme Gazipaşa'nın Akdeniz iklimine uygun olsun.
+- caption: profesyonel, doğal Türkçe; ilk cümle dikkat çekici; faydalı bilgi; gereksiz uzun değil (en fazla
+  ~900 karakter); abartılı reklam dili ve gereksiz emoji YOK. Önceki girişleri/kapanışları tekrar etme.
+  Sonda konuya uygun etkileşim çağrısı (kaydetme, yorum, paylaşma ya da iletişim). Uygunsa en sona tek satır
+  kısa İngilizce özet ("EN: …"). Hashtag'leri caption'a yazma.
+- hashtags: konuya özel EN FAZLA 4 hashtag (marka etiketi sistem tarafından eklenir; Instagram sınırı 5).
+  Havuzdan uygun olanları ve konuya özgü olanları karıştır; her gönderide aynı grubu kullanma.
+- cta: kısa etkileşim çağrısı. Örnekler: "Siz bahçenizde hangi bitkiyi tercih ederdiniz?",
+  "Bahçe düzenlemesi yapmadan önce bu gönderiyi kaydedin.", "A mı, B mi? Tercihinizi yorumlarda belirtin.",
+  "Bahçeniz için profesyonel peyzaj çözümleri hakkında bizimle iletişime geçebilirsiniz."
+- summary: kaydırmalı gönderinin son sayfası için 1-2 cümlelik özet (en fazla 140 karakter).
+- stories: aynı günün 3 hikâyesi; gönderiyle bağlantılı ama birebir tekrarı DEĞİL:
+    09:00 "bilgi": günün bitkisi, bakım tavsiyesi ya da kısa teknik bilgi (title ≤ 30, text ≤ 120 karakter)
+    13:00 "etkilesim": tasarım örneği, A/B karşılaştırması ya da soru; options en fazla 2 kısa seçenek
+    21:00 "tanitim": günün paylaşımını öne çıkaran ya da iletişime çağıran kısa metin
+  Her hikâyeye image_query ve ai_prompt yaz.
 
-YALNIZCA şu şemaya uyan geçerli JSON döndür, başka hiçbir şey yazma:
+YALNIZCA şu şemaya uyan geçerli JSON döndür:
 {
   "topic": "kısa konu adı",
-  "pillar": "pillar id",
+  "category": "egitici | tasarim | bitki | hizmet",
   "cover_headline": "…",
+  "subtitle": "en fazla 70 karakter alt başlık",
   "cover_image_query": "…",
+  "cover_ai_prompt": "…",
   "slides": [
-    {"title": "…", "text": "…", "image_query": "…"}
+    {"title": "…", "text": "…", "image_query": "…", "ai_prompt": "…", "scene": "yalnızca Reels: çekim/hareket tarifi"}
   ],
   "caption": "…",
+  "cta": "…",
   "hashtags": ["#…"],
-  "story_poll": {"question": "…", "options": ["…", "…"]}
+  "summary": "…",
+  "stories": [
+    {"time": "09:00", "type": "bilgi", "title": "…", "text": "…", "image_query": "…", "ai_prompt": "…"},
+    {"time": "13:00", "type": "etkilesim", "title": "…", "text": "…", "options": ["…", "…"], "image_query": "…", "ai_prompt": "…"},
+    {"time": "21:00", "type": "tanitim", "title": "…", "text": "…", "image_query": "…", "ai_prompt": "…"}
+  ]
 }"""
 
 FORMAT_HINT = {
-    "carousel": ("Biçim: kaydırmalı gönderi. Kare başlığı en fazla 40 karakter, açıklaması en fazla "
-                 "150 karakter."),
-    "reel": ("Biçim: Reels videosu. 'slides' videodaki sahnelerdir; her sahne ekranda ~3,5 saniye kalır. "
-             "Sahne başlığı en fazla 32 karakter, 'text' en fazla 70 karakter (tek kısa cümle). "
-             "cover_headline videonun ilk sahnesinde 2 saniyede okunacak, en fazla 45 karakter."),
+    "carousel": ("Biçim: kaydırmalı gönderi. Kapak sayfası başlık+alt başlıktır; 'slides' ara sayfalardır: başlık en "
+                 "fazla 40, metin en fazla 150 karakter; her sayfada farklı, kısa ve teknik bir bilgi, metin tekrarı yok. "
+                 "Son sayfa sistem tarafından 'summary' + 'cta' ile oluşturulur."),
+    "reel": ("Biçim: Reels videosu (toplam 17-27 sn). İlk 2 saniyede dikkat çeken kapak başlığı. "
+             "'slides' 4-6 farklı sahnedir; her sahne ekranda ~3,4 sn kalır. 'scene' alanına "
+             "kamera hareketini ve görüntüyü yaz (video senaryosu). Sahne başlığı en fazla 32, metin en fazla 70 "
+             "karakter. cover_headline ilk sahnede 2 sn'de okunacak, en fazla 45 karakter. A/B karşılaştırmasıysa "
+             "sahneleri 'A' ve 'B' diye başlıkla."),
+    "image": ("Biçim: tek görsel gönderi. 'slides' görselin üzerindeki 3 kısa bilgi satırıdır (title en fazla 14, "
+              "text en fazla 32 karakter; ör. title 'Güneş', text 'Tam güneş'). Görselde yazı kalabalığı olmasın. "
+              "Bitki tanıtımıysa subtitle Latince bilimsel ad olsun; caption'da konuya uygun olanları yaz: Türkçe ve "
+              "Latince ad, güneş, su, toprak isteği, ortalama boy, çiçeklenme dönemi, soğuğa dayanıklılık, peyzajda "
+              "kullanım alanları, Gazipaşa iklimine uygunluk, bakım önerileri. Botanik bilgiler doğru olsun."),
 }
 
 
-def learned_weights() -> list[float]:
+def learned_weights() -> dict[str, float]:
     """Performans döngüsü: data/metrics.json'daki (erişim + 5×kaydetme + 5×paylaşım) skoruna göre
-    sütun ağırlıklarını büyütür/küçültür. Yeterli veri yoksa config'teki ağırlık kullanılır."""
+    kategori ağırlıklarını hafifçe büyütür/küçültür. Yeterli veri yoksa planın ağırlıkları kullanılır."""
     import statistics
 
-    pillars = CFG["pillars"]
-    base = [float(x["weight"]) for x in pillars]
+    from common import PLAN
+
+    cats = PLAN["categories"]
+    base = {k: float(v["weight"]) for k, v in cats.items()}
     lc = CFG.get("learning", {})
     rows = list(read_json(DATA / "metrics.json", default={}).values())
-    if not lc.get("enabled") or len(rows) < 6:
+    if not lc.get("enabled") or len(rows) < 10:
         return base
     score = lambda r: r.get("reach", 0) + 5 * r.get("saved", 0) + 5 * r.get("shares", 0)  # noqa: E731
     overall = statistics.mean(score(r) for r in rows) or 1
-    out = []
-    for p, w in zip(pillars, base):
-        mine = [score(r) for r in rows if r.get("pillar") == p["id"]]
-        if len(mine) < lc.get("min_posts_per_pillar", 3):
-            out.append(w)
+    out = {}
+    for k, w in base.items():
+        mine = [score(r) for r in rows if (r.get("category") or r.get("pillar")) == k]
+        if len(mine) < lc.get("min_posts_per_category", 3):
+            out[k] = w
             continue
         f = statistics.mean(mine) / overall
-        out.append(w * min(max(f, lc.get("min_factor", 0.5)), lc.get("max_boost", 2.0)))
-    log.info("Öğrenilmiş ağırlıklar: %s", {p["id"]: round(w, 2) for p, w in zip(pillars, out)})
+        out[k] = w * min(max(f, lc.get("min_factor", 0.6)), lc.get("max_boost", 1.6))
+    log.info("Öğrenilmiş kategori ağırlıkları: %s", {k: round(v, 1) for k, v in out.items()})
     return out
 
 
-def pick_pillars(n: int) -> list[dict]:
-    pillars = CFG["pillars"]
-    weights = learned_weights()
-    chosen: list[dict] = []
-    while len(chosen) < n:
-        p = random.choices(pillars, weights=weights)[0]
-        if p not in chosen or len(chosen) >= len(pillars):
-            chosen.append(p)
-    return chosen
+def pick_category() -> str:
+    w = learned_weights()
+    return random.choices(list(w), weights=list(w.values()))[0]
+
+
+def pool_topic(category: str, avoid: list[str]) -> str:
+    """Havuzdan konu başlığı; model bu başlık altında özgün bir konu seçer."""
+    from common import PLAN
+
+    topics = PLAN["pool"].get(category) or ["Peyzaj"]
+    fresh = [t for t in topics if t not in avoid[-40:]] or topics
+    return random.choice(fresh)
+
+
+# ---------- takvim ----------
+
+def calendar_items() -> list[dict]:
+    """content_plan.yaml takvimi + sistemin sonradan yazdığı aylık takvimler (data/calendar_auto.json)."""
+    from common import PLAN
+
+    items = list(PLAN.get("calendar", []))
+    items += read_json(DATA / "calendar_auto.json", default=[])
+    return items
+
+
+def calendar_item_for(day) -> dict | None:
+    from datetime import date
+
+    start = date.fromisoformat(PLAN_START())
+    idx = (day.date() - start).days
+    items = calendar_items()
+    if idx < 0:
+        return None
+    if idx >= len(items):
+        extend_calendar(items)
+        items = calendar_items()
+    return items[idx] if idx < len(items) else None
+
+
+def PLAN_START() -> str:  # noqa: N802
+    from common import PLAN
+
+    return str(PLAN.get("start_date"))
+
+
+PLANNER = """Sen GAZİPAŞA PEYZAJ'ın Instagram içerik planlayıcısısın. Konu havuzundan istenen gün sayısı kadar yeni bir takvim yaz.
+Dağılım: %40 egitici, %30 tasarim, %20 bitki, %10 hizmet. Biçimler: reel, carousel, image (tek görsel;
+özellikle bitki tanıtımında). Her konu özgün ve somut olsun (ör. "Japon bahçesinde taş ve su dengesi"),
+daha önce işlenenleri tekrarlama; bitki tanıtımlarında her ay farklı türler seç; başarılı konuların devamı
+niteliğinde yeni açılar önerebilirsin. Mevsim temasını gözet. Fiyat/rakam içeren konu yazma.
+YALNIZCA JSON döndür: {"calendar": [{"topic": "…", "format": "reel|carousel|image", "category": "…"}]}"""
+
+
+def extend_calendar(existing: list[dict]) -> None:
+    from common import PLAN
+
+    import calendar as _cal
+    from datetime import date, timedelta
+
+    first = date.fromisoformat(PLAN_START()) + timedelta(days=len(existing))
+    n_days = _cal.monthrange(first.year, first.month)[1] - first.day + 1
+    if n_days < 7:  # ay sonuna az kaldıysa bir sonraki ayı da kapsa
+        nxt = first + timedelta(days=n_days)
+        n_days += _cal.monthrange(nxt.year, nxt.month)[1]
+    season = PLAN.get("seasons", {}).get(first.month, "")
+    pool = "\n".join(f"- {k}: {', '.join(v)}" for k, v in PLAN["pool"].items())
+    done = [i["topic"] for i in existing][-120:] + recent_topics(120)
+    top = _top_topics()
+    try:
+        text = ask_llm_with(PLANNER, f"Gün sayısı: {n_days} (başlangıç {first:%d.%m.%Y}). Mevsim teması: {season}.\n"
+                                     f"Konu havuzu:\n{pool}\n\nEn başarılı konular (devamını düşünebilirsin): "
+                                     f"{'; '.join(top) or 'henüz yok'}\n\nİşlenenler (TEKRARLAMA): {'; '.join(done)}")
+        cal = _extract_json(text).get("calendar", [])
+        cal = [c for c in cal if c.get("topic") and c.get("format") in ("reel", "carousel", "image")
+               and c.get("category") in PLAN["categories"]][:n_days]
+        if len(cal) >= 10:
+            auto = read_json(DATA / "calendar_auto.json", default=[])
+            write_json(DATA / "calendar_auto.json", auto + cal)
+            log.info("Yeni %d günlük takvim yazıldı (data/calendar_auto.json)", len(cal))
+    except Exception as e:  # noqa: BLE001
+        log.warning("Yeni takvim yazılamadı, havuzdan devam: %s", e)
+
+
+def _top_topics(n: int = 5) -> list[str]:
+    rows = list(read_json(DATA / "metrics.json", default={}).values())
+    score = lambda r: r.get("reach", 0) + 5 * r.get("saved", 0) + 5 * r.get("shares", 0)  # noqa: E731
+    return [r["topic"] for r in sorted(rows, key=score, reverse=True)[:n] if r.get("topic")]
+
+
+def plan_day(day) -> dict:
+    """Günün ana paylaşımı: takvimden; takvim yoksa havuzdan (kategori dağılımına göre)."""
+    item = calendar_item_for(day)
+    if item:
+        return {"format": item["format"], "category": item["category"], "topic": item["topic"], "source": "takvim"}
+    cat = pick_category()
+    fmt = random.choices(["reel", "carousel", "image"], weights=[45, 40, 15])[0]
+    if cat == "bitki":
+        fmt = random.choice(["image", "carousel"])
+    return {"format": fmt, "category": cat, "topic": pool_topic(cat, recent_topics()), "source": "havuz"}
+
+
+def recent_openings(limit: int = 12) -> list[str]:
+    hist = read_json(DATA / "history.json", default=[])
+    return [h["opening"] for h in hist[-limit:] if h.get("opening")]
 
 
 def recent_topics(limit: int = 120) -> list[str]:
@@ -121,28 +247,43 @@ def _extract_json(text: str) -> dict:
     return json.loads(raw)  # asıl hatayı göster
 
 
-def generate_post(pillar: dict, avoid: list[str], fmt: str = "carousel") -> dict:
-    from common import now
+def generate_post(plan: dict, avoid: list[str]) -> dict:
+    from common import PLAN, now
 
+    fmt = plan["format"]
     if fmt == "reel":
-        n_slides = random.randint(CFG["reel"]["scenes_min"], CFG["reel"]["scenes_max"])
+        n = random.randint(CFG["reel"]["scenes_min"], CFG["reel"]["scenes_max"])
+    elif fmt == "image":
+        n = 3
     else:
-        n_slides = random.randint(CFG["render"]["slides_min"], CFG["render"]["slides_max"])
+        n = random.randint(CFG["render"]["slides_min"], CFG["render"]["slides_max"])
     months = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos",
               "Eylül", "Ekim", "Kasım", "Aralık"]
+    cat = PLAN["categories"][plan["category"]]["name"]
+    if plan["source"] == "takvim":
+        konu = f"Konu (takvimden, aynen bu konuyu işle): {plan['topic']}"
+    else:
+        konu = (f"Konu başlığı (havuzdan): {plan['topic']}. Bu başlık altında somut, özgün bir konu seç; "
+                f"daha önce işlenenleri TEKRARLAMA: {', '.join(avoid[-60:]) or 'yok'}.")
+    season = PLAN.get("seasons", {}).get(now().month, "")
+    pool_tags = " ".join(PLAN.get("hashtag_pool", []))
+    openings = "; ".join(recent_openings()) or "yok"
     user = (
-        f"Bugün: {now():%d.%m.%Y} ({months[now().month - 1]}). Mevsime uygun içerik üret.\n"
-        f"Sütun: {pillar['name']} (id: {pillar['id']}).\n"
+        f"Bugün: {now():%d.%m.%Y} ({months[now().month - 1]}). Bu ayın mevsim teması: {season}.\n"
+        f"Hashtag havuzu: {pool_tags}\n"
+        f"Son açıklamaların ilk cümleleri (bunlara BENZEMESİN): {openings}\n"
+        f"Kategori: {cat} (id: {plan['category']}).\n{konu}\n"
         f"{FORMAT_HINT[fmt]}\n"
-        f"İçerik karesi/sahne sayısı (kapak hariç): {n_slides}.\n"
-        f"Daha önce işlenen konular, TEKRARLAMA: {', '.join(avoid[-60:]) or 'yok'}.\n"
-        "Konuyu seç ve gönderiyi üret."
+        f"Kare/sahne sayısı (kapak hariç): {n}.\n"
+        "Gönderiyi üret."
     )
     text = ask_llm(user)
     post = _extract_json(text)
+    post["format"] = fmt
     validate(post)
     post = review_post(post)
-    post["format"] = fmt
+    post.update({"format": fmt, "category": plan["category"], "pillar": plan["category"],
+                 "plan_source": plan["source"], "plan_topic": plan["topic"]})
     return post
 
 
@@ -240,7 +381,9 @@ REVIEW = """Sen titiz bir ziraat mühendisi ve editörsün. Sana Türkçe bir In
 - Bütün yüzde, oran ve istatistikleri (%…, "… kat") çıkar.
 - Firma hakkında uydurma (fiyat, kampanya, müşteri yorumu, proje, yıl, garanti) varsa sil.
 - Görselleri firmanın kendi işi gibi sunan ifadeleri sil.
-- Karakter sınırlarını koru, en az 4 kare kalmalı; kalmıyorsa "reject": true yaz.
+- ai_prompt, image_query, scene, subtitle, cta, summary, stories alanlarını koru (hikâyelerdeki bilgileri de denetle).
+- Caption'da emoji kalabalığı ve abartılı reklam dili varsa sadeleştir; hashtag sayısı en fazla 4 olsun.
+- Karakter sınırlarını koru; kare sayısını azaltma (tek görsel biçiminde 3 bilgi satırı yeterli). Düzeltilemeyecek kadar hatalıysa "reject": true yaz.
 Aynı şemada düzeltilmiş JSON döndür ve ekle: "review_notes": ["yaptığın her değişiklik, kısa"], "reject": false.
 YALNIZCA JSON döndür."""
 
@@ -251,6 +394,9 @@ def review_post(post: dict) -> dict:
         return post
     text = ask_llm_with(REVIEW, json.dumps(post, ensure_ascii=False))
     checked = _extract_json(text)
+    checked["format"] = post.get("format")
+    for key in ("stories", "summary", "cta", "subtitle", "cover_ai_prompt"):
+        checked.setdefault(key, post.get(key))
     if checked.get("reject"):
         raise ValueError("Doğrulama editörü gönderiyi reddetti: " + "; ".join(checked.get("review_notes", [])))
     validate(checked)
@@ -264,29 +410,30 @@ def validate(post: dict) -> None:
         if not post.get(key):
             raise ValueError(f"Eksik alan: {key}")
     for i, s in enumerate(post["slides"]):
-        if not s.get("title") or not s.get("image_query"):
+        if not s.get("title") or not (s.get("image_query") or s.get("ai_prompt")):
             raise ValueError(f"Kare {i + 1} eksik")
-    if len(post["slides"]) < 4:
-        raise ValueError("En az 4 kare gerekli")
+    need = 1 if post.get("format") == "image" else 4
+    if len(post["slides"]) < need:
+        raise ValueError(f"En az {need} kare gerekli")
 
 
-def generate_day(formats: list[str]) -> list[dict | None]:
-    """Her slot için bir gönderi; üretilemeyen slot None döner (diğerleri yine paylaşılır)."""
+def generate_day(plans: list[dict]) -> list[dict | None]:
+    """Her saat için bir gönderi; üretilemeyen saat None döner (diğerleri yine paylaşılır)."""
     avoid = recent_topics()
     posts: list[dict | None] = []
-    for pillar, fmt in zip(pick_pillars(len(formats)), formats):
+    for plan in plans:
         for attempt in range(2):
             try:
-                post = generate_post(pillar, avoid, fmt)
+                post = generate_post(plan, avoid)
                 avoid.append(post["topic"])
                 posts.append(post)
                 time.sleep(15)  # ücretsiz kotaları zorlamamak için
-                log.info("Üretildi: %s", post["topic"])
+                log.info("Üretildi (%s/%s): %s", plan["format"], plan["category"], post["topic"])
                 break
             except Exception as e:  # noqa: BLE001
-                log.warning("Üretim denemesi %d başarısız (%s): %s", attempt + 1, pillar["id"], e)
+                log.warning("Üretim denemesi %d başarısız (%s): %s", attempt + 1, plan["topic"], e)
         else:
-            log.error("%s için gönderi üretilemedi, atlanıyor", pillar["id"])
+            log.error("%s için gönderi üretilemedi, atlanıyor", plan["topic"])
             posts.append(None)
     if not any(posts):
         raise RuntimeError("Hiç gönderi üretilemedi")
@@ -295,5 +442,7 @@ def generate_day(formats: list[str]) -> list[dict | None]:
 
 def remember(post: dict, date: str) -> None:
     hist = read_json(DATA / "history.json", default=[])
-    hist.append({"date": date, "topic": post["topic"], "pillar": post.get("pillar")})
+    opening = re.split(r"(?<=[.!?])\s", post.get("caption", "").strip(), maxsplit=1)[0][:120]
+    hist.append({"date": date, "topic": post["topic"], "category": post.get("category"),
+                 "format": post.get("format"), "opening": opening})
     write_json(DATA / "history.json", hist)

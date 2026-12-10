@@ -2,68 +2,69 @@
 
 *Doğadan ilham, tasarımla yaşam.*
 
-Bilgisayarın kapalıyken de GitHub Actions üzerinde çalışır. Her gün:
+Bilgisayar kapalıyken de GitHub Actions üzerinde çalışır. Her gün:
 
 ```
-06:23  içerik üretimi -> ücretsiz yapay zekâ (Groq, yedek Gemini) konu + metin + hashtag yazar
-                         -> ikinci geçiş: "ziraat mühendisi editör" bilgileri denetler
-                         -> Pixabay / Wikimedia lisanslı fotoğraflar -> kurumsal şablon
-12:30  Kaydırmalı gönderi (carousel) + "Yeni gönderi" hikâyesi       (hafta sonu 11:00)
-19:45  Reels videosu (yakınlaşma efekti, yazı, fon müziği) + aynı video hikâye  (hafta sonu 20:15)
-Pzt    performans raporu (data/report.md) + Instagram token yenileme
-       -> iyi giden içerik sütunları sonraki haftalarda otomatik olarak daha sık seçilir
+06:05  içerik üretimi: content_plan.yaml takvimindeki günün konusu (takvim bitince havuzdan otomatik)
+       -> ücretsiz yapay zekâ (Groq, yedek Gemini) başlık, alt başlık, sayfa/sahne metinleri,
+          İngilizce görsel promptları, açıklama, hashtag, etkileşim çağrısı ve 3 hikâye yazar
+       -> ikinci geçiş ("ziraat mühendisi editör") bilgileri ve kuralları denetler
+       -> görseller: tasarım/hizmet = yapay zekâ konsept görseli (anahtar varsa), bitki/eğitici = stok fotoğraf
+09:00  hikâye: bilgi (günün bitkisi, bakım tavsiyesi)
+13:00  hikâye: tasarım / A-B / soru
+18:30  tek görsel  |  19:00 kaydırmalı (5-8 sayfa)  |  20:30 Reels (17-27 sn)   <- günün ana paylaşımı
+21:00  hikâye: günün paylaşımını öne çıkarma + iletişim
+Pzt    performans raporu (data/report.md) + Instagram token yenileme + takvim (data/plan.md)
 ```
 
-Kurumsal kimlik `config.yaml > brand` içinde: orman yeşili #233D30, zeytin #879779, bej #E5DDCA,
-kırık beyaz #F5F3EE, antrasit #282828; başlıklar Playfair Display, gövde Montserrat (SIL OFL lisanslı; ilk çalışmada Google Fonts deposundan otomatik indirilir).
+- **İçerik planı:** `content_plan.yaml` — 30 günlük takvim, konu havuzu, kategori dağılımı
+  (%40 eğitici, %30 tasarım, %20 bitki, %10 hizmet), aylık mevsim temaları, hashtag havuzu.
+  Takvim bitince sistem ayın gün sayısı kadar yeni ve tekrarsız bir takvim yazar (`data/calendar_auto.json`).
+  Tarih/saatli görünüm: `data/plan.md`.
+- **Öğrenme:** Haftalık rapordaki erişim + kaydetme + paylaşım verisine göre iyi giden kategoriler havuzdan
+  biraz daha sık seçilir; en başarılı konular yeni takvime "devam" fikri olarak verilir.
+- **Hashtag:** Instagram sınırı gereği en fazla 5: `#GazipaşaPeyzaj` + konuya özel 4 etiket.
+- **Kurumsal kimlik:** `config.yaml > brand` — orman yeşili #233D30, zeytin #879779, bej #E5DDCA,
+  kırık beyaz #F5F3EE, antrasit #282828; başlıklar Playfair Display, gövde Montserrat (SIL OFL,
+  ilk çalışmada otomatik indirilir).
 
-## Kurulum (bir kerelik, ~30 dk)
+## Sırlar (Settings → Secrets and variables → Actions)
 
-1. GitHub'da **herkese açık** `gazipasapeyzaj` adında bir depo aç ve bu klasörün içeriğini yükle
-   (görseller ücretsiz jsDelivr CDN'den sunulduğu için depo açık olmalı).
-2. **Instagram** hesabı İşletme hesabı olmalı. developers.facebook.com → NewGo Globe için açtığın
-   uygulamaya girip *Instagram API with Instagram Login* bölümünde **gazipasapeyzaj hesabını da ekle**
-   (aynı uygulama birden fazla hesabı yönetebilir). `instagram_business_basic` ve
-   `instagram_business_content_publish` izinleri gerekli. Bu hesap için token üret, kullanıcı ID'sini al.
-3. Depo → Settings → Secrets and variables → Actions → şu sırları ekle:
+| Secret | Gerekli mi | Nereden |
+|---|---|---|
+| GROQ_API_KEY, GEMINI_API_KEY | evet | console.groq.com, aistudio.google.com |
+| PIXABAY_API_KEY | evet | pixabay.com/api/docs |
+| IG_ACCESS_TOKEN, IG_USER_ID | evet | Meta geliştirici paneli (gazipasapeyzaj hesabı) |
+| CF_ACCOUNT_ID, CF_API_TOKEN | önerilir | Cloudflare → Workers AI (ücretsiz günlük kota) — yapay zekâ konsept görselleri |
+| POLLINATIONS_API_KEY | isteğe bağlı | enter.pollinations.ai — Cloudflare yoksa yedek |
+| GH_PAT | önerilir | GitHub fine-grained token, bu depoda "Secrets: read and write" (token yenileme) |
 
-| Secret | Nereden |
-|---|---|
-| GROQ_API_KEY | console.groq.com (ücretsiz) — NewGo Globe'dakini kullanabilirsin |
-| GEMINI_API_KEY | aistudio.google.com (ücretsiz, yedek) |
-| PIXABAY_API_KEY | pixabay.com/api/docs (ücretsiz) |
-| IG_ACCESS_TOKEN, IG_USER_ID | **gazipasapeyzaj** hesabının token'ı ve ID'si |
-| GH_PAT | GitHub fine-grained token, bu depoda "Secrets: read and write" (token'ı otomatik yenilemek için) |
+Yapay zekâ anahtarı yoksa tasarım içerikleri de stok fotoğrafla hazırlanır ("Görseller temsilidir").
+Yapay zekâ görsellerinde açıklamaya "konsept tasarım, gerçek uygulama değildir" notu ve Instagram'ın
+yapay zekâ etiketi eklenir.
 
-4. `config.yaml > brand.phone` alanına telefon numaranı yaz (istersen; boşsa yalnızca DM yazılır).
-5. Actions → "Gazipaşa Peyzaj otomasyonu" → **Run workflow** → `generate`. `queue/<tarih>/` altında
-   gönderi karelerini ve `reel.mp4`'ü kontrol et. Sonra `test-instagram` ile bir yayın dene.
-6. **Zamanlama güvencesi:** GitHub'ın saatlik zamanlayıcısı bazen gecikir. NewGo Globe'da yaptığın gibi
-   cron-job.org'da her saat :23'te şu isteği atan bir görev aç:
-   `POST https://api.github.com/repos/ozerozgoru/gazipasapeyzaj/actions/workflows/automation.yml/dispatches`
-   gövde `{"ref":"main","inputs":{"task":"auto"}}`, başlık `Authorization: Bearer <Actions: write yetkili token>`.
+## Gerçek proje fotoğrafları
+
+`projects/` klasörüne kendi uygulama fotoğraflarını (jpg/png) yüklersen hizmet içeriklerinde önce onlar
+kullanılır; bu fotoğraflar için "temsilidir" notu yazılmaz.
 
 ## Günlük kullanım
 
-- Hiçbir şey yapman gerekmez. Onaylı moda geçmek istersen `require_approval: true` yap:
-  her içerik için GitHub'da bir kayıt açılır, 👍 bırakırsan paylaşılır.
-- **Müzik:** `music/` klasörüne telifsiz mp3 koyarsan Reels'lerde rastgele biri kullanılır
-  (ör. YouTube Ses Kitaplığı, Pixabay Music). Boşsa sakin, sentezlenmiş bir fon sesi çalar.
-  Not: API ile Instagram'ın kendi müzik kütüphanesi eklenemez.
-- **Kendi proje fotoğrafların:** Şimdilik stok görsel kullanılıyor ve açıklamaya "Görseller temsilidir"
-  yazılıyor. Kendi işlerini paylaşmak istersen bu özellik eklenebilir.
-- **Saat/biçim değiştirmek:** `config.yaml > schedule`. İçerik konuları: `config.yaml > pillars`.
-- **Önizleme (API'siz):** `python src/main.py preview ornek.json gorsel_klasoru --out onizleme [--reel]`
+- Hiçbir şey yapman gerekmez. Onaylı moda geçmek için `config.yaml > require_approval: true`.
+- Bir içeriği durdurmak: `queue/<tarih>/<saat>/post.json` içinde `"approved": false`.
+- Takvimi değiştirmek: `content_plan.yaml > calendar`. Saatler: `config.yaml > post_times / story_times`.
+- Müzik: `music/` klasörüne telifsiz mp3 koyarsan Reels'te kullanılır; yoksa sakin bir fon sesi çalar.
+- Instagram API anket, müzik ve etiket eklemeye izin vermez; A/B seçenekleri hikâyede görsel olarak yazılır.
+- Önizleme (API'siz): `python src/main.py preview ornek.json gorsel_klasoru --format reel`
 
-## Kurallar (sistem içinde)
+## Zamanlama
 
-- Firma hakkında uydurma yok: fiyat, kampanya, müşteri yorumu, "yaptığımız proje" yazılmaz;
-  stok görseller firmanın işi gibi sunulmaz.
-- Emin olunmayan dozaj/ölçü/tarih yazılmaz; ikinci yapay zekâ geçişi bunları ayıklar.
-- Fotoğrafçı/kaynak açıklamada belirtilir.
-- Instagram API anket, müzik, konum etiketi eklemeye izin vermez; bunlar istenirse elle eklenir.
+İş akışı her saat :05 ve :35'te çalışır. GitHub'ın zamanlayıcısı bazen gecikir; cron-job.org'dan
+`POST https://api.github.com/repos/ozerozgoru/gazipasapeyzaj/actions/workflows/automation.yml/dispatches`
+(gövde `{"ref":"main","inputs":{"task":"auto"}}`) ile aynı saatlerde tetiklemek gecikmeyi önler.
 
-## Maliyet
+## Kurallar
 
-Tamamı ücretsiz katmanlarla çalışır: Groq/Gemini ücretsiz kota, Pixabay ücretsiz, açık depoda
-GitHub Actions ücretsiz, jsDelivr ücretsiz.
+- Firma hakkında uydurma yok: fiyat, kampanya, müşteri yorumu, proje, yıl, garanti yazılmaz.
+- Yüzde/oran/istatistik yazılmaz; emin olunmayan dozaj/ölçü/tarih yazılmaz.
+- Yapay zekâ görselleri gerçek müşteri projesi gibi sunulmaz.

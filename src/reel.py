@@ -49,11 +49,15 @@ SAFE_BOTTOM = RH - 380
 TEXT_W = RW - PAD - 170
 
 
-def overlay_cover(headline: str, out: Path) -> Path:
+def overlay_cover(headline: str, out: Path, subtitle: str = "") -> Path:
     layer = _bottom_gradient(0.30)
     d = ImageDraw.Draw(layer)
+    bottom = SAFE_BOTTOM
+    if subtitle:
+        sf, sl = render.fit_text(subtitle, "Medium", 42, 34, TEXT_W, 2)
+        bottom = render.draw_lines(d, sl, sf, PAD, bottom, leading=1.28) - 24
     f, lines = render.fit_text(headline, "ExtraBold", 104, 64, TEXT_W, 4)
-    top = render.draw_lines(d, lines, f, PAD, SAFE_BOTTOM)
+    top = render.draw_lines(d, lines, f, PAD, bottom)
     d.rectangle([PAD, top - 40, PAD + 130, top - 28], fill=render.ACCENT)
     _brand(d)
     layer.save(out)
@@ -72,10 +76,22 @@ def overlay_scene(idx: int, title: str, text: str, out: Path) -> Path:
     return out
 
 
-def overlay_cta(out: Path) -> Path:
+def overlay_cta(out: Path, cta: str = "") -> Path:
     layer = Image.new("RGBA", (RW, RH), render.BG + (215,))
     d = ImageDraw.Draw(layer)
-    render.draw_contact(d, RW, RH, cy=RH // 2 - 120)
+    if cta:
+        cf, cl = render.fit_text(cta, "ExtraBold", 72, 50, RW - 2 * PAD, 4)
+        render.draw_lines(d, cl, cf, PAD, RH // 2 - 60, leading=1.15)
+        d.line([PAD, RH // 2 + 10, PAD + 110, RH // 2 + 10], fill=render.ACCENT, width=4)
+        d.text((PAD, RH // 2 + 90), B.get("slogan", ""), font=render.font("Serif", 42), fill=render.BEIGE, anchor="ls")
+        contact = f"DM: {B['handle']}" + (f"   ·   {B['phone']}" if B.get("phone") else "")
+        bf = render.font("Bold", 40)
+        tw = bf.getlength(contact) + 80
+        y = RH // 2 + 200
+        d.rounded_rectangle([PAD, y - 44, PAD + tw, y + 44], radius=44, fill=render.BEIGE)
+        d.text((PAD + tw / 2, y), contact, font=bf, fill=render.BG, anchor="mm")
+    else:
+        render.draw_contact(d, RW, RH, cy=RH // 2 - 120)
     _brand(d)
     layer.save(out)
     return out
@@ -148,20 +164,21 @@ def render_reel(post: dict, folder: Path, image_source) -> Path:
     work.mkdir(parents=True, exist_ok=True)
     sec = R["seconds_per_scene"]
     credits, scenes = [], []
-    cover_img, credit = image_source(post.get("cover_image_query") or post["slides"][0]["image_query"])
+    cover_img, credit = image_source({"image_query": post.get("cover_image_query") or post["slides"][0].get("image_query"),
+                                      "ai_prompt": post.get("cover_ai_prompt") or post["slides"][0].get("ai_prompt")})
     credits.append(credit)
     scenes.append((background(cover_img, work / "bg00.jpg"),
-                   overlay_cover(post["cover_headline"], work / "ov00.png"), 2.8))
-    for i, s in enumerate(post["slides"], start=1):
+                   overlay_cover(post["cover_headline"], work / "ov00.png", post.get("subtitle", "")), 2.6))
+    for i, s in enumerate(post["slides"][:6], start=1):
         try:
-            img, credit = image_source(s["image_query"])
+            img, credit = image_source(s)
             credits.append(credit)
         except LookupError as e:
             log.warning("%s — kapak görseli tekrar kullanılıyor", e)
             img = cover_img
         scenes.append((background(img, work / f"bg{i:02d}.jpg"),
-                       overlay_scene(i, s["title"], s["text"], work / f"ov{i:02d}.png"), sec))
-    scenes.append((background(cover_img, work / "bg99.jpg"), overlay_cta(work / "ov99.png"), 3.4))
+                       overlay_scene(i, s["title"], s.get("text", ""), work / f"ov{i:02d}.png"), sec))
+    scenes.append((background(cover_img, work / "bg99.jpg"), overlay_cta(work / "ov99.png", post.get("cta", "")), 3.4))
     post["credits"] = credits
     out = build(scenes, folder / "reel.mp4", work)
     # Kapak: ilk sahnenin yazılı hali

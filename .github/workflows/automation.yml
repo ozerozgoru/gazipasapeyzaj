@@ -3,14 +3,14 @@ name: Gazipaşa Peyzaj otomasyonu
 # Tüm saatler UTC. Türkiye = UTC+3.
 on:
   schedule:
-    # Her saat :23'te (TR 06:23–23:23): kuyruk yoksa üretir, saati gelen gönderiyi/Reels'i yayınlar.
+    # Her saat :05 ve :35'te (TR 06:05–00:35): bugünün içeriği yoksa üretir, saati gelen gönderi/hikâyeyi yayınlar.
     # GitHub zamanlayıcısı gecikebilir; cron-job.org ile workflow_dispatch tetiklemesi önerilir (README).
-    - cron: "23 3-20 * * *"
+    - cron: "5,35 3-21 * * *"
     - cron: "10 4 * * 1"          # Pazartesi 07:10 TR -> rapor + token yenileme
   workflow_dispatch:
     inputs:
       task:
-        description: "auto | generate | test-instagram | report"
+        description: "auto | generate | plan | test-instagram | report"
         required: true
         default: "auto"
 
@@ -32,6 +32,9 @@ jobs:
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
@@ -75,6 +78,10 @@ jobs:
       - name: Rapor
         if: steps.task.outputs.task == 'weekly' || steps.task.outputs.task == 'report'
         run: python src/main.py report
+
+      - name: Takvim
+        if: steps.task.outputs.task == 'plan' || steps.task.outputs.task == 'weekly'
+        run: python src/main.py plan
 
       - name: Instagram token yenile
         if: steps.task.outputs.task == 'weekly'

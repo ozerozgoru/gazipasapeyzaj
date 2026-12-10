@@ -72,6 +72,17 @@ def publish_carousel(image_urls: list[str], caption: str, ai_generated: bool = F
     return media_id
 
 
+def publish_image(image_url: str, caption: str, ai_generated: bool = False) -> str:
+    params = {"image_url": image_url, "caption": caption}
+    if ai_generated:
+        params["is_ai_generated"] = "true"
+    cid = _post(f"{_user()}/media", **params)["id"]
+    _wait(cid)
+    media_id = _post(f"{_user()}/media_publish", creation_id=cid)["id"]
+    log.info("Instagram tek görsel yayınlandı: %s", media_id)
+    return media_id
+
+
 def publish_story(image_url: str) -> str:
     cid = _post(f"{_user()}/media", media_type="STORIES", image_url=image_url)["id"]
     _wait(cid)

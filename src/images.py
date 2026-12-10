@@ -1,4 +1,6 @@
-"""Görsel bulma. Sıra (config.yaml > images.order):
+"""Görsel bulma.
+Yapay zekâ (config.yaml > images.ai_order): cloudflare (Workers AI FLUX) / pollinations — anahtar gerekir.
+Stok (config.yaml > images.order):
   nasa      -> NASA Image Library (anahtar gerekmez; NASA görselleri genelde kamu malı)
   wikimedia -> Wikimedia Commons (serbest lisanslı; atıf + lisans adı açıklamaya yazılır)
   pixabay   -> Pixabay (son çare; konuya uymayabilir)
@@ -120,3 +122,98 @@ def find_image(query: str, used: set[str], pillar: str | None = None) -> tuple[I
                 log.warning("%s hatası (%s): %s", name, q, e)
                 break
     raise LookupError(f"Hiçbir kaynakta görsel yok: {query}")
+
+
+# ---------- yapay zekâ görselleri ----------
+
+def _ai_prompt(prompt: str) -> str:
+    return f"{prompt.strip().rstrip('.')}. {CFG['images'].get('ai_style', '')}"[:1800]
+
+
+def cloudflare_ai(prompt: str, w: int, h: int) -> Image.Image:
+    import base64
+
+    acc, tok = env("CF_ACCOUNT_ID", required=False), env("CF_API_TOKEN", required=False)
+    if not (acc and tok):
+        raise LookupError("Cloudflare anahtarı yok")
+    r = requests.post(f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell",
+                      headers={"Authorization": f"Bearer {tok}"}, json={"prompt": _ai_prompt(prompt), "steps": 8},
+                      timeout=120)
+    r.raise_for_status()
+    return Image.open(io.BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB")
+
+
+def pollinations_ai(prompt: str, w: int, h: int) -> Image.Image:
+    from urllib.parse import quote
+
+    key = env("POLLINATIONS_API_KEY", required=False)
+    if not key:
+        raise LookupError("Pollinations anahtarı yok")
+    r = requests.get(f"https://gen.pollinations.ai/image/{quote(_ai_prompt(prompt))}",
+                     params={"model": "flux", "width": w, "height": h, "nologo": "true", "enhance": "false"},
+                     headers={"Authorization": f"Bearer {key}"}, timeout=180)
+    r.raise_for_status()
+    if not r.headers.get("content-type", "").startswith("image/"):
+        raise RuntimeError(f"Pollinations görsel döndürmedi: {r.text[:200]}")
+    return Image.open(io.BytesIO(r.content)).convert("RGB")
+
+
+AI_PROVIDERS = {"cloudflare": cloudflare_ai, "pollinations": pollinations_ai}
+
+
+def ai_available() -> bool:
+    return bool((env("CF_ACCOUNT_ID", required=False) and env("CF_API_TOKEN", required=False))
+                or env("POLLINATIONS_API_KEY", required=False))
+
+
+def ai_image(prompt: str, w: int = 1080, h: int = 1350) -> tuple[Image.Image, dict]:
+    last = None
+    for name in CFG["images"].get("ai_order", ["cloudflare", "pollinations"]):
+        try:
+            img = AI_PROVIDERS[name](prompt, w, h)
+            log.info("AI görsel (%s): %s", name, prompt[:70])
+            return img, {"provider": "Yapay zekâ", "photographer": "", "license": "AI", "ai": True}
+        except LookupError:
+            continue
+        except Exception as e:  # noqa: BLE001
+            last = e
+            log.warning("AI görsel hatası (%s): %s", name, e)
+    raise LookupError(f"AI görsel üretilemedi: {last}")
+
+
+def project_photo(used: set[str]):
+    """Gerçek proje/uygulama fotoğrafları (projects/ klasörü) hizmet içeriklerinde önceliklidir."""
+    from common import ROOT
+
+    files = sorted(p for p in (ROOT / "projects").glob("*") if p.suffix.lower() in (".jpg", ".jpeg", ".png"))
+    fresh = [p for p in files if p.name not in used]
+    if not fresh:
+        return None
+    pick = fresh[0]
+    used.add(pick.name)
+    return Image.open(pick).convert("RGB"), {"provider": "Gazipaşa Peyzaj", "photographer": "", "project": True}
+
+
+def find_visual(item: dict, category: str | None, used: set[str], w: int = 1080, h: int = 1350):
+    """Kategoriye göre kaynak: content_plan.yaml > categories.<id>.images = ai | stock.
+    AI istenip üretilemezse stok fotoğrafa, stok bulunamazsa (anahtar varsa) AI'ya döner."""
+    from common import PLAN
+
+    mode = PLAN.get("categories", {}).get(category or "", {}).get("images", "stock")
+    if category == "hizmet":
+        proj = project_photo(used)
+        if proj:
+            return proj
+    query = item.get("image_query") or item.get("title") or "garden"
+    prompt = item.get("ai_prompt") or ""
+    if mode == "ai" and prompt and ai_available():
+        try:
+            return ai_image(prompt, w, h)
+        except LookupError as e:
+            log.warning("%s — stok fotoğrafa dönülüyor", e)
+    try:
+        return find_image(query, used, category)
+    except LookupError:
+        if prompt and ai_available():
+            return ai_image(prompt, w, h)
+        raise
