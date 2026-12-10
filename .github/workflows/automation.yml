@@ -79,6 +79,10 @@ jobs:
         if: steps.task.outputs.task == 'weekly' || steps.task.outputs.task == 'report'
         run: python src/main.py report
 
+      - name: Yapay zekâ görsel testi
+        if: steps.task.outputs.task == 'test-ai'
+        run: python src/main.py test-ai
+
       - name: Takvim
         if: steps.task.outputs.task == 'plan' || steps.task.outputs.task == 'weekly'
         run: python src/main.py plan
