@@ -441,6 +441,17 @@ def cmd_preview(args) -> None:
     log.info("Önizleme hazır: %s", out)
 
 
+def cmd_test_ai(args) -> None:
+    """Yapay zekâ görsel bağlantı testi: tek bir konsept görsel üretip data/test_ai.jpg'ye kaydeder (paylaşmaz)."""
+    from images import ai_image
+
+    img, _ = ai_image("Modern Mediterranean villa garden in Gazipasa, Antalya: Olea europaea trees, Lavandula "
+                      "angustifolia borders, Rosmarinus officinalis, natural limestone stepping-stone path, corten "
+                      "steel planters, low-water gravel beds, soft golden-hour light, eye-level wide angle", 1080, 1350)
+    img.save(DATA / "test_ai.jpg", "JPEG", quality=90)
+    log.info("AI test görseli: data/test_ai.jpg (%dx%d)", img.width, img.height)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -451,6 +462,7 @@ def main() -> None:
     sub.add_parser("report").set_defaults(fn=cmd_report)
     a = sub.add_parser("auto"); a.add_argument("--no-jitter", action="store_true"); a.set_defaults(fn=cmd_auto)
     sub.add_parser("test-instagram").set_defaults(fn=cmd_test_instagram)
+    sub.add_parser("test-ai").set_defaults(fn=cmd_test_ai)
     sub.add_parser("refresh-ig-token").set_defaults(fn=cmd_refresh_ig_token)
     v = sub.add_parser("preview"); v.add_argument("post"); v.add_argument("images"); v.add_argument("--out", default="preview")
     v.add_argument("--format", choices=["reel", "carousel", "image"])
