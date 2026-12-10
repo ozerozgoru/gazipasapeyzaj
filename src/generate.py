@@ -26,6 +26,7 @@ Kurallar:
 - Amaç: işe yarar, kaydedilmeye değer bilgi. Her karede tek, uygulanabilir bir öneri.
 - DOĞRULUK: Yalnızca bahçecilikte yaygın kabul gören, emin olduğun bilgileri yaz. Kesin olmadığın
   dozaj, ölçü ve tarihleri yazma; "ilkbaharda", "toprak kuruyunca" gibi niteliksel anlat.
+  Yüzde, oran ve istatistik (ör. "%10 tasarruf") HİÇ yazma.
   Zehirli bitkiler konusunda (çocuk/evcil hayvan) dikkatli ol, emin değilsen o bitkiyi seçme.
 - FİRMA HAKKINDA UYDURMA YASAK: Fiyat, kampanya, indirim, müşteri yorumu, "X projemiz",
   yıl/tecrübe, ödül, garanti, referans yazma. Görseller stok fotoğraftır; onları firmanın işi gibi
@@ -236,6 +237,7 @@ REVIEW = """Sen titiz bir ziraat mühendisi ve editörsün. Sana Türkçe bir In
 (Gazipaşa/Antalya, Akdeniz iklimi). Her karedeki her öneriyi kontrol et:
 - Yanlış ya da bu iklime uymayan bahçe bilgisini düzelt ya da o kareyi çıkar.
 - Emin olmadığın dozaj, ölçü, tarih ve rakamları çıkar; cümleyi niteliksel ve doğru yeniden yaz.
+- Bütün yüzde, oran ve istatistikleri (%…, "… kat") çıkar.
 - Firma hakkında uydurma (fiyat, kampanya, müşteri yorumu, proje, yıl, garanti) varsa sil.
 - Görselleri firmanın kendi işi gibi sunan ifadeleri sil.
 - Karakter sınırlarını koru, en az 4 kare kalmalı; kalmıyorsa "reject": true yaz.
