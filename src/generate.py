@@ -30,6 +30,13 @@ Kurallar:
   kuruluş yılı, tecrübe yılı, ödül, garanti, referans yazma. Maliyet konusunda yalnızca maliyeti etkileyen
   etkenleri anlat, tutar verme. Görseller stok fotoğraf ya da yapay zekâ konsept görselidir; firmanın
   gerçek işi gibi sunma ("yaptığımız bahçe", "projemiz" deme; "konsept", "örnek tasarım" de).
+- HİZMETLER YALNIZCA ŞUNLAR: peyzaj mimarlığı, peyzaj tasarımı, kentsel tasarım, bitkisel tasarım, peyzaj
+  uygulaması, bahçe bakımı, hafriyat, arazi tesviyesi, mini ekskavatör. Bunların dışında bir hizmet (ör. ısıtmalı
+  kış bahçesi, havuz yapımı, sera kurulumu) sunuyormuş gibi yazma; bu konuları yalnızca bilgi olarak anlat.
+- TEKLİF UYDURMA YASAK: "ücretsiz", "bedava", "ücretsiz keşif/danışmanlık", indirim, kampanya, fırsat, hediye
+  yazma. İletişim çağrısı yalnızca "bize yazın", "DM'den ulaşın" gibi olsun.
+- ai_prompt her zaman AÇIK HAVA peyzaj sahnesi olsun (bahçe, teras, avlu, havuz çevresi, kent meydanı, arazi);
+  iç mekân, ofis, oda YOK. İş makinelerinde marka, logo ve yazı YOK (unbranded).
 - Başlık dikkat çekici ama yanıltıcı değil, en fazla 55 karakter; vurgulanacak 1-3 kelimeyi *yıldız* içine al.
   Sayılı başlıkta kare sayısı başlıktaki sayıya eşit olsun. Sahte aciliyet yok.
 - image_query: stok fotoğraf için 1-3 İngilizce kelime; karede anlatılan bitkiyi/sahneyi göstersin
@@ -397,6 +404,7 @@ def review_post(post: dict) -> dict:
     checked["format"] = post.get("format")
     for key in ("stories", "summary", "cta", "subtitle", "cover_ai_prompt"):
         checked.setdefault(key, post.get(key))
+    checked = scrub(checked)
     if checked.get("reject"):
         raise ValueError("Doğrulama editörü gönderiyi reddetti: " + "; ".join(checked.get("review_notes", [])))
     validate(checked)
@@ -415,6 +423,34 @@ def validate(post: dict) -> None:
     need = 1 if post.get("format") == "image" else 4
     if len(post["slides"]) < need:
         raise ValueError(f"En az {need} kare gerekli")
+
+
+BANNED = re.compile(r"ücretsiz|bedava|indirim|kampanya|fırsat|hediye|garanti|%\s*\d|\d+\s*%", re.I)
+
+
+def scrub(post: dict) -> dict:
+    """Kod düzeyinde son kontrol: uydurma teklif/ifade içeren cümleleri açıklama, çağrı ve hikâyelerden siler;
+    başlık ya da sayfa metninde varsa gönderiyi reddeder (yeniden üretilir)."""
+    def clean(text: str) -> str:
+        parts = re.split(r"(?<=[.!?])\s+", text or "")
+        return " ".join(p for p in parts if not BANNED.search(p)).strip()
+
+    for key in ("cover_headline", "subtitle", "summary"):
+        if BANNED.search(post.get(key) or ""):
+            raise ValueError(f"Yasaklı ifade ({key}): {post[key]}")
+    for s in post.get("slides", []):
+        if BANNED.search(f"{s.get('title', '')} {s.get('text', '')}"):
+            raise ValueError(f"Yasaklı ifade (sayfa): {s.get('title')}")
+    lines = [clean(line) if BANNED.search(line) else line for line in (post.get("caption") or "").split("\n")]
+    post["caption"] = "\n".join(lines)
+    if BANNED.search(post.get("cta") or ""):
+        post["cta"] = "Bahçeniz için bize DM'den ulaşabilirsiniz."
+    for st in post.get("stories") or []:
+        for k in ("title", "text"):
+            if BANNED.search(st.get(k) or ""):
+                st[k] = clean(st[k]) or ("Detaylar için bize DM'den ulaşın." if k == "text" else "")
+        st["options"] = [o for o in (st.get("options") or []) if not BANNED.search(o)]
+    return post
 
 
 def generate_day(plans: list[dict]) -> list[dict | None]:
