@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Tasarım Tercihi",
+    "text": "Konsept tasarımda hangi stil daha çekici?",
+    "options": [
+      "Modern",
+      "Klasik"
+    ],
+    "image_query": "modern vs classic garden",
+    "ai_prompt": "Split‑screen view: left side modern garden with minimalist concrete pavers, geometric water feature, succulents; right side classic garden with stone arches, rose hedges, and a fountain, both under Mediterranean light."
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "Squirrel_photos",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/architecture-building-skyscraper-7947727/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Peyzaj Mimarlığı Nedir, Neden Önemlidir?"
+}

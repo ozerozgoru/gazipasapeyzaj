@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Günlük Bitki: Lavanta",
+    "text": "Lavanta, kurak iklimde çiçek açar, toprak erozyonunu önler ve hoş koku yayar.",
+    "image_query": "lavender plant",
+    "ai_prompt": "Close‑up of a lavender (Lavandula angustifolia) clump on a sun‑baked limestone slab, with silver foliage and purple spikes, soft shadows, photorealistic.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "likesilkto",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/flowers-purple-garden-wisteria-4195181/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Peyzaj Mimarlığı Nedir, Neden Önemlidir?"
+}

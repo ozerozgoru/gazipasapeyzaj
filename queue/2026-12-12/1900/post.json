@@ -1,0 +1,156 @@
+{
+  "topic": "Peyzaj Mimarlığı Nedir, Neden Önemlidir?",
+  "category": "egitici",
+  "cover_headline": "6 *Adımda* Peyzaj Mimarlığı",
+  "subtitle": "Mekânı şekillendiren disiplin ve faydaları",
+  "cover_image_query": "landscape architecture concept",
+  "cover_ai_prompt": "Aerial view of a Mediterranean hillside site with a translucent overlay of a landscape master plan, showing contour lines, native stone terraces, drought‑tolerant shrubs (Lavandula angustifolia, Phlomis fruticosa), olive trees, and a winding gravel path. Soft golden hour light, photorealistic render, no people, no logos.",
+  "slides": [
+    {
+      "title": "Peyzaj Mimarlığı Nedir?",
+      "text": "Mekânın doğal ve yapısal unsurlarını estetik, işlevsel ve sürdürülebilir bir bütün haline getiren disiplin.",
+      "image_query": "conceptual landscape plan",
+      "ai_prompt": "Top‑down rendering of a conceptual landscape plan on a coastal plot, featuring layered zones: open lawn, stone pergola, native shrub borders, and water‑saving drip lines. Natural stone textures, warm Mediterranean light, photorealistic.",
+      "scene": "yalnızca Reels: çekim/hareket tarifi"
+    },
+    {
+      "title": "Mekân Analizi Neden Önemlidir?",
+      "text": "Toprak, iklim, güneş yönü ve mevcut bitki örtüsü incelenir; tasarımın temeli burada atılır.",
+      "image_query": "site analysis aerial",
+      "ai_prompt": "Aerial illustration of a site analysis map showing sun path diagrams, wind rose, soil texture zones, and existing vegetation patches on a limestone coastal terrain, rendered in realistic colors.",
+      "scene": "yalnızca Reels: çekim/hareket tarifi"
+    },
+    {
+      "title": "Konsept Tasarım Süreci",
+      "text": "İhtiyaç ve çevresel verilerle yaratıcı tema belirlenir; görsel sunumlar hazırlanır.",
+      "image_query": "conceptual design rendering",
+      "ai_prompt": "3‑D perspective of a conceptual garden design with a modern pergola, terraced planting beds of rosemary and thyme, natural stone steps, and a small reflective pool, bathed in late afternoon light.",
+      "scene": "yalnızca Reels: çekim/hareket tarifi"
+    },
+    {
+      "title": "Bitki Seçimi ve Yerleşimi",
+      "text": "Yerel, su tasarruflu ve kireçli toprakla uyumlu türler tercih edilir; katmanlama yapılır.",
+      "image_query": "planting scheme",
+      "ai_prompt": "Detailed planting scheme illustration showing layered arrangement of Lavandula, Salvia officinalis, Cistus, and dwarf olive trees on a sloping Mediterranean garden, with labeled zones and spacing, rendered in realistic style.",
+      "scene": "yalnızca Reels: çekim/hareket tarifi"
+    },
+    {
+      "title": "Sürdürülebilirlik ve Su Yönetimi",
+      "text": "Damla sulama, yağmur suyu toplama ve yerel su kaynakları verimli kullanılır.",
+      "image_query": "drip irrigation Mediterranean",
+      "ai_prompt": "Close‑up view of a drip irrigation system integrated into a Mediterranean garden bed, showing emitter tubes, mulch, and drought‑tolerant plants, under bright sun, photorealistic rendering.",
+      "scene": "yalnızca Reels: çekim/hareket tarifi"
+    },
+    {
+      "title": "Uygulama ve Bakım Aşamaları",
+      "text": "Zemin hazırlığı, bitki dikimi, düzenli budama ve toprak besleme planlı yürütülür.",
+      "image_query": "garden maintenance tools",
+      "ai_prompt": "Scene of a garden maintenance area with unbranded tools: pruning shears, shovel, compost bin, and a mulched planting bed ready for care, set in a sunny Mediterranean courtyard, realistic texture.",
+      "scene": "yalnızca Reels: çekim/hareket tarifi"
+    }
+  ],
+  "caption": "Peyzaj mimarlığı, yaşam alanlarını estetik ve işlevsel bir bütün haline getirir. Doğru analiz, konsept ve bitki seçimiyle sürdürülebilir bahçeler oluşturulur; su yönetimi ve bakım süreçleri uzun ömürlü sonuçlar sağlar. Bu 6 adımla projenizi planlayarak, Gazipaşa’nın sıcak‑kurak iklimine uygun bir tasarım elde edebilirsiniz. Yorumlarda favori adımınızı paylaşın.",
+  "cta": "Siz bahçenizde hangi adımı önceliklendirmek istersiniz?",
+  "hashtags": [
+    "#PeyzajMimarlığı",
+    "#LandscapeArchitecture",
+    "#Gazipaşa",
+    "#AkdenizPeyzaj"
+  ],
+  "summary": "Peyzaj mimarlığı, doğru adımlarla sürdürülebilir ve estetik bahçeler yaratır.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Günlük Bitki: Lavanta",
+      "text": "Lavanta, kurak iklimde çiçek açar, toprak erozyonunu önler ve hoş koku yayar.",
+      "image_query": "lavender plant",
+      "ai_prompt": "Close‑up of a lavender (Lavandula angustifolia) clump on a sun‑baked limestone slab, with silver foliage and purple spikes, soft shadows, photorealistic.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Tasarım Tercihi",
+      "text": "Konsept tasarımda hangi stil daha çekici?",
+      "options": [
+        "Modern",
+        "Klasik"
+      ],
+      "image_query": "modern vs classic garden",
+      "ai_prompt": "Split‑screen view: left side modern garden with minimalist concrete pavers, geometric water feature, succulents; right side classic garden with stone arches, rose hedges, and a fountain, both under Mediterranean light."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Yeni Yıl Planlaması",
+      "text": "Kış bahçenizi yeni yıl için planlamak ister misiniz? DM'den ulaşın.",
+      "image_query": "winter garden design",
+      "ai_prompt": "Winter garden scene with evergreen shrubs, ornamental grasses, subtle string lights, and a frost‑kissed stone pathway, set against a dusk sky on a coastal property.",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "İçerikte yüzde, oran, istatistik ve uydurma firma bilgisi bulunmadığı için kaldırılmadı",
+    "Metinlerdeki ifadeler iklime uygun, değişiklik yapılmadı",
+    "Hashtag sayısı 4 ile sınırlı",
+    "Caption ve story metinleri sade ve bilgilendirici",
+    "Tüm required alanlar korundu"
+  ],
+  "reject": false,
+  "pillar": "egitici",
+  "plan_source": "takvim",
+  "plan_topic": "Peyzaj mimarlığı nedir, neden önemlidir?",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "thommas68",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/background-landscape-skyscraper-4346700/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Engin_Akyurt",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/under-water-fashion-woman-1819586/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "8834113",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/ancient-roman-ancient-roman-4782059/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Wangphan",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/woman-butterflies-fashion-people-6588614/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "kirildobrev",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/farmer-agriculture-harvest-vietnam-4174969/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Shutterbug26",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/background-clean-connection-1239373/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Mariakray",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/gardening-backyard-gardening-tools-6803874/"
+    }
+  ],
+  "final_caption": "Peyzaj mimarlığı, yaşam alanlarını estetik ve işlevsel bir bütün haline getirir. Doğru analiz, konsept ve bitki seçimiyle sürdürülebilir bahçeler oluşturulur; su yönetimi ve bakım süreçleri uzun ömürlü sonuçlar sağlar. Bu 6 adımla projenizi planlayarak, Gazipaşa’nın sıcak‑kurak iklimine uygun bir tasarım elde edebilirsiniz. Yorumlarda favori adımınızı paylaşın.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #PeyzajMimarlığı #LandscapeArchitecture #Gazipaşa #AkdenizPeyzaj",
+  "kind": "post",
+  "time": "19:00",
+  "slot": "19:00",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

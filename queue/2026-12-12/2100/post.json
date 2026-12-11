@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Yeni Yıl Planlaması",
+    "text": "Kış bahçenizi yeni yıl için planlamak ister misiniz? DM'den ulaşın.",
+    "image_query": "winter garden design",
+    "ai_prompt": "Winter garden scene with evergreen shrubs, ornamental grasses, subtle string lights, and a frost‑kissed stone pathway, set against a dusk sky on a coastal property.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Peyzaj Mimarlığı Nedir, Neden Önemlidir?"
+}
