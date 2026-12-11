@@ -53,7 +53,7 @@ images:
   #   cloudflare  -> CF_ACCOUNT_ID + CF_API_TOKEN (Workers AI, FLUX.1 schnell, ücretsiz günlük kota)
   #   pollinations -> POLLINATIONS_API_KEY (enter.pollinations.ai)
   ai_order: ["cloudflare", "pollinations"]
-  ai_style: "photorealistic architectural landscape photography, professional landscape architecture render, natural daylight, high detail, no text, no watermark, no people"
+  ai_style: "photorealistic outdoor landscape architecture photography, professional landscape render, natural daylight, high detail, outdoor scene only, no interiors, unbranded machinery, no logos, no brand names, no text, no watermark, no people"
 
 render:
   width: 1080
