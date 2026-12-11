@@ -21,6 +21,9 @@
     "ai": true
   },
   "approved": true,
-  "instagram": null,
+  "instagram": {
+    "media_id": "18665176606004503",
+    "published_at": "2026-12-11T13:08:53.350885+03:00"
+  },
   "topic": "Gazipaşa Peyzaj Hizmetleri"
 }
