@@ -13,6 +13,10 @@
   },
   "credit": null,
   "approved": true,
-  "instagram": null,
-  "topic": "Peyzaj Mimarlığı Nedir, Neden Önemlidir?"
+  "instagram": {
+    "media_id": "18138490978668881",
+    "published_at": "2026-12-12T21:09:38.596365+03:00"
+  },
+  "topic": "Peyzaj Mimarlığı Nedir, Neden Önemlidir?",
+  "attempts": 1
 }
