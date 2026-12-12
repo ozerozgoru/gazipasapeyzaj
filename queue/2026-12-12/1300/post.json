@@ -21,6 +21,9 @@
     "url": "https://pixabay.com/photos/architecture-building-skyscraper-7947727/"
   },
   "approved": true,
-  "instagram": null,
+  "instagram": {
+    "media_id": "18451788670132703",
+    "published_at": "2026-12-12T13:07:35.413503+03:00"
+  },
   "topic": "Peyzaj Mimarlığı Nedir, Neden Önemlidir?"
 }
