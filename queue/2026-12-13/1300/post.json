@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Bitki Seçimi",
+    "text": "Hangisi sizin favoriniz?",
+    "options": [
+      "Lavanta",
+      "Zeytin"
+    ],
+    "image_query": "garden plant choice",
+    "ai_prompt": "Two side‑by‑side garden pots, left with lavender, right with wild olive sapling, winter garden background, neutral lighting, photorealistic."
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "eslfuntaiwan",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/quiz-test-exam-questionnaire-1373314/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Akdeniz İklimine Uygun 5 Bahçe Bitkisi"
+}

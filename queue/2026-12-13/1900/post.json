@@ -1,0 +1,143 @@
+{
+  "topic": "Akdeniz İklimine Uygun 5 Bahçe Bitkisi",
+  "category": "bitki",
+  "cover_headline": "5 *Akdeniz* Bahçe Bitkisi",
+  "subtitle": "Kış aylarında da dayanıklı, estetik ve su tasarruflu seçenekler",
+  "cover_image_query": "Mediterranean garden plants",
+  "cover_ai_prompt": "A sunlit Mediterranean garden in winter, showcasing five hardy plants: Lavandula angustifolia, Rosmarinus officinalis, Salvia officinalis, Olea europaea var. sylvestris, Aeonium arboreum. Natural stone pavers, reclaimed wood edging, corten steel planters, soft ambient lighting, low-angle view, photorealistic architectural landscape render, no people, no logos.",
+  "slides": [
+    {
+      "title": "Lavanta: Kışta Çiçek Açan Kokulu Bitki",
+      "text": "Lavandula angustifolia, hafif çiçekli ve aromatik bir çalıdır. Soğuk havalarda çiçek verir, toprak iyi drene olduğunda uzun ömürlü olur.",
+      "image_query": "lavender plant",
+      "ai_prompt": "Close-up of Lavandula angustifolia in a winter Mediterranean garden, purple spikes against dry, well‑drained soil, natural stone background, soft morning light, macro lens perspective, photorealistic render.",
+      "scene": "Reels: slow dolly forward across the lavender bed"
+    },
+    {
+      "title": "Biberiye: Tuzlu Rüzgârlara Dayanıklı",
+      "text": "Rosmarinus officinalis, tuzlu deniz havasına ve kireçli toprağa alışkındır. Düşük su ihtiyacı ve aromatik yapraklarıyla ideal bir seçimdir.",
+      "image_query": "rosemary shrub",
+      "ai_prompt": "Rosmarinus officinalis growing on a sloped garden near the sea, silver leaves catching a breezy winter light, rocky limestone soil, corten steel planter, photorealistic, wide angle.",
+      "scene": "Reels: lateral pan across rosemary row"
+    },
+    {
+      "title": "Ada Çamı (Salvia officinalis): Kuru Yazların Dostu",
+      "text": "Salvia officinalis, kuraklığa dayanıklı bir otlaktır. Kışın yaprakları yeşil kalır, çiçekleri mavi‑mor tonlarda açar.",
+      "image_query": "sage plant",
+      "ai_prompt": "Salvia officinalis in a winter garden, silvery foliage with subtle blue‑purple spikes, planted among natural stone tiles, warm dusk lighting, photorealistic, medium shot.",
+      "scene": "Reels: gentle upward tilt to reveal sage height"
+    },
+    {
+      "title": "Yabani Zeytin: Uzun Ömürlü Ağaç",
+      "text": "Olea europaea var. sylvestris, kireçli toprakta kök salar, tuzlu rüzgârlara dayanır ve kışın da yapraklarını tutar.",
+      "image_query": "wild olive tree",
+      "ai_prompt": "A small Olea europaea var. sylvestris tree in a winter Mediterranean courtyard, twisted trunk, evergreen leaves, surrounded by reclaimed wood benches, soft winter sun, photorealistic, low-angle view.",
+      "scene": "Reels: circular orbit around the olive tree"
+    },
+    {
+      "title": "Kırmızı Aeonium: Renk Patlaması",
+      "text": "Aeonium arboreum, kışın yaprakları kırmızı‑kırmızı renge bürünür, su tasarrufu sağlar ve çakıllı zeminde iyi gelişir.",
+      "image_query": "aeonium plant",
+      "ai_prompt": "Aeonium arboreum rosette in a winter garden, vibrant reddish foliage on a gravel bed, natural stone backdrop, subtle spotlights highlighting texture, photorealistic, close‑up perspective.",
+      "scene": "Reels: slow vertical slide over the aeonium rosette"
+    }
+  ],
+  "caption": "Kış aylarında bahçenizi renk ve yaşamla doldurmak ister misiniz? Akdeniz iklimine uygun bu beş dayanıklı bitki, tuzlu rüzgârlara, kireçli toprağa ve su tasarrufu ihtiyacına cevap verir. Lavanta aroması, biberiyenin aromatik yaprakları, ada çamının mavi‑mor çiçekleri, yabani zeytinin yıl boyunca yeşili ve kırmızı aeoniumun renk patlaması, kış bahçenize karakter katar. Sizin bahçenizde hangi bitkiyi tercih ederdiniz? Yorumlarda paylaşın. Bize DM'den ulaşabilirsiniz.",
+  "cta": "Siz bahçenizde hangi bitkiyi tercih ederdiniz?",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#GardenDesign",
+    "#MediterraneanPlants",
+    "#LandscapeArchitecture"
+  ],
+  "summary": "Akdeniz iklimine uygun beş dayanıklı bitkiyle kış bahçenizi canlandırın.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Kış İçin Lavanta Bakımı",
+      "text": "Lavantayı soğuk havalarda korumak için toprağı hafif nemli tutun ve aşırı sulamaktan kaçının.",
+      "image_query": "lavender winter",
+      "ai_prompt": "Lavender plant in a winter Mediterranean garden, light dusting of frost on purple spikes, dry yet slightly moist soil, soft diffused light, photorealistic.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Bitki Seçimi",
+      "text": "Hangisi sizin favoriniz?",
+      "options": [
+        "Lavanta",
+        "Zeytin"
+      ],
+      "image_query": "garden plant choice",
+      "ai_prompt": "Two side‑by‑side garden pots, left with lavender, right with wild olive sapling, winter garden background, neutral lighting, photorealistic."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Kış Bahçesi İlhamı",
+      "text": "Kışın da canlı renkler için bu bitkileri düşünün. Detay için DM'ye yazın.",
+      "image_query": "mediterranean winter garden",
+      "ai_prompt": "A panoramic view of a Mediterranean garden in winter, featuring lavender, rosemary, sage, wild olive, and aeonium, natural stone pathways, subtle evening glow, photorealistic.",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Üçüncü slayt başlığı, Salvia officinalis'in ot olduğu gerçeğine uygun şekilde \"Ada Çamı (Salvia officinalis): Kuru Yazların Dostu\" olarak güncellendi",
+    "Metinlerde yüzde, oran, tarih gibi kesin rakamlar çıkarıldı",
+    "İçerikte uydurma firma bilgisi, kampanya, fiyat vb. ifadeler bulunmadığı için ek bir değişiklik yapılmadı",
+    "Hashtag sayısı 4 ile sınırlı tutuldu",
+    "Caption ve story metinleri sadeleştirildi, abartılı reklam dili kaldırıldı"
+  ],
+  "reject": false,
+  "pillar": "bitki",
+  "plan_source": "takvim",
+  "plan_topic": "Akdeniz iklimine uygun 5 bahçe bitkisi",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "sarahdorweiler",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/palm-tree-plant-green-mediterranean-1484851/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "likesilkto",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/flowers-purple-garden-wisteria-4195181/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "matthiasboeckel",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/rosemary-blossom-bloom-seasoning-4912663/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "MiguelRCarbajal",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/sage-flowers-nature-medicinal-plant-7190317/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "fotoblend",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/mocker-yellow-warbler-bird-9573642/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Hans",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/aeonium-haworthii-succulent-plant-384520/"
+    }
+  ],
+  "final_caption": "Kış aylarında bahçenizi renk ve yaşamla doldurmak ister misiniz? Akdeniz iklimine uygun bu beş dayanıklı bitki, tuzlu rüzgârlara, kireçli toprağa ve su tasarrufu ihtiyacına cevap verir. Lavanta aroması, biberiyenin aromatik yaprakları, ada çamının mavi‑mor çiçekleri, yabani zeytinin yıl boyunca yeşili ve kırmızı aeoniumun renk patlaması, kış bahçenize karakter katar. Sizin bahçenizde hangi bitkiyi tercih ederdiniz? Yorumlarda paylaşın. Bize DM'den ulaşabilirsiniz.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #GardenDesign #MediterraneanPlants #LandscapeArchitecture",
+  "kind": "post",
+  "time": "19:00",
+  "slot": "19:00",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

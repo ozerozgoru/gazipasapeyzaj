@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Kış İçin Lavanta Bakımı",
+    "text": "Lavantayı soğuk havalarda korumak için toprağı hafif nemli tutun ve aşırı sulamaktan kaçının.",
+    "image_query": "lavender winter",
+    "ai_prompt": "Lavender plant in a winter Mediterranean garden, light dusting of frost on purple spikes, dry yet slightly moist soil, soft diffused light, photorealistic.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "99mimimi",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/woman-cup-portrait-new-year-5857889/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Akdeniz İklimine Uygun 5 Bahçe Bitkisi"
+}

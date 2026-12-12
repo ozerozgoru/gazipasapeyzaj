@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Kış Bahçesi İlhamı",
+    "text": "Kışın da canlı renkler için bu bitkileri düşünün. Detay için DM'ye yazın.",
+    "image_query": "mediterranean winter garden",
+    "ai_prompt": "A panoramic view of a Mediterranean garden in winter, featuring lavender, rosemary, sage, wild olive, and aeonium, natural stone pathways, subtle evening glow, photorealistic.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Akdeniz İklimine Uygun 5 Bahçe Bitkisi"
+}
