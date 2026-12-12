@@ -246,6 +246,20 @@ def cmd_publish_instagram(args) -> None:
     if not meta or not meta.get("approved") or meta.get("rejected") or meta.get("instagram"):
         log.info("%s yayınlanmayacak (onaysız, reddedilmiş ya da zaten yayınlanmış).", folder)
         return
+    meta["attempts"] = meta.get("attempts", 0) + 1
+    write_json(folder / "post.json", meta)
+    if meta["attempts"] > (1 if meta.get("kind") == "story" else 3):
+        log.warning("%s daha önce denendi; tekrar paylaşım riskine karşı atlanıyor.", folder)
+        meta["rejected"] = True
+        write_json(folder / "post.json", meta)
+        return
+    if meta.get("kind") != "story" and meta.get("final_caption"):
+        found = ig.find_published(meta["final_caption"])
+        if found:
+            log.warning("%s zaten yayınlanmış (%s); tekrar paylaşılmıyor.", folder, found)
+            meta["instagram"] = {"media_id": found, "published_at": now().isoformat(), "note": "önceki denemede yayınlanmış"}
+            write_json(folder / "post.json", meta)
+            return
     prefix = f"{folder.parent.name}/{folder.name}"
     if meta.get("kind") == "story":
         url = upload(folder / "story.jpg", f"{prefix}/story.jpg")
@@ -319,6 +333,8 @@ def cmd_auto(args) -> None:
             cmd_publish_instagram(types.SimpleNamespace(folder=str(folder)))
         except Exception as e:  # noqa: BLE001
             log.error("%s yayınlanamadı: %s", folder, e)
+            if "limit" in str(e).lower():
+                break
 
 
 def cmd_test_instagram(args) -> None:
