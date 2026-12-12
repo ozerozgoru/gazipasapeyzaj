@@ -18,6 +18,9 @@
     "url": "https://pixabay.com/photos/flowers-purple-garden-wisteria-4195181/"
   },
   "approved": true,
-  "instagram": null,
+  "instagram": {
+    "media_id": "18141442513636994",
+    "published_at": "2026-12-12T09:06:28.302295+03:00"
+  },
   "topic": "Peyzaj Mimarlığı Nedir, Neden Önemlidir?"
 }
