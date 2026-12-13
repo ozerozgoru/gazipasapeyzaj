@@ -18,6 +18,10 @@
     "url": "https://pixabay.com/photos/woman-cup-portrait-new-year-5857889/"
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Akdeniz İklimine Uygun 5 Bahçe Bitkisi"
+  "instagram": {
+    "media_id": "18137637652773076",
+    "published_at": "2026-12-13T09:08:32.305754+03:00"
+  },
+  "topic": "Akdeniz İklimine Uygun 5 Bahçe Bitkisi",
+  "attempts": 1
 }
