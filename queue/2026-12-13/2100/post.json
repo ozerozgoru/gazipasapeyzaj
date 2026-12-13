@@ -13,6 +13,10 @@
   },
   "credit": null,
   "approved": true,
-  "instagram": null,
-  "topic": "Akdeniz İklimine Uygun 5 Bahçe Bitkisi"
+  "instagram": {
+    "media_id": "18343488364279148",
+    "published_at": "2026-12-13T21:09:18.226575+03:00"
+  },
+  "topic": "Akdeniz İklimine Uygun 5 Bahçe Bitkisi",
+  "attempts": 1
 }
