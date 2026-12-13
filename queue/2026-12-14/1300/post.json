@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "A/B Tasarım",
+    "text": "Yürüyüş yolu mı yoksa su havuzu mu? Hangisini tercih edersiniz?",
+    "options": [
+      "Yürüyüş yolu",
+      "Su havuzu"
+    ],
+    "image_query": "garden comparison",
+    "ai_prompt": "Side-by-side winter garden concepts: left shows stone walkway with evergreen shrubs, right shows a small reflective pool edged with stone and low LED lighting, muted winter palette, photorealistic, no people, no branding."
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Modern Villa Bahçesi Tasarımı"
+}

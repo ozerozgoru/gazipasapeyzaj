@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Kış Bahçenizi Planlayın",
+    "text": "Yeni yıl öncesi bahçenizi yenilemek için bize DM'den ulaşın.",
+    "image_query": "modern garden dusk",
+    "ai_prompt": "Dusk winter scene of a modern villa garden, warm garden lights illuminating stone paths and evergreen trees, gentle mist, captured from a low angle, photorealistic, no humans, no logos.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Modern Villa Bahçesi Tasarımı"
+}

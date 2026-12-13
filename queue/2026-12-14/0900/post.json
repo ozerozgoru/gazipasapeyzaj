@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Kış Bitkisi: Lavanta",
+    "text": "Lavanta, soğuk havalarda da aromatik çiçek verir ve suyu az tüketir.",
+    "image_query": "lavender winter",
+    "ai_prompt": "Close-up of lavender (Lavandula angustifolia) in a winter garden, frosted leaves, soft diffuse light, subtle snow dust, photorealistic, no humans, no text.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Modern Villa Bahçesi Tasarımı"
+}

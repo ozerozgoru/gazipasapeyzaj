@@ -1,0 +1,143 @@
+{
+  "topic": "Modern Villa Bahçesi Tasarımı",
+  "category": "tasarim",
+  "cover_headline": "*Modern* Villa Bahçeniz İçin Kış İlhamı",
+  "subtitle": "Kış aylarında modern villanızın bahçesini sürdürülebilir ve estetik bir yaşam alanına dönüştürün.",
+  "cover_image_query": "modern villa garden",
+  "cover_ai_prompt": "A photorealistic winter garden of a modern Mediterranean villa, featuring low stone paving, evergreen Olea europaea trees, rosemary (Rosmarinus officinalis) and lavender (Lavandula angustifolia) borders, a discreet rainwater harvesting tank, subtle LED uplights, misty sky, soft natural light, captured from a low-angle wide shot, no people, no text, high detail.",
+  "slides": [
+    {
+      "title": "Yürüyüş Yolu",
+      "text": "Doğal taş yol, su tasarruflu damla sulama sistemiyle bütünleşiyor.",
+      "image_query": "stone pathway",
+      "ai_prompt": "Winter scene of a stone walkway in a modern villa garden, natural limestone slabs, flanked by Mediterranean pine (Pinus brutia) and rosemary, drip irrigation visible, low camera angle moving along the path, soft overcast light, photorealistic rendering, no humans, no signage.",
+      "scene": "Kamera düşük açıdan yürüyüş yolu boyunca yavaşça ilerler, taşların dokusunu ve yan bitkileri gösterir."
+    },
+    {
+      "title": "Kış Renk Paleti",
+      "text": "Gri çakıl zeminde çypress ve çam konileri renk katıyor.",
+      "image_query": "evergreen shrubs",
+      "ai_prompt": "Winter garden view with gray gravel ground, clusters of Pinus pinea and Pinus nigra providing structure, occasional winter flowering Cyclamen persicum, subtle frost on foliage, captured from a slightly elevated angle, soft diffuse light, photorealistic, no people, no logos.",
+      "scene": "Kamera hafifçe yukarıdan aşağı doğru dönerek çam ve ladin gruplarını ve çakıl zemini çerçeveye alır."
+    },
+    {
+      "title": "Su Tasarrufu Çözümü",
+      "text": "Yağmur suyu toplama tankı, bitkilere akıllı sulama sağlar.",
+      "image_query": "rainwater tank",
+      "ai_prompt": "Modern villa garden winter setting with a sleek, unbranded rainwater storage barrel beside a low stone wall, connected to drip lines irrigating lavender and rosemary, muted winter light, close-up perspective, photorealistic, no human presence, no text.",
+      "scene": "Kamera yakın çekimde tank ve sulama hatlarını gösterir, ardından tankın yanındaki bitkilere kayar."
+    },
+    {
+      "title": "Aydınlatma ve Atmosfer",
+      "text": "LED spot ışıklar geceleri sıcak bir ambiyans yaratır.",
+      "image_query": "garden lighting",
+      "ai_prompt": "Evening winter garden of a contemporary villa, subtle warm LED spotlights highlighting stone steps and evergreen shrubs, misty air, soft shadows, captured from a ground-level perspective looking up, photorealistic, no people, no branding.",
+      "scene": "Kamera yere yakın konumda ışıkların yanmasını izlerken hafif bir pan hareketi yapar."
+    },
+    {
+      "title": "Özet ve Uygulama",
+      "text": "Bu tasarım, kışın da canlı ve konforlu bir bahçe sunar.",
+      "image_query": "winter garden overview",
+      "ai_prompt": "Wide winter view of a modern villa garden, combining stone paths, evergreen trees, lavender borders, rainwater tank, and ambient lighting, under a pale winter sky, captured from a slight aerial angle, photorealistic, no humans, no logos.",
+      "scene": "Kamera yavaşça geniş açıyla tüm bahçeyi tarar, sahnenin bütünlüğünü vurgular."
+    }
+  ],
+  "caption": "Kışın da modern villanızın bahçesi bir sanat eseri gibi görünsün. Soğuk havalarda dayanıklı, suyu az tüketen lavanta, biberiye ve adaçayı gibi aromatik otlar; çam, çypress ve Akdeniz zeytin ağaçları yeşil bir çerçeve oluşturur. Damla sulama ve yağmur suyu toplama sistemleri, su tasarrufunu maksimize ederken bitkilerin ihtiyacını karşılar. Doğal taş ve çakıl zemini, gece aydınlatmasıyla birlikte hem estetik hem de fonksiyonel bir alan yaratır. Bu kış bahçesi tasarımı, sürdürülebilirlik ve konforu birleştirir. Bahçeniz için profesyonel peyzaj çözümleri hakkında bize DM'den ulaşabilirsiniz.\nEN: Winter garden design for modern villas, blending sustainability and style.",
+  "cta": "Bahçeniz için profesyonel peyzaj çözümleri hakkında bize DM'den ulaşabilirsiniz.",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#VillaPeyzaj",
+    "#PeyzajTasarımı",
+    "#AkdenizPeyzaj"
+  ],
+  "summary": "Kış temalı modern villa bahçesi, su tasarrufu ve estetiği bir arada sunar.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Kış Bitkisi: Lavanta",
+      "text": "Lavanta, soğuk havalarda da aromatik çiçek verir ve suyu az tüketir.",
+      "image_query": "lavender winter",
+      "ai_prompt": "Close-up of lavender (Lavandula angustifolia) in a winter garden, frosted leaves, soft diffuse light, subtle snow dust, photorealistic, no humans, no text.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "A/B Tasarım",
+      "text": "Yürüyüş yolu mı yoksa su havuzu mu? Hangisini tercih edersiniz?",
+      "options": [
+        "Yürüyüş yolu",
+        "Su havuzu"
+      ],
+      "image_query": "garden comparison",
+      "ai_prompt": "Side-by-side winter garden concepts: left shows stone walkway with evergreen shrubs, right shows a small reflective pool edged with stone and low LED lighting, muted winter palette, photorealistic, no people, no branding."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Kış Bahçenizi Planlayın",
+      "text": "Yeni yıl öncesi bahçenizi yenilemek için bize DM'den ulaşın.",
+      "image_query": "modern garden dusk",
+      "ai_prompt": "Dusk winter scene of a modern villa garden, warm garden lights illuminating stone paths and evergreen trees, gentle mist, captured from a low angle, photorealistic, no humans, no logos.",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Slide 1: Dwarf pine (Pinus mugo) replaced with Mediterranean pine (Pinus brutia) to suit Mediterranean climate.",
+    "Slide 2: Text changed from \"ladin ve çam\" to \"çypress ve çam\" for climate suitability.",
+    "Slide 2 scene description left unchanged as it still conveys the visual.",
+    "Caption: Minor wording adjustments for plant list consistency; no emojis or exaggerated claims added.",
+    "Ensured no percentages, fabricated company claims, or branding references remain."
+  ],
+  "reject": false,
+  "pillar": "tasarim",
+  "plan_source": "takvim",
+  "plan_topic": "Modern villa bahçesi tasarımı",
+  "credits": [
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    }
+  ],
+  "final_caption": "Kışın da modern villanızın bahçesi bir sanat eseri gibi görünsün. Soğuk havalarda dayanıklı, suyu az tüketen lavanta, biberiye ve adaçayı gibi aromatik otlar; çam, çypress ve Akdeniz zeytin ağaçları yeşil bir çerçeve oluşturur. Damla sulama ve yağmur suyu toplama sistemleri, su tasarrufunu maksimize ederken bitkilerin ihtiyacını karşılar. Doğal taş ve çakıl zemini, gece aydınlatmasıyla birlikte hem estetik hem de fonksiyonel bir alan yaratır. Bu kış bahçesi tasarımı, sürdürülebilirlik ve konforu birleştirir. Bahçeniz için profesyonel peyzaj çözümleri hakkında bize DM'den ulaşabilirsiniz.\nEN: Winter garden design for modern villas, blending sustainability and style.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller yapay zekâ ile hazırlanmış konsept tasarımlardır, gerçek bir uygulama değildir.\n\n#GazipaşaPeyzaj #VillaPeyzaj #PeyzajTasarımı #AkdenizPeyzaj",
+  "kind": "post",
+  "time": "20:30",
+  "slot": "20:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": true
+}
