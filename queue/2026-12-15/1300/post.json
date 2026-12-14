@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Hata Seçimi",
+    "text": "Bahçenizde en çok yaptığınız hata hangisi?",
+    "options": [
+      "Alan Seçimi",
+      "Su Yönetimi"
+    ],
+    "image_query": "garden mistake comparison",
+    "ai_prompt": "Split‑screen view of two garden sections: left shows a shaded, poorly lit planting area, right shows a well‑lit area with proper sun exposure, Mediterranean plants, winter setting, photorealistic, no branding."
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "sandid",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/wallaby-rednecked-wallaby-australia-593965/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Bahçe Düzenleme Hataları"
+}

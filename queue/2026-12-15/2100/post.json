@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Kış Bahçesi İpuçları",
+    "text": "Bu gönderideki hatalardan kaçınarak kış bahçenizi güçlendirin, detaylı bilgi için DM'den ulaşın.",
+    "image_query": "winter garden design",
+    "ai_prompt": "A cohesive winter garden design with evergreen shrubs, stone pathways, mulched beds, subtle lighting, Mediterranean backdrop, photorealistic render, no people or logos.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Bahçe Düzenleme Hataları"
+}

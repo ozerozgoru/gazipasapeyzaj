@@ -1,0 +1,155 @@
+{
+  "topic": "Bahçe Düzenleme Hataları",
+  "category": "egitici",
+  "cover_headline": "*6* Bahçe Düzenlemesinde Kaçınılması Gereken Hata",
+  "subtitle": "Kış aylarında bile bahçenizi verimli ve estetik tutmanın yolları",
+  "cover_image_query": "winter garden layout",
+  "cover_ai_prompt": "A photorealistic winter garden scene in Gazipaşa, showing a layout with highlighted problem areas: shaded planting zone, over‑crowded beds, unamended limestone soil, and missing drip irrigation. Include evergreen rosemary (Rosmarinus officinalis), lavender (Lavandula angustifoli), natural stone edging, soft overcast light, wide‑angle perspective, no people or logos.",
+  "slides": [
+    {
+      "title": "Yanlış Alan Seçimi",
+      "text": "Bahçenizi konumlandırırken güneş ışığı, rüzgar yönü ve toprak tipini göz ardı etmek, bitkilerin sağlığını olumsuz etkiler.",
+      "image_query": "sun exposure garden",
+      "ai_prompt": "Winter garden plot placed under heavy shade on limestone soil, Mediterranean climate, with rosemary and lavender showing stress, natural stone borders, diffuse light, photorealistic render, wide‑angle view, no humans or branding.",
+      "scene": "Reels: kamera yavaş pan hareketi"
+    },
+    {
+      "title": "Yetersiz Su Yönetimi",
+      "text": "Damla sulama sistemini ihmal etmek, özellikle sıcak ve kurak yazlarda su stresi yaratır; su tasarrufu önemlidir.",
+      "image_query": "drip irrigation garden",
+      "ai_prompt": "A Mediterranean garden in winter with visible drip irrigation lines missing, dry soil patches, hardy evergreen shrubs, soft morning light, photorealistic, close‑up on soil moisture contrast, no people.",
+      "scene": "Reels: kamera yavaş pan hareketi"
+    },
+    {
+      "title": "Yoğun Bitki Yoğunluğu",
+      "text": "Bitkileri çok sık dikmek kök rekabetine, hastalıklara ve bakım zorluğuna yol açar; aralarına yeterli boşluk bırakın.",
+      "image_query": "dense planting garden",
+      "ai_prompt": "Close‑up of an over‑crowded winter garden bed with rosemary, lavender, and thyme packed tightly, soil compaction visible, muted winter light, photorealistic, no humans, natural stone mulch at edges.",
+      "scene": "Reels: kamera yavaş pan hareketi"
+    },
+    {
+      "title": "Uygun Olmayan Toprak Düzenlemesi",
+      "text": "Kireçli toprakları iyileştirmeden doğrudan ekim yapmak, besin eksikliği ve su tutma sorunları doğurur.",
+      "image_query": "limestone soil garden",
+      "ai_prompt": "Winter garden bed on raw limestone soil, without organic amendment, showing sparse growth of rosemary and lavender, natural stone pathway, overcast sky, photorealistic, no people.",
+      "scene": "Reels: kamera yavaş pan hareketi"
+    },
+    {
+      "title": "Mevsim Dışı Bitki Seçimi",
+      "text": "Kışa dayanıklı olmayan türleri tercih etmek, soğukta yaprak dökülmesi ve ölüme neden olur; Akdeniz iklimine uygun çalıları seçin.",
+      "image_query": "non‑hardy plant garden",
+      "ai_prompt": "Winter garden showing a tender ornamental shrub wilting beside hardy rosemary and lavender, contrast of healthy vs. stressed plants, soft winter light, photorealistic, no branding.",
+      "scene": "Reels: kamera yavaş pan hareketi"
+    },
+    {
+      "title": "Bakım Planının Olmaması",
+      "text": "Düzenli budama, gübreleme ve mulçlama planı olmadan bahçe zamanla dağılır; yıl içinde bir bakım takvimi oluşturun.",
+      "image_query": "garden maintenance plan",
+      "ai_prompt": "A winter garden with neatly mulched beds, a small stack of organic compost, pruning shears beside evergreen shrubs, clear sky, photorealistic, no people, emphasizing organized maintenance tools.",
+      "scene": "Reels: kamera yavaş pan hareketi"
+    }
+  ],
+  "caption": "Bahçenizde karşılaşabileceğiniz 6 yaygın hatayı keşfedin. Doğru alan seçimi, etkili su yönetimi ve uygun bitki yoğunluğu, sağlıklı bir kış bahçesinin temelini oluşturur. Toprak iyileştirmesi, mevsim uygunluğu ve düzenli bakım planı olmadan uzun vadeli başarı elde etmek zor. Bu hatalardan kaçınarak bahçenizi yıl boyunca canlı tutabilirsiniz. Siz bahçenizde hangi hatayı sıkça yaşıyorsunuz? Yorumlarda paylaşın.",
+  "cta": "Siz bahçenizde hangi hatayı sıkça yaşıyorsunuz? Yorumlarda paylaşın.",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#PeyzajTasarımı",
+    "#BahçeDüzenleme",
+    "#LandscapeDesign"
+  ],
+  "summary": "6 temel hatadan kaçınarak kış bahçenizi güçlendirin.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Bitki Seçimi: Lavanta",
+      "text": "Lavanta, kışın hafif çiçek açar, toprak kuruluğuna dayanıklıdır; düzenli budama ile formunu koruyun.",
+      "image_query": "lavender plant",
+      "ai_prompt": "Close‑up of a healthy lavender (Lavandula angustifolia) shrub in a Mediterranean winter garden, limestone soil, soft morning light, photorealistic, no people.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Hata Seçimi",
+      "text": "Bahçenizde en çok yaptığınız hata hangisi?",
+      "options": [
+        "Alan Seçimi",
+        "Su Yönetimi"
+      ],
+      "image_query": "garden mistake comparison",
+      "ai_prompt": "Split‑screen view of two garden sections: left shows a shaded, poorly lit planting area, right shows a well‑lit area with proper sun exposure, Mediterranean plants, winter setting, photorealistic, no branding."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Kış Bahçesi İpuçları",
+      "text": "Bu gönderideki hatalardan kaçınarak kış bahçenizi güçlendirin, detaylı bilgi için DM'den ulaşın.",
+      "image_query": "winter garden design",
+      "ai_prompt": "A cohesive winter garden design with evergreen shrubs, stone pathways, mulched beds, subtle lighting, Mediterranean backdrop, photorealistic render, no people or logos.",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Metinlerde yüzde, oran ve istatistik gibi sayısal ifadeler kaldırıldı",
+    "Her slaytta iklime uygun öneriler korundu, yanlış bilgi bulunmadı",
+    "Caption ve hashtag düzenlendi, emoji ve aşırı reklam dili çıkarıldı",
+    "Story bölümlerindeki bilgiler iklime uygun ve doğrulandı"
+  ],
+  "reject": false,
+  "pillar": "egitici",
+  "plan_source": "takvim",
+  "plan_topic": "Bahçe düzenlemesinde yapılan 5 büyük hata",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "Couleur",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/viburnum-pink-branch-spring-white-10115799/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Chasing_Endless_Horizons",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/waterfall-cave-long-exposure-nature-10520849/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Shutterbug26",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/background-clean-connection-1239373/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "226926",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/bamboo-leaf-nature-zen-green-3298392/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "ChiemSeherin",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/coast-etretat-normandy-9707472/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "marri63",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/snail-plant-foliage-nature-green-8577681/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "ChiemSeherin",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/building-window-window-cleaner-8373618/"
+    }
+  ],
+  "final_caption": "Bahçenizde karşılaşabileceğiniz 6 yaygın hatayı keşfedin. Doğru alan seçimi, etkili su yönetimi ve uygun bitki yoğunluğu, sağlıklı bir kış bahçesinin temelini oluşturur. Toprak iyileştirmesi, mevsim uygunluğu ve düzenli bakım planı olmadan uzun vadeli başarı elde etmek zor. Bu hatalardan kaçınarak bahçenizi yıl boyunca canlı tutabilirsiniz. Siz bahçenizde hangi hatayı sıkça yaşıyorsunuz? Yorumlarda paylaşın.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #PeyzajTasarımı #BahçeDüzenleme #LandscapeDesign",
+  "kind": "post",
+  "time": "19:00",
+  "slot": "19:00",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
