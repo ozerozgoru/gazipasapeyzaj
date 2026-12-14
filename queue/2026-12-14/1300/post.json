@@ -21,6 +21,10 @@
     "ai": true
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Modern Villa Bahçesi Tasarımı"
+  "instagram": {
+    "media_id": "18161286157578678",
+    "published_at": "2026-12-14T13:09:49.352503+03:00"
+  },
+  "topic": "Modern Villa Bahçesi Tasarımı",
+  "attempts": 1
 }
