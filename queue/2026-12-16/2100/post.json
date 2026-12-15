@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Kış Bahçenize Renk Katın",
+    "text": "Strelitzia ile kışın da canlı bir bahçe oluşturun. DM'den sorularınızı bekliyoruz.",
+    "image_query": "strelitzia winter garden",
+    "ai_prompt": "Strelitzia reginae in a winter Mediterranean garden, muted sky, frosty hints, vibrant bracts stand out, realistic rendering, no people.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Strelitzia Cennet Kuşu"
+}

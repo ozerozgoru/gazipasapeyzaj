@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Strelitzia Bakım İpucu",
+    "text": "Sulama ihtiyacı azdır; toprak kuruduğunda hafifçe su verin.",
+    "image_query": "strelitzia watering tip",
+    "ai_prompt": "Strelitzia reginae with a small watering can beside it, dry Mediterranean soil, soft winter light, photorealistic, no people.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "IstvánKopeczny",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/large-marble-large-marble-butterfly-7958534/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Strelitzia Cennet Kuşu"
+}

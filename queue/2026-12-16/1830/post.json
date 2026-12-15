@@ -1,0 +1,98 @@
+{
+  "topic": "Strelitzia Cennet Kuşu",
+  "category": "bitki",
+  "cover_headline": "3 *Strelitzia* Cennet Kuşu",
+  "subtitle": "Strelitzia reginae",
+  "cover_image_query": "strelitzia garden mediterranean",
+  "cover_ai_prompt": "A photorealistic Mediterranean garden scene in winter light, featuring mature Strelitzia reginae plants with large orange‑blue bracts, natural stone paving, weathered corten steel planters, a simple wooden bench, surrounding low‑maintenance shrubs, dry soil texture, soft shadows, wide angle, no people, no logos.",
+  "slides": [
+    {
+      "title": "Güneş",
+      "text": "Tam güneş, hafif gölge toleranslı",
+      "image_query": "strelitzia full sun garden",
+      "ai_prompt": "Close‑up of Strelitzia reginae under full sun, bright Mediterranean sky, vivid bracts, dry well‑drained soil, natural stone background, photorealistic, no people.",
+      "scene": "none"
+    },
+    {
+      "title": "Su",
+      "text": "Düşük sulama, toprak kurudukça sulayın",
+      "image_query": "strelitzia drought tolerant",
+      "ai_prompt": "Strelitzia reginae in a drought‑tolerant garden, showing dry soil surface, occasional drip irrigation tip, natural stone mulch, realistic lighting, no humans.",
+      "scene": "none"
+    },
+    {
+      "title": "Toprak",
+      "text": "İyi drene, kireçli",
+      "image_query": "strelitzia limestone soil",
+      "ai_prompt": "Strelitzia reginae planted in well‑drained calcareous soil, visible stone fragments, Mediterranean setting, close view of root zone, photorealistic, no people.",
+      "scene": "none"
+    }
+  ],
+  "caption": "Strelitzia reginae, Cennet kuşu olarak da bilinen bu egzotik bitki, Gazipaşa’nın sıcak‑kurak iklimine uyum sağlayabilir. Tam güneş ve iyi drene, kireçli toprak tercih eder; su ihtiyacı düşüktür, toprak kuruduğunda sulayın. 1,5‑2 m yüksekliğe ulaşabilir, erken ilkbaharda çiçek açar ve hafif bir soğuğa dayanabilir. Çeşitli Akdeniz bahçelerinde, su kenarı ve oturma alanı etrafında görsel odak noktası olarak kullanılabilir. Bakım için yaprakları tozdan arındırın, kök çürümemesi için su birikintisini önleyin.",
+  "cta": "Strelitzia’yı bahçenizde görmek ister misiniz? Yorumlarda paylaşın.",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#LandscapeDesign",
+    "#GardenDesign",
+    "#BitkiTasarımı"
+  ],
+  "summary": "Strelitzia reginae, Akdeniz iklimine uygun, düşük bakım gerektiren çarpıcı bir seçim.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Strelitzia Bakım İpucu",
+      "text": "Sulama ihtiyacı azdır; toprak kuruduğunda hafifçe su verin.",
+      "image_query": "strelitzia watering tip",
+      "ai_prompt": "Strelitzia reginae with a small watering can beside it, dry Mediterranean soil, soft winter light, photorealistic, no people.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Konum Seçimi",
+      "text": "Bahçenizin hangi bölgesine ekmek istersiniz?",
+      "options": [
+        "Güneşli köşe",
+        "Gölgelik alan"
+      ],
+      "image_query": "strelitzia garden placement",
+      "ai_prompt": "Two side‑by‑side garden sections, one fully sunny with Strelitzia, the other partially shaded, Mediterranean backdrop, photorealistic, no humans."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Kış Bahçenize Renk Katın",
+      "text": "Strelitzia ile kışın da canlı bir bahçe oluşturun. DM'den sorularınızı bekliyoruz.",
+      "image_query": "strelitzia winter garden",
+      "ai_prompt": "Strelitzia reginae in a winter Mediterranean garden, muted sky, frosty hints, vibrant bracts stand out, realistic rendering, no people.",
+      "options": []
+    }
+  ],
+  "format": "image",
+  "review_notes": [
+    "Slide 2 sulama talimatı netleştirildi: ‘toprak kurudukça sulayın’ olarak güncellendi.",
+    "Slide 1 gölge toleransı ifadesi daha açıklayıcı hâle getirildi.",
+    "Caption’da ölçü belirsizliği kaldırıldı, ‘1,5‑2 m yüksekliğe ulaşabilir’ olarak revize edildi.",
+    "Hashtag sayısı 4 ile sınırlı tutularak değişiklik yapılmadı."
+  ],
+  "reject": false,
+  "pillar": "bitki",
+  "plan_source": "takvim",
+  "plan_topic": "Bitki tanıtımı: Strelitzia – Cennet kuşu",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "blueMix",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/flower-plant-leaves-flora-botany-7952897/"
+    }
+  ],
+  "final_caption": "Strelitzia reginae, Cennet kuşu olarak da bilinen bu egzotik bitki, Gazipaşa’nın sıcak‑kurak iklimine uyum sağlayabilir. Tam güneş ve iyi drene, kireçli toprak tercih eder; su ihtiyacı düşüktür, toprak kuruduğunda sulayın. 1,5‑2 m yüksekliğe ulaşabilir, erken ilkbaharda çiçek açar ve hafif bir soğuğa dayanabilir. Çeşitli Akdeniz bahçelerinde, su kenarı ve oturma alanı etrafında görsel odak noktası olarak kullanılabilir. Bakım için yaprakları tozdan arındırın, kök çürümemesi için su birikintisini önleyin.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #LandscapeDesign #GardenDesign #BitkiTasarımı",
+  "kind": "post",
+  "time": "18:30",
+  "slot": "18:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

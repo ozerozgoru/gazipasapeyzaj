@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Konum Seçimi",
+    "text": "Bahçenizin hangi bölgesine ekmek istersiniz?",
+    "options": [
+      "Güneşli köşe",
+      "Gölgelik alan"
+    ],
+    "image_query": "strelitzia garden placement",
+    "ai_prompt": "Two side‑by‑side garden sections, one fully sunny with Strelitzia, the other partially shaded, Mediterranean backdrop, photorealistic, no humans."
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "ViJakob",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/parrot-flower-exotic-bright-flower-4789736/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Strelitzia Cennet Kuşu"
+}
