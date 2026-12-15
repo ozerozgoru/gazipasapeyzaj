@@ -150,6 +150,21 @@
   "time": "19:00",
   "slot": "19:00",
   "approved": true,
-  "instagram": null,
-  "ai_generated": false
+  "instagram": {
+    "media_id": "17959852641036757",
+    "published_at": "2026-12-15T19:07:15.635329+03:00",
+    "permalink": "https://www.instagram.com/p/Dg-a4NHjjHl/",
+    "image_urls": [
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@dd4b810d99de43bf39a7f444e04df8429f024e17/queue/2026-12-15/1900/00_cover.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@dd4b810d99de43bf39a7f444e04df8429f024e17/queue/2026-12-15/1900/01.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@dd4b810d99de43bf39a7f444e04df8429f024e17/queue/2026-12-15/1900/02.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@dd4b810d99de43bf39a7f444e04df8429f024e17/queue/2026-12-15/1900/03.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@dd4b810d99de43bf39a7f444e04df8429f024e17/queue/2026-12-15/1900/04.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@dd4b810d99de43bf39a7f444e04df8429f024e17/queue/2026-12-15/1900/05.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@dd4b810d99de43bf39a7f444e04df8429f024e17/queue/2026-12-15/1900/06.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@dd4b810d99de43bf39a7f444e04df8429f024e17/queue/2026-12-15/1900/99_cta.jpg"
+    ]
+  },
+  "ai_generated": false,
+  "attempts": 1
 }
