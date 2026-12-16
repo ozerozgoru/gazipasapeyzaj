@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Kış Bahçesi Reels",
+    "text": "Kış bahçeniz için iki konsepti izleyin ve favorinizi seçin.",
+    "image_query": "winter garden concept",
+    "ai_prompt": "Open-air winter garden with two contrasting design sections, one with evergreen shrubs and stone, the other with Mediterranean shrubs and wooden deck, soft evening light, photorealistic, no people.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Kış Bahçesi A/B Tasarımı"
+}

@@ -1,0 +1,155 @@
+{
+  "topic": "Kış Bahçesi A/B Tasarımı",
+  "category": "tasarim",
+  "cover_headline": "*Kış* Bahçenizi Yeniden Keşfedin",
+  "subtitle": "Gazipaşa’da soğuk aylar için iki farklı bahçe konsepti",
+  "cover_image_query": "winter garden mediterranean",
+  "cover_ai_prompt": "Open-air winter garden in Gazipaşa, Antalya. Soft low winter light, evergreen rosemary (Rosmarinus officinalis), lavender (Lavandula angustifolia), stone pavers, corten steel edging, mulched beds, distant sea horizon, photorealistic architectural landscape render, no people, no logos.",
+  "slides": [
+    {
+      "title": "A – Yeşil Konsept",
+      "text": "Kalıcı yeşillik ve taş yürüme yolu ile sıcaklık korunur.",
+      "image_query": "evergreen garden design",
+      "ai_prompt": "Winter garden scene A, evergreen shrubs like Cupressus macrocarpa and rosemary, natural stone path, corten steel borders, gentle winter sun, low angle view, photorealistic render, no people, Mediterranean coast backdrop.",
+      "scene": "slow dolly forward along stone path, slight pan right"
+    },
+    {
+      "title": "B – Akdeniz Konsept",
+      "text": "Sıcak tonlu Akdeniz çalıları ve ahşap teras.",
+      "image_query": "Mediterranean shrub garden",
+      "ai_prompt": "Winter garden scene B, Mediterranean shrubs such as Olea europaea, Pittosporum tobira, terracotta planters, wooden deck, soft winter light, wide shot from elevated angle, photorealistic, no humans, sea view in background.",
+      "scene": "steady aerial tilt down to deck, gentle orbit around shrubs"
+    },
+    {
+      "title": "A – Detaylar",
+      "text": "Lavanta ve biberiye ile aromatik alanlar.",
+      "image_query": "rosemary lavender stone",
+      "ai_prompt": "Close-up of rosemary (Rosmarinus officinalis) and lavender (Lavandula angustifolia) planted between natural stone slabs, frosted ground, winter light, macro perspective, photorealistic, no people.",
+      "scene": "slow push in to plant details, focus shift"
+    },
+    {
+      "title": "B – Detaylar",
+      "text": "Zeytin ve çalı gruplarıyla renk katma.",
+      "image_query": "oleander pittosporum winter",
+      "ai_prompt": "Close view of winter olive tree (Olea europaea) and Pittosporum tobira, dusted with light frost, wooden deck edge, soft shadows, photorealistic, no humans.",
+      "scene": "handheld steady cam glide across foliage"
+    },
+    {
+      "title": "Su Yönetimi",
+      "text": "Damla sulama ve malçla su tasarrufu sağlayın.",
+      "image_query": "drip irrigation mulching",
+      "ai_prompt": "Winter garden irrigation layout, drip lines beneath mulched beds, stone edging, low winter sun, top-down view, photorealistic, no people.",
+      "scene": "top-down drone-like sweep over irrigation layout"
+    },
+    {
+      "title": "Kış Bakımı",
+      "text": "Budama ve koruyucu örtüyle bitkileri güçlendirin.",
+      "image_query": "winter pruning evergreen",
+      "ai_prompt": "Gardener's tools beside pruned evergreen shrubs, protective burlap covering, winter light, ground covered with pine needles, photorealistic, no people.",
+      "scene": "slow pan right across tools and covered plants"
+    }
+  ],
+  "caption": "Kış aylarında bahçenizi hem estetik hem fonksiyonel kılmak için iki farklı tasarım seçeneği sunuyoruz. A konseptinde kalıcı yeşillik ve taş yürüme yolu, B konseptinde ise sıcak tonlu Akdeniz çalıları ve ahşap teras yer alıyor. Her iki tasarımda da damla sulama, malçlama ve doğru budama teknikleriyle su tüketimini azaltıp bitkilerin dayanıklılığını artırabilirsiniz. Kış bahçeniz için en uygun yaklaşımı yorumlarda paylaşın.",
+  "cta": "Siz hangi konsepti tercih ederdiniz?",
+  "hashtags": [
+    "#Gazipaşa",
+    "#PeyzajTasarımı",
+    "#BahçeBakımı",
+    "#LandscapeDesign"
+  ],
+  "summary": "İki farklı kış bahçesi tasarımıyla sıcak ve fonksiyonel alanlar yaratın.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Kışa Dayanıklı Bitki",
+      "text": "Cupressus macrocarpa, soğuk havada bile dayanıklı bir çamdır, toprak erozyonunu önler.",
+      "image_query": "cypress winter",
+      "ai_prompt": "Winter garden featuring Cupressus macrocarpa, frost-covered branches, rocky soil, soft winter light, photorealistic landscape render, no people.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Yürüme Yolu Seçimi",
+      "text": "Doğal taş mı, ahşap teras mı?",
+      "options": [
+        "Doğal taş",
+        "Ahşap teras"
+      ],
+      "image_query": "stone deck wood deck",
+      "ai_prompt": "Side-by-side view of natural stone pathway and wooden deck in a winter garden setting, light dusted snow, photorealistic, no people."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Kış Bahçesi Reels",
+      "text": "Kış bahçeniz için iki konsepti izleyin ve favorinizi seçin.",
+      "image_query": "winter garden concept",
+      "ai_prompt": "Open-air winter garden with two contrasting design sections, one with evergreen shrubs and stone, the other with Mediterranean shrubs and wooden deck, soft evening light, photorealistic, no people.",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Metinlerde yüzde, oran ve istatistik bulunmadığı için çıkarılmadı",
+    "Herhangi bir yanlış iklim uyumsuzluğu tespit edilmedi",
+    "Emoji ve aşırı reklam dili bulunmadığından değiştirilmedi",
+    "Hashtag sayısı 4 ile sınırlı, değişiklik yapılmadı"
+  ],
+  "reject": false,
+  "pillar": "tasarim",
+  "plan_source": "takvim",
+  "plan_topic": "A veya B: Hangi bahçeyi tercih ederdiniz?",
+  "credits": [
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    }
+  ],
+  "final_caption": "Kış aylarında bahçenizi hem estetik hem fonksiyonel kılmak için iki farklı tasarım seçeneği sunuyoruz. A konseptinde kalıcı yeşillik ve taş yürüme yolu, B konseptinde ise sıcak tonlu Akdeniz çalıları ve ahşap teras yer alıyor. Her iki tasarımda da damla sulama, malçlama ve doğru budama teknikleriyle su tüketimini azaltıp bitkilerin dayanıklılığını artırabilirsiniz. Kış bahçeniz için en uygun yaklaşımı yorumlarda paylaşın.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller yapay zekâ ile hazırlanmış konsept tasarımlardır, gerçek bir uygulama değildir.\n\n#GazipaşaPeyzaj #Gazipaşa #PeyzajTasarımı #BahçeBakımı #LandscapeDesign",
+  "kind": "post",
+  "time": "20:30",
+  "slot": "20:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": true
+}

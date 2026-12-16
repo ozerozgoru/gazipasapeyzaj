@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Kışa Dayanıklı Bitki",
+    "text": "Cupressus macrocarpa, soğuk havada bile dayanıklı bir çamdır, toprak erozyonunu önler.",
+    "image_query": "cypress winter",
+    "ai_prompt": "Winter garden featuring Cupressus macrocarpa, frost-covered branches, rocky soil, soft winter light, photorealistic landscape render, no people.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Kış Bahçesi A/B Tasarımı"
+}

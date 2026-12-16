@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Yürüme Yolu Seçimi",
+    "text": "Doğal taş mı, ahşap teras mı?",
+    "options": [
+      "Doğal taş",
+      "Ahşap teras"
+    ],
+    "image_query": "stone deck wood deck",
+    "ai_prompt": "Side-by-side view of natural stone pathway and wooden deck in a winter garden setting, light dusted snow, photorealistic, no people."
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Kış Bahçesi A/B Tasarımı"
+}
