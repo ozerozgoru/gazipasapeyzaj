@@ -93,6 +93,14 @@
   "time": "18:30",
   "slot": "18:30",
   "approved": true,
-  "instagram": null,
-  "ai_generated": false
+  "instagram": {
+    "media_id": "18204690883378852",
+    "published_at": "2026-12-16T18:50:51.703450+03:00",
+    "permalink": "https://www.instagram.com/p/DhA9zPajgHO/",
+    "image_urls": [
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@b91eb8a84c50507507cc102771e9ee02cae7705e/queue/2026-12-16/1830/00_cover.jpg"
+    ]
+  },
+  "ai_generated": false,
+  "attempts": 1
 }
