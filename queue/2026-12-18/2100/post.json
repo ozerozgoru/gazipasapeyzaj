@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Yeni Yıl İçin Hazır mısınız?",
+    "text": "Küçük bahçenizi yeni yıl öncesi büyütmek için bize DM'den ulaşın.",
+    "image_query": "winter garden decor",
+    "ai_prompt": "Cozy winter garden with decorative lights, small evergreen shrubs, terracotta pots, subtle snow, soft ambient lighting, photorealistic architectural landscape, Mediterranean setting, no people, no logos.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Küçük Bahçe Tasarım Teknikleri"
+}

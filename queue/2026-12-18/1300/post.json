@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Tasarım Seçimi",
+    "text": "A) Katmanlı basamaklar B) Dikey yeşillik",
+    "options": [
+      "Katmanlı basamaklar",
+      "Dikey yeşillik"
+    ],
+    "image_query": "garden design options",
+    "ai_prompt": "Side-by-side winter garden concepts: left shows stepped stone planters, right shows vertical wall garden with ivy and lavender, muted sky, photorealistic render, Mediterranean vibe, no humans, no branding."
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Küçük Bahçe Tasarım Teknikleri"
+}

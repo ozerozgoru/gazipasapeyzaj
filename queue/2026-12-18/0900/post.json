@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Kış Bitkisi",
+    "text": "Lavanta, soğuk havalarda da hoş kokusunu korur; hafif sulama yeterlidir.",
+    "image_query": "lavender winter",
+    "ai_prompt": "Winter garden close-up of lavender (Lavandula angustifolia) with frosted leaves, soft morning light, surrounding stone mulch, photorealistic, Mediterranean context, no people, no logos.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Küçük Bahçe Tasarım Teknikleri"
+}

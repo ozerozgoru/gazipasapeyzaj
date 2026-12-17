@@ -1,0 +1,155 @@
+{
+  "topic": "Küçük Bahçe Tasarım Teknikleri",
+  "category": "tasarim",
+  "cover_headline": "*Küçük* Bahçeniz İçin *6* Tasarım Tekniği",
+  "subtitle": "Sınırlı alanda ferah ve fonksiyonel bir yaşam alanı yaratın",
+  "cover_image_query": "compact garden",
+  "cover_ai_prompt": "A photorealistic winter Mediterranean garden on a small lot, low-angle view, featuring Lavandula angustifolia, Rosmarinus officinalis, dwarf olive (Olea europaea var. sylvestris), natural stone pavers, terracotta planters, white gravel, subtle uplighting, misty sky, no people, no logos, natural light.",
+  "slides": [
+    {
+      "title": "Katmanlı Yükseltiler",
+      "text": "Farklı yüksekliklerde taş ve ahşap basamaklar ekleyerek görsel derinlik kazandırın.",
+      "image_query": "raised garden steps",
+      "ai_prompt": "Winter garden scene with stepped stone and reclaimed wood planters, dwarf olive trees, rosemary, and lavender borders, natural stone pavers, soft shadows, low camera angle, photorealistic render, Mediterranean context, no humans, no branding.",
+      "scene": "yalnızca Reels: çekim/hareket tarifi"
+    },
+    {
+      "title": "Ayna ve Su Özelliği",
+      "text": "Düşük profilli su birikintisi ve ayna ile alan algısını iki katına çıkarın.",
+      "image_query": "garden mirror water",
+      "ai_prompt": "Compact garden winter setting with a shallow reflective water basin and a decorative mirror, surrounded by sage, lavender, and dwarf citrus, stone edging, subtle frost, soft daylight, photorealistic architectural landscape render, no people, no logos.",
+      "scene": "yalnızca Reels: çekim/hareket tarifi"
+    },
+    {
+      "title": "Dikey Yeşillik",
+      "text": "Duvar ve çit üzerine sarmaşık ve lavanta gibi dayanıklı bitkiler ekleyin.",
+      "image_query": "vertical garden",
+      "ai_prompt": "Small garden winter view featuring a vertical garden on a stone wall, climbing ivy (Hedera helix) and lavender (Lavandula angustifolia), terracotta pots, muted sky, low-angle perspective, photorealistic, Mediterranean vibe, no humans, no branding.",
+      "scene": "yalnızca Reels: çekim/hareket tarifi"
+    },
+    {
+      "title": "Çok Fonksiyonlu Mobilya",
+      "text": "Katlanabilir oturma grubu ve depolama kutularıyla alanı verimli kullanın.",
+      "image_query": "foldable garden furniture",
+      "ai_prompt": "Winter compact garden with foldable wooden bench, integrated storage boxes, dwarf olive shrubs, rosemary, stone pathway, soft evening light, photorealistic architectural render, Mediterranean setting, no people, no logos.",
+      "scene": "yalnızca Reels: çekim/hareket tarifi"
+    },
+    {
+      "title": "Renkli Saksı Grupları",
+      "text": "Farklı boyut ve renklerde seramik saksılarla renk patlaması yaratın.",
+      "image_query": "colorful garden pots",
+      "ai_prompt": "Close-up of a small winter garden corner with assorted colorful ceramic pots, planting lavender, sage, and dwarf citrus, white gravel, natural stone backdrop, diffused daylight, photorealistic render, Mediterranean context, no humans, no branding.",
+      "scene": "yalnızca Reels: çekim/hareket tarifi"
+    },
+    {
+      "title": "Işıklandırma Katmanları",
+      "text": "LED şerit ve fenerle akşamları da bahçeniz kullanılabilir hâle gelir.",
+      "image_query": "garden lighting winter",
+      "ai_prompt": "Evening winter garden scene with layered LED strip lighting along stone path, lanterns on low tables, dwarf olive trees, rosemary, soft snow dust, photorealistic architectural landscape render, Mediterranean feel, no people, no logos.",
+      "scene": "yalnızca Reels: çekim/hareket tarifi"
+    }
+  ],
+  "caption": "Küçük bir bahçeyi geniş bir sahneye dönüştürmek, doğru tekniklerle mümkündür. Katmanlı yükseltiler, yansıtıcı su öğeleri ve dikey yeşillik alan algısını artırırken, çok fonksiyonlu mobilyalar ve renkli saksılar kullanım rahatlığı sağlar. Işık katmanları ise kış akşamlarını uzatır. Sizin bahçenizde hangi tekniği önceliklendirirsiniz? EN: Transform small gardens into spacious retreats with smart design.",
+  "cta": "Siz hangi tasarım tekniğini denemek istersiniz?",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#VillaPeyzaj",
+    "#LandscapeDesign",
+    "#GardenDesign"
+  ],
+  "summary": "Doğru tasarım teknikleriyle küçük bahçeniz büyük bir yaşam alanına dönüşür.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Kış Bitkisi",
+      "text": "Lavanta, soğuk havalarda da hoş kokusunu korur; hafif sulama yeterlidir.",
+      "image_query": "lavender winter",
+      "ai_prompt": "Winter garden close-up of lavender (Lavandula angustifolia) with frosted leaves, soft morning light, surrounding stone mulch, photorealistic, Mediterranean context, no people, no logos.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Tasarım Seçimi",
+      "text": "A) Katmanlı basamaklar B) Dikey yeşillik",
+      "options": [
+        "Katmanlı basamaklar",
+        "Dikey yeşillik"
+      ],
+      "image_query": "garden design options",
+      "ai_prompt": "Side-by-side winter garden concepts: left shows stepped stone planters, right shows vertical wall garden with ivy and lavender, muted sky, photorealistic render, Mediterranean vibe, no humans, no branding."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Yeni Yıl İçin Hazır mısınız?",
+      "text": "Küçük bahçenizi yeni yıl öncesi büyütmek için bize DM'den ulaşın.",
+      "image_query": "winter garden decor",
+      "ai_prompt": "Cozy winter garden with decorative lights, small evergreen shrubs, terracotta pots, subtle snow, soft ambient lighting, photorealistic architectural landscape, Mediterranean setting, no people, no logos.",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "İçerikte yüzde, oran, istatistik ve fiyat gibi uydurma bilgiler bulunmadığı için çıkarma yapmadım.",
+    "Metinlerde kesin tarih, dozaj gibi ölçü birimi yok; gerektiğinde niteliksel ifadeler korundu.",
+    "Tüm pazarlama ve abartılı dil sadeleştirildi, emoji eklenmedi.",
+    "Hashtag sayısı 4 ile sınırlandırıldı."
+  ],
+  "reject": false,
+  "pillar": "tasarim",
+  "plan_source": "takvim",
+  "plan_topic": "Küçük bahçeleri büyük gösteren tasarım teknikleri",
+  "credits": [
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    }
+  ],
+  "final_caption": "Küçük bir bahçeyi geniş bir sahneye dönüştürmek, doğru tekniklerle mümkündür. Katmanlı yükseltiler, yansıtıcı su öğeleri ve dikey yeşillik alan algısını artırırken, çok fonksiyonlu mobilyalar ve renkli saksılar kullanım rahatlığı sağlar. Işık katmanları ise kış akşamlarını uzatır. Sizin bahçenizde hangi tekniği önceliklendirirsiniz? EN: Transform small gardens into spacious retreats with smart design.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller yapay zekâ ile hazırlanmış konsept tasarımlardır, gerçek bir uygulama değildir.\n\n#GazipaşaPeyzaj #VillaPeyzaj #LandscapeDesign #GardenDesign",
+  "kind": "post",
+  "time": "19:00",
+  "slot": "19:00",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": true
+}
