@@ -21,6 +21,10 @@
     "ai": true
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Kış Bahçesi A/B Tasarımı"
+  "instagram": {
+    "media_id": "17877000432646268",
+    "published_at": "2026-12-17T13:09:35.494120+03:00"
+  },
+  "topic": "Kış Bahçesi A/B Tasarımı",
+  "attempts": 1
 }
