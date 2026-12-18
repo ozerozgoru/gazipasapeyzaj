@@ -18,6 +18,10 @@
     "ai": true
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Küçük Bahçe Tasarım Teknikleri"
+  "instagram": {
+    "media_id": "17868258885696347",
+    "published_at": "2026-12-18T09:07:43.105490+03:00"
+  },
+  "topic": "Küçük Bahçe Tasarım Teknikleri",
+  "attempts": 1
 }
