@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Yeni Paylaşım",
+    "text": "Kış bahçeniz için otomatik sulama rehberimizi inceleyin.",
+    "image_query": "drip irrigation garden winter",
+    "ai_prompt": "A panoramic view of a winter garden with a visible drip irrigation network, olive trees, and stone pathways. Early evening light, serene atmosphere, photorealistic, inviting viewers to explore the guide.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Otomatik Sulama Sistemi"
+}

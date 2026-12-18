@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Sistem Seçimi",
+    "text": "Hangi sulama yöntemi bahçeniz için daha uygun?",
+    "options": [
+      "Damla (drip)",
+      "Yağmurlama (sprinkler)"
+    ],
+    "image_query": "drip vs sprinkler",
+    "ai_prompt": "Split-screen scene: left side shows a drip irrigation line winding through a garden of rosemary and lavender; right side shows a sprinkler head spraying a fine mist over a lawn of fescue. Winter sky, photorealistic, highlighting contrast between methods."
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "digihanger",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/graffiti-street-art-wall-wall-art-508272/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Otomatik Sulama Sistemi"
+}

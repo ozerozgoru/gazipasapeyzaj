@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Kışta Nem Sensörü",
+    "text": "Toprak nemini ölçen sensör, düşük sıcaklıklarda bile doğru su verir.",
+    "image_query": "soil moisture sensor winter",
+    "ai_prompt": "Soil moisture sensor embedded in winter garden soil, frost crystals on surrounding ground, sensor glowing softly. Mediterranean plants like sage (Salvia officinalis) in background, soft diffused light, photorealistic, no people.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "IdaT",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/plant-leaves-foliage-drops-8049076/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Otomatik Sulama Sistemi"
+}

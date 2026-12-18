@@ -1,0 +1,139 @@
+{
+  "topic": "Otomatik Sulama Sistemi",
+  "category": "egitici",
+  "cover_headline": "*Otomatik Sulama* ile Kış Bahçeniz Canlı",
+  "subtitle": "Kış aylarında su yönetimini otomatikleştirerek bahçenizi koruyun",
+  "cover_image_query": "drip irrigation garden",
+  "cover_ai_prompt": "A winter Mediterranean garden in Gazipaşa, low-angle view of a stone patio surrounded by lavender (Lavandula angustifolia), rosemary (Rosmarinus officinalis) and olive trees (Olea europaea). A network of clear polyethylene drip tubing runs across the soil, ending in small emitters near plant bases. Soft early afternoon light, photorealistic render, no people, no logos.",
+  "slides": [
+    {
+      "title": "Sistem Temel Bileşenleri",
+      "text": "Ana vanalar, kontrol ünitesi ve damla hatları",
+      "image_query": "irrigation valve",
+      "ai_prompt": "Close-up of a brass irrigation valve installed in a gravel bed, connected to a main polyethylene pipe. Water droplets glisten on the valve surface under gentle winter sunlight. Natural stone background, Mediterranean garden setting, photorealistic, no people.",
+      "scene": "camera zooms slowly from left to right focusing on the valve, then pans to the connected pipe"
+    },
+    {
+      "title": "Toprak Nem Sensörü",
+      "text": "Nem seviyesini ölçer, suyu otomatik ayarlar",
+      "image_query": "soil moisture sensor",
+      "ai_prompt": "Soil moisture sensor partially buried in loamy, slightly alkaline soil, surrounded by dwarf myrtle (Myrtus communis) and thyme (Thymus serpyllum). The sensor's LED indicator shows active status. Early winter lighting, macro perspective, photorealistic, open-air garden.",
+      "scene": "camera moves downwards, revealing the sensor emerging from the soil, then tilts upward to show surrounding plants"
+    },
+    {
+      "title": "Zamanlayıcı ve Akıllı Kontrol",
+      "text": "İhtiyaca göre programlayın, kışta düşük akış",
+      "image_query": "smart irrigation controller",
+      "ai_prompt": "Smart irrigation controller placed on a reclaimed wood plinth, digital display showing schedule. Behind it, a view of the garden with terracotta planters and cactus (Opuntia ficus-indica). Warm winter sun casts long shadows, photorealistic render, no human hands.",
+      "scene": "camera circles around the controller, stopping on the digital screen, then pulls back to reveal garden backdrop"
+    },
+    {
+      "title": "Su Tasarrufu İçin Drip",
+      "text": "Doğrudan köklere, buhar kaybı minimal",
+      "image_query": "drip emitters",
+      "ai_prompt": "Close view of drip emitters delivering water directly to the root zone of a lavender plant. Water forms a thin line, minimizing evaporation. The surrounding ground is covered with crushed limestone, Mediterranean ambiance, winter light, photorealistic.",
+      "scene": "macro shot slides along the line of emitters, following the water droplets to the plant base"
+    },
+    {
+      "title": "Kurulum ve Bakım İpuçları",
+      "text": "Düzgün eğim, periyodik kontrol",
+      "image_query": "garden trench irrigation",
+      "ai_prompt": "Trench cut into gently sloping garden soil, revealing a buried irrigation pipe with a slight gradient. The trench is lined with natural stone pebbles, and nearby a small stone bench. Early winter atmosphere, photorealistic, illustrating proper installation.",
+      "scene": "camera glides along the trench, then tilts upward to show the bench and surrounding vegetation"
+    }
+  ],
+  "caption": "Kış aylarında bahçenizin su ihtiyacını akıllı bir sistemle yönetin. Otomatik sulama, toprağın nem seviyesini sürekli izleyerek sadece gerektiği kadar su verir; böylece su tüketimini azaltır ve bitkilerin köklerine doğrudan ulaşır. Gazipaşa’nın Akdeniz ikliminde, damla sistemi rüzgârın etkisini de minimize eder. Sistem kurulumunda ana vanalar, sensörler ve zamanlayıcıların doğru konumlandırılması uzun vadeli performans için kritiktir. Periyodik bakım ve eğim kontrolü, tıkanma riskini önler. Sorularınız varsa DM'den bize ulaşın.",
+  "cta": "Bize DM'den ulaşarak sistem hakkında detaylı bilgi alabilirsiniz.",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#LandscapeDesign",
+    "#GardenDesign",
+    "#BahçeBakımı"
+  ],
+  "summary": "Otomatik sulama, kış bahçenizde su yönetimini kolaylaştırır ve bitkilerinizi sağlıklı tutar.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Kışta Nem Sensörü",
+      "text": "Toprak nemini ölçen sensör, düşük sıcaklıklarda bile doğru su verir.",
+      "image_query": "soil moisture sensor winter",
+      "ai_prompt": "Soil moisture sensor embedded in winter garden soil, frost crystals on surrounding ground, sensor glowing softly. Mediterranean plants like sage (Salvia officinalis) in background, soft diffused light, photorealistic, no people.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Sistem Seçimi",
+      "text": "Hangi sulama yöntemi bahçeniz için daha uygun?",
+      "options": [
+        "Damla (drip)",
+        "Yağmurlama (sprinkler)"
+      ],
+      "image_query": "drip vs sprinkler",
+      "ai_prompt": "Split-screen scene: left side shows a drip irrigation line winding through a garden of rosemary and lavender; right side shows a sprinkler head spraying a fine mist over a lawn of fescue. Winter sky, photorealistic, highlighting contrast between methods."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Yeni Paylaşım",
+      "text": "Kış bahçeniz için otomatik sulama rehberimizi inceleyin.",
+      "image_query": "drip irrigation garden winter",
+      "ai_prompt": "A panoramic view of a winter garden with a visible drip irrigation network, olive trees, and stone pathways. Early evening light, serene atmosphere, photorealistic, inviting viewers to explore the guide.",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Caption'ta Gazipaşa'nın iklimi yanlış tanımlanmıştı; 'sıcak‑kurak' ifadesi 'Akdeniz' olarak düzeltildi ve gereksiz iddialar sadeleştirildi."
+  ],
+  "reject": false,
+  "pillar": "egitici",
+  "plan_source": "takvim",
+  "plan_topic": "Otomatik sulama sistemi nasıl çalışır?",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "Shutterbug26",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/background-clean-connection-1239373/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Eukalyptus",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/water-tap-masonry-metal-faucet-224357/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Alexas_Fotos",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/leaf-water-droplets-green-nature-10415416/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "tomekwalecki",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/the-light-bulb-lighting-led-4498792/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "imazite",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/cake-food-dessert-delicious-baking-3669245/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "24457758",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/couple-hug-girlfriend-boyfriend-6822244/"
+    }
+  ],
+  "final_caption": "Kış aylarında bahçenizin su ihtiyacını akıllı bir sistemle yönetin. Otomatik sulama, toprağın nem seviyesini sürekli izleyerek sadece gerektiği kadar su verir; böylece su tüketimini azaltır ve bitkilerin köklerine doğrudan ulaşır. Gazipaşa’nın Akdeniz ikliminde, damla sistemi rüzgârın etkisini de minimize eder. Sistem kurulumunda ana vanalar, sensörler ve zamanlayıcıların doğru konumlandırılması uzun vadeli performans için kritiktir. Periyodik bakım ve eğim kontrolü, tıkanma riskini önler. Sorularınız varsa DM'den bize ulaşın.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #LandscapeDesign #GardenDesign #BahçeBakımı",
+  "kind": "post",
+  "time": "20:30",
+  "slot": "20:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
