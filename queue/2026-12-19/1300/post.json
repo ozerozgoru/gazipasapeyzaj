@@ -21,6 +21,10 @@
     "url": "https://pixabay.com/photos/graffiti-street-art-wall-wall-art-508272/"
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Otomatik Sulama Sistemi"
+  "instagram": {
+    "media_id": "18180377134455551",
+    "published_at": "2026-12-19T13:08:21.536221+03:00"
+  },
+  "topic": "Otomatik Sulama Sistemi",
+  "attempts": 1
 }
