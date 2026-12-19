@@ -18,6 +18,10 @@
     "url": "https://pixabay.com/photos/plant-leaves-foliage-drops-8049076/"
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Otomatik Sulama Sistemi"
+  "instagram": {
+    "media_id": "18104600861396436",
+    "published_at": "2026-12-19T09:06:45.796273+03:00"
+  },
+  "topic": "Otomatik Sulama Sistemi",
+  "attempts": 1
 }
