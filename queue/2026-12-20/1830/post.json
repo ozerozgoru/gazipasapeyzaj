@@ -1,0 +1,94 @@
+{
+  "topic": "Begonvil",
+  "category": "bitki",
+  "cover_headline": "Begonvil *Kış* Bahçelerinde *3* Şık Dokunuş",
+  "subtitle": "Begonia × semperflorens‑cultorum",
+  "cover_image_query": "begonia winter garden",
+  "cover_ai_prompt": "A photorealistic Mediterranean garden in Gazipaşa during winter, showcasing several Begonia × semperflorens‑cultorum plants in decorative containers. Natural limestone pavers, low stone walls, subtle frosted lighting, distant sea view under an overcast sky. Early afternoon, low wide angle, no people, no logos, high detail.",
+  "slides": [
+    {
+      "title": "Güneş",
+      "text": "Parçalı güneş, gölgede de iyi",
+      "image_query": "begonia sun",
+      "ai_prompt": "Close-up of Begonia leaves and flowers under dappled winter sunlight in a Gazipaşa garden. The plant sits in a terracotta pot on a gravel bed, soft shadows, muted blue sky background. Emphasize leaf texture and flower color, photorealistic, no humans."
+    },
+    {
+      "title": "Su",
+      "text": "Düzenli sulama, toprak nemli",
+      "image_query": "begonia watering",
+      "ai_prompt": "Macro view of Begonia soil moisture, showing a watering can gently pouring water onto the plant in a stone trough. The soil is a sand‑organic compost mix, slightly damp, winter setting, natural light, photorealistic, no people."
+    },
+    {
+      "title": "Toprak",
+      "text": "İyi drene, hafif asidik",
+      "image_query": "begonia soil",
+      "ai_prompt": "Detail of Begonia root zone in well‑drained, slightly acidic soil with small stones, showing healthy roots. Background includes a stone border and Mediterranean foliage, winter atmosphere, soft diffused light, photorealistic, no humans."
+    }
+  ],
+  "caption": "Begonvil (Begonia × semperflorens‑cultorum), Gazipaşa’nın kış iklimine dayanıklı bir süs bitkisidir. Parçalı güneş alır, gölgede de gelişir; haftada bir kez, toprağın üst kısmı hafif nemli olduğunda sulanmalıdır. Hafif asidik, iyi drene toprak tercih eder, 30‑45 cm boyuna ulaşabilir. Çiçeklenme dönemi kış sonu ve erken ilkbahardır, renkli çiçekleri bahçeye canlılık katar. Soğuğa dayanıklıdır, don riskine karşı korunaklı bir konumda tutulmalıdır. Peyzajda taş duvarların yanına, oturma alanlarının etrafına ve süs bahçelerine yerleştirilebilir. Bakımda yaprakların alt kısmını kontrol edip, aşırı suyu önlemek yeterlidir. Begonvil’inizi nasıl konumlandırmak istersiniz? Yorumlarda paylaşın.\nEN: Begonia, a winter‑friendly ornamental for Gazipaşa gardens, thrives in partial sun, well‑drained acidic soil, and needs moderate watering.",
+  "cta": "Begonvil'i bahçenizde nasıl konumlandırmak istersiniz? Yorumlarda paylaşın.",
+  "hashtags": [
+    "#Gazipaşa",
+    "#PeyzajTasarımı",
+    "#BahçeDüzenleme",
+    "#BitkiTasarımı"
+  ],
+  "summary": "Begonvil, kış bahçelerinde renk ve dayanıklılık sunar; doğru bakım ile yıl boyu güzelliğini korur.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Begonvil su ihtiyacı",
+      "text": "Kışta toprak hafif nemli kalmalı, haftada bir kez sulama yeterlidir.",
+      "image_query": "begonia leaf closeup",
+      "ai_prompt": "Close-up of a Begonia leaf with dew droplets in a winter garden, highlighting leaf veins and texture under soft natural light, photorealistic, no people.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Gölge mi, Güneş mi?",
+      "text": "Begonvil hangi ışıkta daha iyi?",
+      "options": [
+        "Gölge",
+        "Parçalı güneş"
+      ],
+      "image_query": "begonia garden contrast",
+      "ai_prompt": "Side‑by‑side view of Begonia placed in shade and in partial sun within a garden, illustrating contrast in foliage vigor, winter setting, natural stone background, photorealistic, no people."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Kış bahçenize renk katın",
+      "text": "Begonvil ile kış bahçenizi canlandırın, DM'den ulaşın.",
+      "image_query": "begonia winter garden",
+      "ai_prompt": "Overall view of a Gazipaşa winter garden featuring Begonia plants in decorative pots, natural stone paving, subtle lighting, conveying the post's theme, photorealistic, no humans.",
+      "options": []
+    }
+  ],
+  "format": "image",
+  "review_notes": [
+    "Metinlerde yüzde, oran ve istatistik bulunmadığı için çıkarıldı.",
+    "Klinik ölçüler (30‑45 cm) güvenilir olduğundan korundu.",
+    "Reklam dili sadeleştirildi, gereksiz süslü ifadeler kaldırıldı."
+  ],
+  "reject": false,
+  "pillar": "bitki",
+  "plan_source": "takvim",
+  "plan_topic": "Bitki tanıtımı: Begonvil",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "Gab-Rysia",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/flowers-yellow-flowers-petals-6315800/"
+    }
+  ],
+  "final_caption": "Begonvil (Begonia × semperflorens‑cultorum), Gazipaşa’nın kış iklimine dayanıklı bir süs bitkisidir. Parçalı güneş alır, gölgede de gelişir; haftada bir kez, toprağın üst kısmı hafif nemli olduğunda sulanmalıdır. Hafif asidik, iyi drene toprak tercih eder, 30‑45 cm boyuna ulaşabilir. Çiçeklenme dönemi kış sonu ve erken ilkbahardır, renkli çiçekleri bahçeye canlılık katar. Soğuğa dayanıklıdır, don riskine karşı korunaklı bir konumda tutulmalıdır. Peyzajda taş duvarların yanına, oturma alanlarının etrafına ve süs bahçelerine yerleştirilebilir. Bakımda yaprakların alt kısmını kontrol edip, aşırı suyu önlemek yeterlidir. Begonvil’inizi nasıl konumlandırmak istersiniz? Yorumlarda paylaşın.\nEN: Begonia, a winter‑friendly ornamental for Gazipaşa gardens, thrives in partial sun, well‑drained acidic soil, and needs moderate watering.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #Gazipaşa #PeyzajTasarımı #BahçeDüzenleme #BitkiTasarımı",
+  "kind": "post",
+  "time": "18:30",
+  "slot": "18:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

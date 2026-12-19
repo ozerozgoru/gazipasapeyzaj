@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Kış bahçenize renk katın",
+    "text": "Begonvil ile kış bahçenizi canlandırın, DM'den ulaşın.",
+    "image_query": "begonia winter garden",
+    "ai_prompt": "Overall view of a Gazipaşa winter garden featuring Begonia plants in decorative pots, natural stone paving, subtle lighting, conveying the post's theme, photorealistic, no humans.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Begonvil"
+}

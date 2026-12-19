@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Begonvil su ihtiyacı",
+    "text": "Kışta toprak hafif nemli kalmalı, haftada bir kez sulama yeterlidir.",
+    "image_query": "begonia leaf closeup",
+    "ai_prompt": "Close-up of a Begonia leaf with dew droplets in a winter garden, highlighting leaf veins and texture under soft natural light, photorealistic, no people.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "Photo by and (c)2006 Derek Ramsey ( Ram-",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Begonia_%27Parviflora%27_Leaf_3000px.jpg"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Begonvil"
+}

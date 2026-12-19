@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Gölge mi, Güneş mi?",
+    "text": "Begonvil hangi ışıkta daha iyi?",
+    "options": [
+      "Gölge",
+      "Parçalı güneş"
+    ],
+    "image_query": "begonia garden contrast",
+    "ai_prompt": "Side‑by‑side view of Begonia placed in shade and in partial sun within a garden, illustrating contrast in foliage vigor, winter setting, natural stone background, photorealistic, no people."
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Begonvil"
+}
