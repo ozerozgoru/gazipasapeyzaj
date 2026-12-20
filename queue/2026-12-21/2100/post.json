@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Kış Bahçeniz İçin İlham",
+    "text": "Reel'imizde 100 m² tasarım ipuçlarını keşfedin, DM'den sorularınızı bekliyoruz.",
+    "image_query": "garden design reel thumbnail",
+    "ai_prompt": "Thumbnail image of a winter garden concept with lavender, olive tree, stone path, and soft LED lighting, minimalist composition, no text overlay, no people, photorealistic",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "100 m² Bahçe Tasarımı"
+}

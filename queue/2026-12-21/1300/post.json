@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Bitki Düzeni Seçimi",
+    "text": "Hangi düzen sizi daha çok etkiliyor?",
+    "options": [
+      "A",
+      "B"
+    ],
+    "image_query": "garden layout comparison",
+    "ai_prompt": "Split screen showing two garden layouts: left side single row of lavender, right side mixed groups of lavender, boxwood, and olive tree, same 100 m² area, winter lighting, no people, realistic render"
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "100 m² Bahçe Tasarımı"
+}

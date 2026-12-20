@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Lavanta",
+    "text": "Lavanta, soğuk gecelerde yaprakları dayanıklı; çiçeklenme genellikle ilkbaharda artar, su ihtiyacı azdır.",
+    "image_query": "lavender plant garden",
+    "ai_prompt": "Close‑up of winter lavender (Lavandula angustifolia) with light frost on leaves, Mediterranean backdrop, dry soil, subtle winter sunlight, no people, photorealistic",
+    "options": []
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "100 m² Bahçe Tasarımı"
+}

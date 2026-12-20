@@ -1,0 +1,127 @@
+{
+  "topic": "100 m² Bahçe Tasarımı",
+  "category": "tasarim",
+  "cover_headline": "*100 m²* Bahçe Tasarımında İlham",
+  "subtitle": "Kışın da canlı ve su tasarruflu bir bahçe yaratmanın yolları",
+  "cover_image_query": "Mediterranean garden design",
+  "cover_ai_prompt": "A photorealistic aerial view of a 100 m² Mediterranean garden on a gentle slope in Gazipaşa, winter light, natural stone pathways, compact olive tree (Olea europaea), lavender rows (Lavandula angustifolia), boxwood hedges (Buxus sempervirens), gravel ground, subtle LED uplighting, no people, no logos, high‑detail render",
+  "slides": [
+    {
+      "title": "Zemin ve Toprak Hazırlığı",
+      "text": "Kireçli toprağa organik madde ekleyerek drenajı iyileştirin.",
+      "image_query": "soil preparation garden",
+      "ai_prompt": "Close‑up of garden soil being amended with compost and sand, a mini excavator leveling a 100 m² plot, natural stone edging in the background, winter sky, texture of limestone soil, no people, photorealistic rendering",
+      "scene": "Camera pans from left to right over the soil surface, then tilts down to show the excavator blade moving forward."
+    },
+    {
+      "title": "Ana Bitki Seçimi",
+      "text": "Lavanta, boks ve zeytin; kışın renk ve dayanıklılık sunar; hafif don riskine karşı boksun genç fidanları koruyun.",
+      "image_query": "lavender olive boxwood garden",
+      "ai_prompt": "Mid‑range view of a garden section with lavender rows, a dwarf olive tree, and low boxwood hedges, winter foliage dusted with light frost, gravel ground, natural stone mulch, soft afternoon light, Mediterranean context, no humans, photorealistic",
+      "scene": "Slow dolly forward through the lavender rows, then a gentle crane up to reveal the olive tree canopy."
+    },
+    {
+      "title": "Su Yönetimi",
+      "text": "Damla sulama sistemiyle su kaybını minimuma indirin.",
+      "image_query": "drip irrigation garden",
+      "ai_prompt": "Detail of a drip irrigation network installed among lavender and olive roots, transparent tubing, emitters releasing fine water droplets onto dry soil, winter sun low on horizon, stone pathway beside, no people, realistic rendering",
+      "scene": "Camera follows the tubing line from the water source, then zooms in on a single emitter releasing water."
+    },
+    {
+      "title": "Kış Aydınlatma",
+      "text": "LED spotlarla gece de görsel çekicilik kazanın.",
+      "image_query": "garden LED lighting",
+      "ai_prompt": "Evening scene of the garden with warm LED spotlights highlighting lavender blooms and olive trunk, subtle glow on stone paths, soft shadows, winter twilight, no humans, high‑detail photorealistic render",
+      "scene": "Slow fade from dusk to night as lights turn on, camera rotates 180° around the illuminated focal point."
+    }
+  ],
+  "caption": "Kış aylarında 100 m² lik bahçenizi fonksiyonel bir yaşam alanına dönüştürmek mümkün. Kireçli toprakta organik madde ekleyerek drenajı güçlendirin, lavanta, boks ve küçük bir zeytin ağacıyla renk ve dayanıklılık sağlayın. Damla sulama sistemi su tüketimini azaltırken, LED aydınlatma akşamları da görsel bir şölen sunar. Bahçenizin kış performansını artırmak için bu adımları uygulayın. Bize yazın, bahçeniz için özel tasarım önerileri alabilirsiniz.",
+  "cta": "Bize yazın, bahçeniz için özel tasarım önerileri alabilirsiniz.",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#PeyzajTasarımı",
+    "#VillaPeyzaj",
+    "#AkdenizPeyzaj"
+  ],
+  "summary": "Kışın da canlı, su tasarruflu 100 m² bahçeniz için temel tasarım adımları.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Lavanta",
+      "text": "Lavanta, soğuk gecelerde yaprakları dayanıklı; çiçeklenme genellikle ilkbaharda artar, su ihtiyacı azdır.",
+      "image_query": "lavender plant garden",
+      "ai_prompt": "Close‑up of winter lavender (Lavandula angustifolia) with light frost on leaves, Mediterranean backdrop, dry soil, subtle winter sunlight, no people, photorealistic",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Bitki Düzeni Seçimi",
+      "text": "Hangi düzen sizi daha çok etkiliyor?",
+      "options": [
+        "A",
+        "B"
+      ],
+      "image_query": "garden layout comparison",
+      "ai_prompt": "Split screen showing two garden layouts: left side single row of lavender, right side mixed groups of lavender, boxwood, and olive tree, same 100 m² area, winter lighting, no people, realistic render"
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Kış Bahçeniz İçin İlham",
+      "text": "Reel'imizde 100 m² tasarım ipuçlarını keşfedin, DM'den sorularınızı bekliyoruz.",
+      "image_query": "garden design reel thumbnail",
+      "ai_prompt": "Thumbnail image of a winter garden concept with lavender, olive tree, stone path, and soft LED lighting, minimalist composition, no text overlay, no people, photorealistic",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Slide 2 metni kutu çalınının hafif don riskine karşı korunması gerektiği şeklinde güncellendi",
+    "Story 1 metni lavantanın çiçeklenme zamanını ve su ihtiyacını doğru yansıtacak şekilde düzeltildi"
+  ],
+  "reject": false,
+  "pillar": "tasarim",
+  "plan_source": "takvim",
+  "plan_topic": "100 m² bahçe için örnek peyzaj tasarımı",
+  "credits": [
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    }
+  ],
+  "final_caption": "Kış aylarında 100 m² lik bahçenizi fonksiyonel bir yaşam alanına dönüştürmek mümkün. Kireçli toprakta organik madde ekleyerek drenajı güçlendirin, lavanta, boks ve küçük bir zeytin ağacıyla renk ve dayanıklılık sağlayın. Damla sulama sistemi su tüketimini azaltırken, LED aydınlatma akşamları da görsel bir şölen sunar. Bahçenizin kış performansını artırmak için bu adımları uygulayın. Bize yazın, bahçeniz için özel tasarım önerileri alabilirsiniz.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller yapay zekâ ile hazırlanmış konsept tasarımlardır, gerçek bir uygulama değildir.\n\n#GazipaşaPeyzaj #PeyzajTasarımı #VillaPeyzaj #AkdenizPeyzaj",
+  "kind": "post",
+  "time": "20:30",
+  "slot": "20:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": true
+}
