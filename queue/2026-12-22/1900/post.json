@@ -1,0 +1,122 @@
+{
+  "topic": "Rulo vs Tohum Çim",
+  "category": "egitici",
+  "cover_headline": "4 *Çim* Yöntemi: Rulo mu, Tohum mu?",
+  "subtitle": "Gazipaşa’nın iklimine uygun çim seçimi ve uygulama rehberi",
+  "cover_image_query": "rolled turf seed garden",
+  "cover_ai_prompt": "A sunny Mediterranean garden in Gazipaşa, showing a seamless transition between sections of freshly laid rolled turf and areas of newly sprouted seed grass, natural limestone edging, dry stone path, low rosemary shrubs, bright sky, early morning light, photorealistic architectural landscape render, no people, no logos.",
+  "slides": [
+    {
+      "title": "Rulo Çim Nedir?",
+      "text": "Önceden yetiştirilmiş, kesilmiş çim ruloları sahaya hızlı bir şekilde serilir; kök sistemi korunduğu için anında yeşil bir çim elde edilir.",
+      "image_query": "rolled turf installation",
+      "ai_prompt": "Close-up view of a garden bed in Antalya, with a strip of green rolled turf being unrolled onto compacted soil, natural stone border, Mediterranean climate, bright daylight, photorealistic render, no people."
+    },
+    {
+      "title": "Tohum Çim Avantajları",
+      "text": "Tohumla ekim, geniş alanlarda maliyet avantajı sağlar ve yerel türlerle uyumlu bir çim oluşumuna izin verir; kökler doğal olarak toprağa yayılır.",
+      "image_query": "grass seed sprouting",
+      "ai_prompt": "Macro perspective of grass seeds germinating in a Mediterranean garden soil, tiny green shoots emerging among dry earth, subtle sunlight, realistic texture, no humans, photorealistic."
+    },
+    {
+      "title": "Maliyet ve Zaman Etkisi",
+      "text": "Rulo çim ilk gün tam görünüm verir, tohum çim ise birkaç hafta içinde otlamaya başlar; bütçeniz ve zaman planlamanız kararınızı yönlendirir.",
+      "image_query": "garden timeline",
+      "ai_prompt": "Illustrative timeline graphic on a garden layout showing rolled turf instantly green versus seed grass gradually greening over weeks, Mediterranean backdrop, clean design, photorealistic style, no text overlay."
+    },
+    {
+      "title": "Uygulama İpuçları",
+      "text": "Toprak tesviyesi, iyi drene edilmiş alt tabaka ve sulama sistemi her iki yöntemde de başarının anahtarıdır; ilk sulamayı hafifçe yapın.",
+      "image_query": "garden soil preparation",
+      "ai_prompt": "Scene of a garden soil preparation in Gazipaşa, with a compacted sand‑loam layer, edging stones, irrigation drip lines laid, early winter light, photorealistic landscape rendering, no people."
+    }
+  ],
+  "caption": "Rulo çim mi, tohum çim mi? Hangisi sizin bahçeniz için doğru seçim? Rulo çim hızlı yeşil bir görünüm sunarken, tohum çim uzun vadede daha ekonomik ve doğal bir uyum sağlar. Uygulama aşamasında toprak hazırlığı ve doğru sulama her iki yöntemde de kritik öneme sahiptir. Yorumlarda tercihinizi paylaşın ve bu gönderiyi kaydedin.",
+  "cta": "Yorumlarda tercihinizi belirtin.",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#PeyzajTasarımı",
+    "#GardenDesign",
+    "#LandscapeArchitecture"
+  ],
+  "summary": "Rulo çim anında yeşil bir görünüm sunarken, tohum çim uzun vadede daha ekonomik ve uyumlu bir seçenek olabilir.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Rulo Çim Bakımı",
+      "text": "Rulo çim yerleştirildikten sonra ilk haftalarda hafif sulama, çim yapraklarını kırpmadan bekleyin.",
+      "image_query": "rolled turf maintenance",
+      "ai_prompt": "Garden scene in Gazipaşa showing freshly installed rolled turf with a light mist of water, early winter light, surrounding limestone pavers, photorealistic, no people.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Seçiminiz?",
+      "text": "Rulo çim mi, tohum çim mi?",
+      "options": [
+        "Rulo çim",
+        "Tohum çim"
+      ],
+      "image_query": "grass choice",
+      "ai_prompt": "Split-screen garden view: left side shows a neat strip of rolled turf, right side shows a seed‑sown lawn with tiny green shoots, Mediterranean backdrop, photorealistic, no humans."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Kış Bahçenizi Planlayın",
+      "text": "Doğru çim yöntemiyle kışın da yeşil bir bahçe sahip olun. DM’den sorularınızı yönlendirin.",
+      "image_query": "winter garden grass",
+      "ai_prompt": "Winter garden in Gazipaşa with a patchwork of rolled turf and seed‑grown grass under soft evening light, evergreen shrubs, natural stone pathway, photorealistic, no people.",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Story 1'de \"ilk iki hafta\" ifadesi yerine daha genel \"ilk haftalarda\" kullanıldı"
+  ],
+  "reject": false,
+  "pillar": "egitici",
+  "plan_source": "takvim",
+  "plan_topic": "Rulo çim mi, tohum çim mi?",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "soramang",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/grass-lawn-garden-park-ground-1659054/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "weinstock",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/cinnamon-sticks-cinnamon-sticks-92595/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Mojpe",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/seeds-planting-apple-seed-hands-1217133/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Squirrel_photos",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/architecture-building-skyscraper-7947727/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Chuotanhls",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/bride-veil-wedding-dress-10502958/"
+    }
+  ],
+  "final_caption": "Rulo çim mi, tohum çim mi? Hangisi sizin bahçeniz için doğru seçim? Rulo çim hızlı yeşil bir görünüm sunarken, tohum çim uzun vadede daha ekonomik ve doğal bir uyum sağlar. Uygulama aşamasında toprak hazırlığı ve doğru sulama her iki yöntemde de kritik öneme sahiptir. Yorumlarda tercihinizi paylaşın ve bu gönderiyi kaydedin.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #PeyzajTasarımı #GardenDesign #LandscapeArchitecture",
+  "kind": "post",
+  "time": "19:00",
+  "slot": "19:00",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Rulo Çim Bakımı",
+    "text": "Rulo çim yerleştirildikten sonra ilk haftalarda hafif sulama, çim yapraklarını kırpmadan bekleyin.",
+    "image_query": "rolled turf maintenance",
+    "ai_prompt": "Garden scene in Gazipaşa showing freshly installed rolled turf with a light mist of water, early winter light, surrounding limestone pavers, photorealistic, no people.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "ChiemSeherin",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/building-window-window-cleaner-8373618/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Rulo vs Tohum Çim"
+}

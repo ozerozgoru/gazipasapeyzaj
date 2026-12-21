@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Kış Bahçenizi Planlayın",
+    "text": "Doğru çim yöntemiyle kışın da yeşil bir bahçe sahip olun. DM’den sorularınızı yönlendirin.",
+    "image_query": "winter garden grass",
+    "ai_prompt": "Winter garden in Gazipaşa with a patchwork of rolled turf and seed‑grown grass under soft evening light, evergreen shrubs, natural stone pathway, photorealistic, no people.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Rulo vs Tohum Çim"
+}

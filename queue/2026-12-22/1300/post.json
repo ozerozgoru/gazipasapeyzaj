@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Seçiminiz?",
+    "text": "Rulo çim mi, tohum çim mi?",
+    "options": [
+      "Rulo çim",
+      "Tohum çim"
+    ],
+    "image_query": "grass choice",
+    "ai_prompt": "Split-screen garden view: left side shows a neat strip of rolled turf, right side shows a seed‑sown lawn with tiny green shoots, Mediterranean backdrop, photorealistic, no humans."
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "eminens",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/question-counselor-lawn-pebbles-2181689/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Rulo vs Tohum Çim"
+}
