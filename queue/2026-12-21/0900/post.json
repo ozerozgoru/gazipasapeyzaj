@@ -18,6 +18,10 @@
     "ai": true
   },
   "approved": true,
-  "instagram": null,
-  "topic": "100 m² Bahçe Tasarımı"
+  "instagram": {
+    "media_id": "18445468255182516",
+    "published_at": "2026-12-21T09:09:09.382484+03:00"
+  },
+  "topic": "100 m² Bahçe Tasarımı",
+  "attempts": 1
 }
