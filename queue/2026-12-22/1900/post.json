@@ -117,6 +117,19 @@
   "time": "19:00",
   "slot": "19:00",
   "approved": true,
-  "instagram": null,
-  "ai_generated": false
+  "instagram": {
+    "media_id": "18089470070365999",
+    "published_at": "2026-12-22T19:09:16.239819+03:00",
+    "permalink": "https://www.instagram.com/p/DhQcrB6CXKt/",
+    "image_urls": [
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@a7945c4b81eef8aadf5ec445cdd58928662377d0/queue/2026-12-22/1900/00_cover.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@a7945c4b81eef8aadf5ec445cdd58928662377d0/queue/2026-12-22/1900/01.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@a7945c4b81eef8aadf5ec445cdd58928662377d0/queue/2026-12-22/1900/02.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@a7945c4b81eef8aadf5ec445cdd58928662377d0/queue/2026-12-22/1900/03.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@a7945c4b81eef8aadf5ec445cdd58928662377d0/queue/2026-12-22/1900/04.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@a7945c4b81eef8aadf5ec445cdd58928662377d0/queue/2026-12-22/1900/99_cta.jpg"
+    ]
+  },
+  "ai_generated": false,
+  "attempts": 1
 }
