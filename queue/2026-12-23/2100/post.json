@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Bugün Paylaşıldı",
+    "text": "Mini ekskavatörle kış bahçenizi nasıl dönüştürebileceğinizi izleyin ve bize DM'den ulaşın.",
+    "image_query": "finished winter garden mini excavator",
+    "ai_prompt": "Final view of a winter garden after mini excavator work, low snow, evergreen shrubs, stone edging, soft evening light, photorealistic landscape render, no people, no logos.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Mini ekskavatör ile bahçe düzenleme"
+}

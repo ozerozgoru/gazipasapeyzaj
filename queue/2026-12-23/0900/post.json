@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Kış Toprakları",
+    "text": "Soğuk havada toprak sıkışır; mini ekskavatör hafifçe gevşeterek kök gelişimini destekler.",
+    "image_query": "frosty soil garden excavator",
+    "ai_prompt": "Close‑up of frost‑covered garden soil being gently loosened by a mini excavator, winter light, limestone ground, surrounding rosemary and thyme, photorealistic, no people, no logos.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Mini ekskavatör ile bahçe düzenleme"
+}

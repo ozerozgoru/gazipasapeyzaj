@@ -1,0 +1,140 @@
+{
+  "topic": "Mini ekskavatör ile bahçe düzenleme",
+  "category": "hizmet",
+  "cover_headline": "*Mini* ekskavatörle hızlı bahçe dönüşümü",
+  "subtitle": "Kış aylarında mini ekskavatörle bahçe düzenlemenin pratik adımları",
+  "cover_image_query": "mini excavator winter garden",
+  "cover_ai_prompt": "A photorealistic winter garden on the Mediterranean coast of Gazipaşa, light frost on limestone soil, a compact unbranded mini excavator with a steel bucket gently digging and flattening the ground, surrounded by evergreen rosemary, lavender, stone pine, natural gray corten steel edging, low winter sun casting long shadows, high‑detail architectural landscape render, no people, no logos.",
+  "slides": [
+    {
+      "title": "Alan Hazırlığı",
+      "text": "Mini ekskavatör, toprağı nazikçe kazıp düzleştirir.",
+      "image_query": "excavator soil removal garden",
+      "ai_prompt": "Close‑up low angle of a mini excavator working on a frost‑kissed garden bed, limestone soil displaced, small piles of earth, winter sky with soft light, surrounding Mediterranean shrubs like rosemary and thyme, natural stone edging, photorealistic render, no humans, no branding.",
+      "scene": "Kamera, ekskavatörün yanından alçak açıyla takip eder, 3 saniye boyunca hareketli çekim."
+    },
+    {
+      "title": "Kaya ve Çakıl Düzenlemesi",
+      "text": "Doğal taş ve çakıl ile drenaj yolları oluşturulur.",
+      "image_query": "river stone garden layout",
+      "ai_prompt": "Aerial drone view of a garden section where a mini excavator has placed river stones and gravel to form drainage pathways, winter light highlights the texture of gray stones, surrounding evergreen shrubs, subtle frost on ground, photorealistic landscape render, no people, no logos.",
+      "scene": "Kamera, yukarıdan ilerleyerek taş ve çakıl düzenlemesini gösterir, 3‑4 saniye."
+    },
+    {
+      "title": "Bitki Yerleşimi",
+      "text": "İklime uygun çalı ve kış çiçeği ekimi yapılır.",
+      "image_query": "winter hardy shrubs garden",
+      "ai_prompt": "Medium shot of a mini excavator positioning hardy Mediterranean shrubs such as Lavandula stoechas, Rosmarinus officinalis, and Myrtus communis in winter garden beds, light frost on leaves, natural stone mulch, soft winter sunlight, photorealistic, no humans, no branding.",
+      "scene": "Kamera, sağdan sola doğru kayarak yeni dikilen bitkileri gösterir, 3‑4 saniye."
+    },
+    {
+      "title": "Su Tasarrufu",
+      "text": "Damlama sulama sistemiyle su kaybı azaltılır.",
+      "image_query": "drip irrigation garden winter",
+      "ai_prompt": "Close view of a drip irrigation layout being installed by a mini excavator in a winter garden, thin transparent tubes along mulched beds, evergreen groundcover, faint frost, warm winter sun, high‑detail render, no people, no logos.",
+      "scene": "Kamera, zemine yakın odaklanarak damlama hattını izler, 3‑4 saniye."
+    },
+    {
+      "title": "Tamamlanmış Görünüm",
+      "text": "Mini ekskavatörle şekillenen bahçe, kışta bile canlı.",
+      "image_query": "finished garden winter excavator",
+      "ai_prompt": "Wide static shot of a completed winter garden after mini excavator work, levelled beds, decorative stone edging, evergreen shrubs, faint snow patches, low winter sun, photorealistic architectural landscape rendering, no people, no branding.",
+      "scene": "Kamera, geniş açıyla yavaşça dışarı doğru zoom out yapar, 3‑4 saniye."
+    }
+  ],
+  "caption": "Kışın mini ekskavatörle toprağı nazikçe kazıp düzleştirerek, doğal taş ve damlama sulama sistemiyle hızlı bir bahçe düzenlemesi yapabilirsiniz.",
+  "cta": "Siz bahçenizde hangi alanı mini ekskavatörle düzenlemek istersiniz?",
+  "hashtags": [
+    "#MiniEkskavatör",
+    "#BahçeDüzenleme",
+    "#Gazipaşa",
+    "#LandscapeDesign"
+  ],
+  "summary": "Mini ekskavatörle kış bahçenizi hızlı ve etkili bir şekilde yeniden şekillendirin.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Kış Toprakları",
+      "text": "Soğuk havada toprak sıkışır; mini ekskavatör hafifçe gevşeterek kök gelişimini destekler.",
+      "image_query": "frosty soil garden excavator",
+      "ai_prompt": "Close‑up of frost‑covered garden soil being gently loosened by a mini excavator, winter light, limestone ground, surrounding rosemary and thyme, photorealistic, no people, no logos.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Manuel vs Ekskavatör",
+      "text": "Bahçenizi hangi yöntemle düzenlemek istersiniz?",
+      "options": [
+        "Manuel kazı",
+        "Mini ekskavatör"
+      ],
+      "image_query": "garden tool comparison",
+      "ai_prompt": "Split screen showing manual shovel work on left and a mini excavator on right, winter garden background, frost on ground, same area, photorealistic, no people, no branding."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Bugün Paylaşıldı",
+      "text": "Mini ekskavatörle kış bahçenizi nasıl dönüştürebileceğinizi izleyin ve bize DM'den ulaşın.",
+      "image_query": "finished winter garden mini excavator",
+      "ai_prompt": "Final view of a winter garden after mini excavator work, low snow, evergreen shrubs, stone edging, soft evening light, photorealistic landscape render, no people, no logos.",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Caption sadeleştirildi, reklam dili azaltıldı",
+    "Diğer metinlerde değişiklik yapılmadı"
+  ],
+  "reject": false,
+  "pillar": "hizmet",
+  "plan_source": "takvim",
+  "plan_topic": "Mini ekskavatör ile bahçe düzenleme",
+  "credits": [
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    }
+  ],
+  "final_caption": "Kışın mini ekskavatörle toprağı nazikçe kazıp düzleştirerek, doğal taş ve damlama sulama sistemiyle hızlı bir bahçe düzenlemesi yapabilirsiniz.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller yapay zekâ ile hazırlanmış konsept tasarımlardır, gerçek bir uygulama değildir.\n\n#GazipaşaPeyzaj #MiniEkskavatör #BahçeDüzenleme #Gazipaşa #LandscapeDesign",
+  "kind": "post",
+  "time": "20:30",
+  "slot": "20:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": true
+}

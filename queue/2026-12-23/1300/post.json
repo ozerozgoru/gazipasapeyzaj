@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Manuel vs Ekskavatör",
+    "text": "Bahçenizi hangi yöntemle düzenlemek istersiniz?",
+    "options": [
+      "Manuel kazı",
+      "Mini ekskavatör"
+    ],
+    "image_query": "garden tool comparison",
+    "ai_prompt": "Split screen showing manual shovel work on left and a mini excavator on right, winter garden background, frost on ground, same area, photorealistic, no people, no branding."
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Mini ekskavatör ile bahçe düzenleme"
+}
