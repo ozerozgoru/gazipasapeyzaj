@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Konum Seçimi",
+    "text": "Zeytin ağacını duvar kenarına mı, yoksa açık alana mı dikeriz?",
+    "options": [
+      "Duvar Kenarı",
+      "Açık Alan"
+    ],
+    "image_query": "olive tree placement options",
+    "ai_prompt": "Two side‑by‑side garden sketches: left shows olive tree planted against a stone wall, right shows tree in open lawn, winter light, photorealistic landscape style, no branding."
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "Van3ssa_",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/olive-green-olives-green-7486984/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Zeytin Ağacı"
+}

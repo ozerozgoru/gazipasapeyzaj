@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Olive Tree Güncesi",
+    "text": "Zeytin ağacı kışın yaprak dökmez; su ihtiyacı azalır, sadece kök bölgesini hafif nemli tutun.",
+    "image_query": "olive tree winter care",
+    "ai_prompt": "Winter garden scene with a mature olive tree (Olea europaea), bare branches, light frost on soil, subtle mist, soft daylight, photorealistic, no people, no logos.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "Pexels",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/olive-oil-bottle-olives-glass-1867229/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Zeytin Ağacı"
+}

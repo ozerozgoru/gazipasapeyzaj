@@ -1,0 +1,97 @@
+{
+  "topic": "Zeytin Ağacı",
+  "category": "bitki",
+  "cover_headline": "3 *Zeytin* Ağacı: Akdeniz’in Yaşam Simgesi",
+  "subtitle": "Olea europaea",
+  "cover_image_query": "olive tree mediterranean garden",
+  "cover_ai_prompt": "Winter Mediterranean garden in Gazipaşa, open sky, centered mature Olea europaea tree with silvery-green foliage, surrounding limestone gravel ground, low stone border, subtle drip irrigation line visible, soft morning light from the east, low-angle photorealistic architectural landscape render, no people, no logos, natural colors.",
+  "slides": [
+    {
+      "title": "Güneş",
+      "text": "Tam Güneş",
+      "image_query": "olive tree full sun",
+      "ai_prompt": "Close-up of an olive tree (Olea europaea) thriving under full sun, bright winter sky, crisp light highlighting leaf texture, natural stone mulch around trunk, photorealistic render, no humans, no branding.",
+      "scene": ""
+    },
+    {
+      "title": "Su",
+      "text": "Düşük sulama",
+      "image_query": "olive tree drip irrigation",
+      "ai_prompt": "Olive tree in a winter garden with a discreet drip irrigation system, dry Mediterranean soil, gentle water droplets on roots, soft diffused light, photorealistic landscape illustration, no people, no logos.",
+      "scene": ""
+    },
+    {
+      "title": "Toprak",
+      "text": "Kireçli, iyi drene",
+      "image_query": "olive tree limestone soil",
+      "ai_prompt": "Mature olive tree planted in calcareous, well-drained limestone soil, winter setting, shallow stone mulch, subtle shadows, photorealistic architectural render, no humans, no brand marks.",
+      "scene": ""
+    }
+  ],
+  "caption": "Olea europaea, yani zeytin ağacı, Gazipaşa’nın sıcak ve kurak yazları olan Akdeniz iklimine mükemmel uyum sağlar. Tam güneş ışığı ve iyi drene kireçli toprak ister; su ihtiyacı düşük, özellikle yaz aylarında damlama sulama yeterlidir. Birkaç metreye kadar büyür, bahar aylarında beyaz çiçekler açar ve erken sonbaharda olgunlaşan meyveler verir. Hafif donları tolere edebilir. Bahçe duvarları, teras kenarları ve geniş villa bahçelerinde doğal bir gölgelik ve oturma alanı oluşturur. Bakımda yılda bir kez budama, kök bölgesini organik malçla koruma ve hastalık kontrolü önerilir. Siz bahçenizde zeytin ağacını nasıl konumlandırmak istersiniz? Yorumlarda fikirlerinizi paylaşın.",
+  "cta": "Siz bahçenizde hangi bitkiyi tercih ederdiniz?",
+  "hashtags": [
+    "#Gazipaşa",
+    "#PeyzajTasarımı",
+    "#BitkiTasarımı",
+    "#VillaPeyzaj"
+  ],
+  "summary": "Zeytin ağacı, Gazipaşa’da düşük su ve tam güneşle büyür; bakımı kolay, uzun ömürlü bir seçenek.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Olive Tree Güncesi",
+      "text": "Zeytin ağacı kışın yaprak dökmez; su ihtiyacı azalır, sadece kök bölgesini hafif nemli tutun.",
+      "image_query": "olive tree winter care",
+      "ai_prompt": "Winter garden scene with a mature olive tree (Olea europaea), bare branches, light frost on soil, subtle mist, soft daylight, photorealistic, no people, no logos.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Konum Seçimi",
+      "text": "Zeytin ağacını duvar kenarına mı, yoksa açık alana mı dikeriz?",
+      "options": [
+        "Duvar Kenarı",
+        "Açık Alan"
+      ],
+      "image_query": "olive tree placement options",
+      "ai_prompt": "Two side‑by‑side garden sketches: left shows olive tree planted against a stone wall, right shows tree in open lawn, winter light, photorealistic landscape style, no branding."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Zeytin Ağacı Tanıtımı",
+      "text": "Gazipaşa’da uzun ömürlü ve estetik bir zeytin ağacı için önerilerimizi inceleyin.",
+      "image_query": "olive tree garden overview",
+      "ai_prompt": "Panoramic view of a winter garden in Gazipaşa with a central olive tree, surrounding limestone gravel, low stone fence, soft morning light, photorealistic architectural render, no people, no logos.",
+      "options": []
+    }
+  ],
+  "format": "image",
+  "review_notes": [
+    "İklim tanımı \"sıcak‑kurak\" yerine \"sıcak ve kurak yazları olan Akdeniz iklimi\" olarak güncellendi",
+    "Ağaç yüksekliği \"5‑10 m\" ifadesi kaldırıldı, niteliksel \"birkaç metreye kadar büyür\" olarak değiştirildi",
+    "Sıcaklık limiti \"5 °C\" kaldırıldı, \"hafif donları\" ifadesiyle genelleştirildi"
+  ],
+  "reject": false,
+  "pillar": "bitki",
+  "plan_source": "takvim",
+  "plan_topic": "Bitki tanıtımı: Zeytin ağacı",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "Hans",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/tribe-gnarled-old-olive-tree-1117670/"
+    }
+  ],
+  "final_caption": "Olea europaea, yani zeytin ağacı, Gazipaşa’nın sıcak ve kurak yazları olan Akdeniz iklimine mükemmel uyum sağlar. Tam güneş ışığı ve iyi drene kireçli toprak ister; su ihtiyacı düşük, özellikle yaz aylarında damlama sulama yeterlidir. Birkaç metreye kadar büyür, bahar aylarında beyaz çiçekler açar ve erken sonbaharda olgunlaşan meyveler verir. Hafif donları tolere edebilir. Bahçe duvarları, teras kenarları ve geniş villa bahçelerinde doğal bir gölgelik ve oturma alanı oluşturur. Bakımda yılda bir kez budama, kök bölgesini organik malçla koruma ve hastalık kontrolü önerilir. Siz bahçenizde zeytin ağacını nasıl konumlandırmak istersiniz? Yorumlarda fikirlerinizi paylaşın.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #Gazipaşa #PeyzajTasarımı #BitkiTasarımı #VillaPeyzaj",
+  "kind": "post",
+  "time": "18:30",
+  "slot": "18:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Zeytin Ağacı Tanıtımı",
+    "text": "Gazipaşa’da uzun ömürlü ve estetik bir zeytin ağacı için önerilerimizi inceleyin.",
+    "image_query": "olive tree garden overview",
+    "ai_prompt": "Panoramic view of a winter garden in Gazipaşa with a central olive tree, surrounding limestone gravel, low stone fence, soft morning light, photorealistic architectural render, no people, no logos.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Zeytin Ağacı"
+}
