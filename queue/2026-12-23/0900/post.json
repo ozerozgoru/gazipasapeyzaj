@@ -18,6 +18,10 @@
     "ai": true
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Mini ekskavatör ile bahçe düzenleme"
+  "instagram": {
+    "media_id": "18119173715143290",
+    "published_at": "2026-12-23T09:09:59.958889+03:00"
+  },
+  "topic": "Mini ekskavatör ile bahçe düzenleme",
+  "attempts": 1
 }
