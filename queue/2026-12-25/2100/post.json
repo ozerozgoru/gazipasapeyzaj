@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Kış Bahçesi Reels",
+    "text": "Bugünkü reels ile kış bahçenizi nasıl dönüştürebileceğinizi izleyin ve bize yazın.",
+    "image_query": "winter garden reels",
+    "ai_prompt": "Dynamic still representing a short reels video: sequence of garden transformation scenes, winter lighting, photorealistic, no people, no branding",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Bahçe tasarımı öncesi ve sonrası"
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Lavanta Bakımı",
+    "text": "Lavanta (Lavandula angustifolia) kışın da hafif çiçek verir; toprağı kurudukça sulamayı azaltın.",
+    "image_query": "lavender winter garden",
+    "ai_prompt": "Close‑up of lavender (Lavandula angustifolia) in winter, dusty soil, low light, photorealistic macro, no people, no branding",
+    "options": []
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Bahçe tasarımı öncesi ve sonrası"
+}

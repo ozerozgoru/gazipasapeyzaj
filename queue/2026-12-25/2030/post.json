@@ -1,0 +1,142 @@
+{
+  "topic": "Bahçe tasarımı öncesi ve sonrası",
+  "category": "tasarim",
+  "cover_headline": "*Kış Bahçesi* Öncesi ve Sonrası",
+  "subtitle": "Açık alanı fonksiyonel bir kış sahnesine dönüştürün",
+  "cover_image_query": "winter garden before",
+  "cover_ai_prompt": "A Mediterranean garden in early winter, bare soil, sparse evergreen shrubs, no hardscape, low winter light, aerial view, photorealistic architectural landscape render, no people, no logos, focus on the emptiness of the space",
+  "slides": [
+    {
+      "title": "Önce: Açık Alan",
+      "text": "Toprak düz, henüz bitki ekilmemiş, su ihtiyacı henüz belirlenmemiş.",
+      "image_query": "garden empty winter",
+      "ai_prompt": "A flat, empty garden plot in Gazipaşa during winter, dry calcareous soil, occasional rosemary (Rosmarinus officinalis) sprigs, muted sky, photorealistic render, ground-level perspective, no people, no branding",
+      "scene": "Drone shot moving slowly forward over the empty plot"
+    },
+    {
+      "title": "Planlama Aşaması",
+      "text": "Drenaj ve damlama sistemi ile su tasarrufu planlandı.",
+      "image_query": "garden design plan",
+      "ai_prompt": "A detailed garden design plan on a parchment background, showing zones for drip irrigation, stone pathways, and evergreen plant beds, annotated with Latin names, soft natural lighting, top‑down view, photorealistic illustration, no humans",
+      "scene": "Camera pans across the 2D plan, zooming into irrigation zones"
+    },
+    {
+      "title": "Uygulama: Doğal Taş ve Çalılar",
+      "text": "Corten çelik duvar, Lavanta (Lavandula angustifolia) ve yerel çalılar ekildi.",
+      "image_query": "garden construction stone",
+      "ai_prompt": "Construction scene with corten steel retaining wall, natural limestone pavers, lavender rows (Lavandula angustifolia), and low evergreen shrubs (Arbutus unedo) in winter light, close‑up ground perspective, photorealistic, no people, no logos",
+      "scene": "Ground‑level tracking shot moving along the stone wall"
+    },
+    {
+      "title": "Sonrası: Kış Renkleri",
+      "text": "Pinus pinea, Aster amellus ve çeşitli çam türleri bahçeyi doldurur.",
+      "image_query": "winter garden after",
+      "ai_prompt": "Finished winter garden in Gazipaşa, featuring stone pathways, pine trees (Pinus pinea), starflower (Aster amellus) clusters, evergreen boxwood hedges, soft overcast light, photorealistic render, eye‑level view, no people, no branding",
+      "scene": "Steady cam moves left to right across the finished garden"
+    },
+    {
+      "title": "Fonksiyonel Alan",
+      "text": "Oturma köşesi, hafif aydınlatma ve mini su birikintisi.",
+      "image_query": "garden seating winter",
+      "ai_prompt": "Cozy winter garden seating area with a wooden bench, subtle ground‑level LED lights, a small reflective water basin, surrounded by evergreen foliage, twilight ambience, photorealistic architectural landscape, no humans, no logos",
+      "scene": "Twilight shot with soft lighting, slowly dollying past the seating area"
+    }
+  ],
+  "caption": "Kışın bahçenizi boş bir alan olarak düşünmeyin; doğru planlama ve yerel bitkilerle sıcak bir yaşam sahnesine dönüştürün. Drenaj, damlama sulama ve dayanıklı çalılarla su tüketimini dengeleyerek uzun ömürlü bir tasarım elde edersiniz. Bize DM'den ulaşın, projenizi birlikte şekillendirelim.",
+  "cta": "Bize DM'den ulaşın",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#BahçeTasarımı",
+    "#LandscapeDesign",
+    "#WinterGarden"
+  ],
+  "summary": "Kış bahçenizi öncesi ve sonrasıyla keşfedin; planlamadan uygulamaya, her adımda sürdürülebilir tasarım.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Lavanta Bakımı",
+      "text": "Lavanta (Lavandula angustifolia) kışın da hafif çiçek verir; toprağı kurudukça sulamayı azaltın.",
+      "image_query": "lavender winter garden",
+      "ai_prompt": "Close‑up of lavender (Lavandula angustifolia) in winter, dusty soil, low light, photorealistic macro, no people, no branding",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "A/B Karşılaştırma",
+      "text": "Hangisi daha çekici? Öncesi mi, sonrası mı?",
+      "options": [
+        "Önce",
+        "Sonra"
+      ],
+      "image_query": "garden before after",
+      "ai_prompt": "Split screen showing a barren winter garden on the left and a fully planted, stone‑lined garden on the right, photorealistic, no humans, no logos"
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Kış Bahçesi Reels",
+      "text": "Bugünkü reels ile kış bahçenizi nasıl dönüştürebileceğinizi izleyin ve bize yazın.",
+      "image_query": "winter garden reels",
+      "ai_prompt": "Dynamic still representing a short reels video: sequence of garden transformation scenes, winter lighting, photorealistic, no people, no branding",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Slide1 metni daha açıklayıcı hâle getirildi",
+    "Slide3 metni yerel çalılar vurgulandı",
+    "Slide4 metni çeşitlilik eklenerek güncellendi",
+    "Caption sadeleştirildi ve reklam dili azaltıldı"
+  ],
+  "reject": false,
+  "pillar": "tasarim",
+  "plan_source": "takvim",
+  "plan_topic": "Bahçe tasarımı öncesi ve sonrası konsepti",
+  "credits": [
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    }
+  ],
+  "final_caption": "Kışın bahçenizi boş bir alan olarak düşünmeyin; doğru planlama ve yerel bitkilerle sıcak bir yaşam sahnesine dönüştürün. Drenaj, damlama sulama ve dayanıklı çalılarla su tüketimini dengeleyerek uzun ömürlü bir tasarım elde edersiniz. Bize DM'den ulaşın, projenizi birlikte şekillendirelim.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller yapay zekâ ile hazırlanmış konsept tasarımlardır, gerçek bir uygulama değildir.\n\n#GazipaşaPeyzaj #BahçeTasarımı #LandscapeDesign #WinterGarden",
+  "kind": "post",
+  "time": "20:30",
+  "slot": "20:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": true
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "A/B Karşılaştırma",
+    "text": "Hangisi daha çekici? Öncesi mi, sonrası mı?",
+    "options": [
+      "Önce",
+      "Sonra"
+    ],
+    "image_query": "garden before after",
+    "ai_prompt": "Split screen showing a barren winter garden on the left and a fully planted, stone‑lined garden on the right, photorealistic, no humans, no logos"
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Bahçe tasarımı öncesi ve sonrası"
+}
