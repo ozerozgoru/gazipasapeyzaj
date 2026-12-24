@@ -13,6 +13,10 @@
   },
   "credit": null,
   "approved": true,
-  "instagram": null,
-  "topic": "Zeytin Ağacı"
+  "instagram": {
+    "media_id": "18112930025193433",
+    "published_at": "2026-12-24T21:08:38.273421+03:00"
+  },
+  "topic": "Zeytin Ağacı",
+  "attempts": 1
 }
