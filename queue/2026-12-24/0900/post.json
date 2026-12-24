@@ -18,6 +18,10 @@
     "url": "https://pixabay.com/photos/olive-oil-bottle-olives-glass-1867229/"
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Zeytin Ağacı"
+  "instagram": {
+    "media_id": "17875513845676584",
+    "published_at": "2026-12-24T09:09:17.884513+03:00"
+  },
+  "topic": "Zeytin Ağacı",
+  "attempts": 1
 }
