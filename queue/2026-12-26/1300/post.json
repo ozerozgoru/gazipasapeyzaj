@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Aydınlatma Stili",
+    "text": "Klasik mi yoksa modern mi?",
+    "options": [
+      "Klasik",
+      "Modern"
+    ],
+    "image_query": "garden lighting styles",
+    "ai_prompt": "Two side-by-side night garden scenes, left with classic lanterns on stone walls, right with sleek LED strips on wooden decks, Mediterranean setting, realistic render"
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "Alyn",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/china-antiquity-maiden-1572781/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Bahçe Aydınlatması"
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Yeni Yıl Işık Planı",
+    "text": "Kış bahçeniz için profesyonel aydınlatma önerileri burada, DM'den ulaşın.",
+    "image_query": "garden night lighting concept",
+    "ai_prompt": "Conceptual night garden layout showing lighting zones, LED paths, accent spots on trees, water feature illumination, Mediterranean flora, photorealistic, no branding",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Bahçe Aydınlatması"
+}

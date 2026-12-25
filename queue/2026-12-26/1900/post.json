@@ -1,0 +1,142 @@
+{
+  "topic": "Bahçe Aydınlatması",
+  "category": "egitici",
+  "cover_headline": "5 *Aydınlatma* İpuçlarıyla Bahçenizi Aydınlatın",
+  "subtitle": "Kış bahçenizde enerji verimli ve atmosferik ışık tasarımı",
+  "cover_image_query": "garden night lighting",
+  "cover_ai_prompt": "A photorealistic night garden scene in Gazipaşa, Mediterranean climate. Olive trees (Olea europaea) and lavender (Lavandula angustifolia) line a natural stone pathway. Soft LED uplights highlight stone steps, while warm LED strip lights run along a water feature. Moonlight reflection on a small pool, low-angle view, clear sky, subtle mist, high detail, architectural landscape rendering, no people, no logos.",
+  "slides": [
+    {
+      "title": "Işık Kaynağı Seçimi",
+      "text": "LED spotlar enerji verimliliği sağlar, düşük ısı yayar ve renk sıcaklığıyla atmosferi yönlendirir.",
+      "image_query": "LED garden lighting",
+      "ai_prompt": "Night garden with Mediterranean plants, LED spotlights on a stone patio, warm color temperature, soft shadows, close-up angle, realistic render, no humans, no branding",
+      "scene": ""
+    },
+    {
+      "title": "Aydınlatma Katmanları",
+      "text": "Genel aydınlatma, vurgulama ve yol aydınlatması katmanlarını dengeleyerek derinlik ve güvenlik oluşturun.",
+      "image_query": "layered garden lighting",
+      "ai_prompt": "Open-air garden at night showing layered lighting: ambient floodlights, accent spotlights on a sculptural tree, path lights along a gravel walk, natural stone benches, photorealistic, Mediterranean setting, no people",
+      "scene": ""
+    },
+    {
+      "title": "Enerji Tasarrufu",
+      "text": "Güneş enerjili lambalar ve zamanlayıcılarla gece boyunca sadece ihtiyaç duyulan alanları aydınlatın.",
+      "image_query": "solar garden lights",
+      "ai_prompt": "Solar-powered LED lanterns placed among rosemary bushes in a winter garden, soft glow, night sky, realistic texture of stone and wood, camera low angle, no people, no logos",
+      "scene": ""
+    },
+    {
+      "title": "Bitki ve Malzeme Uyumu",
+      "text": "Doğal taş ve ahşap oturma alanlarını sıcak renkli ışıklarla vurgulayarak Akdeniz temasını güçlendirin.",
+      "image_query": "stone bench lighting",
+      "ai_prompt": "Mediterranean garden bench of natural stone and reclaimed wood illuminated by warm LED strips, night ambience, surrounding lavender and sage, photorealistic render, no humans",
+      "scene": ""
+    },
+    {
+      "title": "Su Özellikleri ve Aydınlatma",
+      "text": "Su birikintileri ve havuz kenarları için su geçirmez LED şeritler kullanarak yansımaları kontrol edin.",
+      "image_query": "water feature lighting",
+      "ai_prompt": "Nighttime garden water feature with waterproof LED strip lighting along the edge, reflecting light on calm water, surrounding olive trees, realistic rendering, no people, no branding",
+      "scene": ""
+    }
+  ],
+  "caption": "Kış aylarında bahçenizin atmosferini değiştirecek aydınlatma planlaması, enerji verimliliği ve estetik dengeyi bir araya getirir. Doğru ışık kaynağı, katmanlı aydınlatma stratejisi ve yerel bitkilerle uyum, hem güvenliği hem de görsel çekiciliği artırır. Su öğeleri ve oturma alanları için uygun ışık seçimleri, gece kullanımını konforlu kılar. Detaylı önerilerimizle bahçenizi yıl boyunca ışıkla buluşturun. EN: Winter garden lighting tips for efficient, beautiful outdoor spaces.",
+  "cta": "Bahar ve kış bahçeniz için ışık planlamasını yorumlarda paylaşın.",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#PeyzajTasarımı",
+    "#BahçeDüzenleme",
+    "#LandscapeDesign"
+  ],
+  "summary": "Kış bahçenizi enerji tasarruflu, katmanlı aydınlatma ile dönüştürün.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Kış Aydınlatması",
+      "text": "Soğuk havalarda LED ışıklar düşük enerji tüketir ve renk sıcaklığıyla sıcak bir ambiyans yaratır.",
+      "image_query": "LED garden night",
+      "ai_prompt": "Night garden illuminated by low-energy LED fixtures, warm light tones, Mediterranean plants, stone pathways, photorealistic, no people",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Aydınlatma Stili",
+      "text": "Klasik mi yoksa modern mi?",
+      "options": [
+        "Klasik",
+        "Modern"
+      ],
+      "image_query": "garden lighting styles",
+      "ai_prompt": "Two side-by-side night garden scenes, left with classic lanterns on stone walls, right with sleek LED strips on wooden decks, Mediterranean setting, realistic render"
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Yeni Yıl Işık Planı",
+      "text": "Kış bahçeniz için profesyonel aydınlatma önerileri burada, DM'den ulaşın.",
+      "image_query": "garden night lighting concept",
+      "ai_prompt": "Conceptual night garden layout showing lighting zones, LED paths, accent spots on trees, water feature illumination, Mediterranean flora, photorealistic, no branding",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Metinde yüzde, oran, istatistik ve fiyat gibi unsurlar bulunmadığı için çıkarılmadı",
+    "Tüm tavsiyeler Gazipaşa’nın Akdeniz iklimine uygun olduğu için değişiklik yapılmadı",
+    "Caption’daki reklam dili sadeleştirildi, emoji yok; hashtag sayısı 4 ile sınırlı",
+    "Stories içeriği kontrol edildi, yanıltıcı ya da uydurma bilgi bulunmadı"
+  ],
+  "reject": false,
+  "pillar": "egitici",
+  "plan_source": "takvim",
+  "plan_topic": "Bahçe aydınlatması nasıl planlanmalıdır?",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "kamranjafarpour",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/lamp-post-light-decorative-outdoors-5953224/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Kapa65",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/nature-heaven-lantern-garden-green-3162482/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "neelam279",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/marigold-flower-plant-petals-bloom-8899192/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "matthiasboeckel",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/lightbulb-garden-light-solar-4302969/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Mollyroselee",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/lobby-chairs-bench-room-table-9578657/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "LoggaWiggler",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/water-fountain-illuminated-196936/"
+    }
+  ],
+  "final_caption": "Kış aylarında bahçenizin atmosferini değiştirecek aydınlatma planlaması, enerji verimliliği ve estetik dengeyi bir araya getirir. Doğru ışık kaynağı, katmanlı aydınlatma stratejisi ve yerel bitkilerle uyum, hem güvenliği hem de görsel çekiciliği artırır. Su öğeleri ve oturma alanları için uygun ışık seçimleri, gece kullanımını konforlu kılar. Detaylı önerilerimizle bahçenizi yıl boyunca ışıkla buluşturun. EN: Winter garden lighting tips for efficient, beautiful outdoor spaces.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #PeyzajTasarımı #BahçeDüzenleme #LandscapeDesign",
+  "kind": "post",
+  "time": "19:00",
+  "slot": "19:00",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

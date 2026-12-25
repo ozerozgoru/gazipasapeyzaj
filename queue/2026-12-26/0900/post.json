@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Kış Aydınlatması",
+    "text": "Soğuk havalarda LED ışıklar düşük enerji tüketir ve renk sıcaklığıyla sıcak bir ambiyans yaratır.",
+    "image_query": "LED garden night",
+    "ai_prompt": "Night garden illuminated by low-energy LED fixtures, warm light tones, Mediterranean plants, stone pathways, photorealistic, no people",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "papawhutch",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/lights-chinese-festival-decoration-2505323/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Bahçe Aydınlatması"
+}
