@@ -21,6 +21,10 @@
     "ai": true
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Bahçe tasarımı öncesi ve sonrası"
+  "instagram": {
+    "media_id": "17891974578690601",
+    "published_at": "2026-12-25T13:07:59.123994+03:00"
+  },
+  "topic": "Bahçe tasarımı öncesi ve sonrası",
+  "attempts": 1
 }
