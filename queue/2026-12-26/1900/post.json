@@ -138,5 +138,6 @@
   "slot": "19:00",
   "approved": true,
   "instagram": null,
-  "ai_generated": false
+  "ai_generated": false,
+  "attempts": 1
 }
