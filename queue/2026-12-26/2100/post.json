@@ -13,6 +13,10 @@
   },
   "credit": null,
   "approved": true,
-  "instagram": null,
-  "topic": "Bahçe Aydınlatması"
+  "instagram": {
+    "media_id": "18239954584324276",
+    "published_at": "2026-12-26T21:06:40.655955+03:00"
+  },
+  "topic": "Bahçe Aydınlatması",
+  "attempts": 1
 }
