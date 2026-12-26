@@ -1,0 +1,95 @@
+{
+  "topic": "Lavanta Tanıtımı",
+  "category": "bitki",
+  "cover_headline": "3 *Lavanta* Bilgisi",
+  "subtitle": "Lavandula angustifolia",
+  "cover_image_query": "lavender field",
+  "cover_ai_prompt": "Open-air Mediterranean garden in Gazipaşa, early summer light, rows of Lavandula angustifolia in full bloom, silver-green foliage, natural limestone slabs, dry gravel paths, distant sea horizon, soft golden sunlight, photorealistic architectural landscape render, no people, no logos.",
+  "slides": [
+    {
+      "title": "Güneş",
+      "text": "Tam güneş",
+      "image_query": "lavender closeup sun",
+      "ai_prompt": "Close-up of a lavender sprig under direct Mediterranean sun, bright sky, detailed purple flowers, silvery leaves, shallow soil, natural stone background, high-resolution photorealistic render, no humans, no branding.",
+      "scene": ""
+    },
+    {
+      "title": "Su",
+      "text": "Az sulama, kurak tolerans",
+      "image_query": "lavender garden drought",
+      "ai_prompt": "Lavender planting on well‑drained sandy‑loam soil, dry garden setting, occasional drip irrigation line, arid backdrop, sun‑baked stones, realistic lighting, photorealistic landscape view, no people, no logos.",
+      "scene": ""
+    },
+    {
+      "title": "Toprak",
+      "text": "İyi drene, hafif killi",
+      "image_query": "lavender soil composition",
+      "ai_prompt": "Cross‑section view of lavender roots in light, well‑drained calcareous soil, visible gravel layer, Mediterranean rock fragments, soft shadows, high detail, photorealistic rendering, no humans, no branding.",
+      "scene": ""
+    }
+  ],
+  "caption": "Lavanta (Lavandula angustifolia), Gazipaşa’nın sıcak‑kurak iklimine mükemmel uyum sağlar. Tam güneş, iyi drene toprak ve az su ihtiyacıyla düşük bakım gerektirir. Orta boylu, çiçeklenme ilkbahar sonu ile yaz ortası arasında gerçekleşir ve soğuk kış koşullarına dayanıklıdır. Sınır bitkisi, çiçek tarhları ve aromatik bahçeler için ideal bir seçimdir. Düzenli budama ve çiçeklenme sonrası kurutma, uzun ömürlü kullanım sağlar. Sizin bahçenizde lavanta nasıl bir rol oynar? Yorumlarda paylaşın.",
+  "cta": "Siz bahçenizde lavanta ekmeyi düşünüyor musunuz? Yorumlarda belirtin.",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#PeyzajTasarımı",
+    "#BahçeDüzenleme",
+    "#LandscapeDesign"
+  ],
+  "summary": "Lavanta, düşük bakım ve aromatik güzelliğiyle Gazipaşa bahçelerinde öne çıkar.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Lavanta Bakımı",
+      "text": "Lavanta, tam güneşte ve iyi drene toprakta en iyi gelişir.",
+      "image_query": "lavender plant care",
+      "ai_prompt": "Single lavender plant in full sun on a light limestone bed, dry well‑drained soil, gentle shadows, photorealistic detail, no people, no branding.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Seçim",
+      "text": "Lavanta ekimi için A) Açık alan B) Gölgelik alan?",
+      "options": [
+        "Açık alan",
+        "Gölgelik alan"
+      ],
+      "image_query": "lavender garden options",
+      "ai_prompt": "Two side‑by‑side garden sections, left bright open meadow with lavender rows, right partially shaded terrace with lavender, contrast lighting, realistic textures, photorealistic landscape render, no humans, no logos."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Yeni Yıl Bahçeniz",
+      "text": "Lavanta ile kışın da aromatik bir dokunuş ekleyin.",
+      "image_query": "lavender winter garden",
+      "ai_prompt": "Winter garden scene with evergreen lavender plants dusted by mild frost, soft evening light, stone pathway, Mediterranean backdrop, photorealistic rendering, no people, no branding.",
+      "options": []
+    }
+  ],
+  "format": "image",
+  "review_notes": [
+    "Caption'da ölçü ve sıcaklık gibi sayısal değerler çıkarıldı, niteliksel ifade eklendi",
+    "Üçüncü story metnindeki promosyon ifadesi kaldırıldı"
+  ],
+  "pillar": "bitki",
+  "plan_source": "takvim",
+  "plan_topic": "Bitki tanıtımı: Lavanta",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "Latif_photo88",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/lavender-nature-provence-purple-10123458/"
+    }
+  ],
+  "final_caption": "Lavanta (Lavandula angustifolia), Gazipaşa’nın sıcak‑kurak iklimine mükemmel uyum sağlar. Tam güneş, iyi drene toprak ve az su ihtiyacıyla düşük bakım gerektirir. Orta boylu, çiçeklenme ilkbahar sonu ile yaz ortası arasında gerçekleşir ve soğuk kış koşullarına dayanıklıdır. Sınır bitkisi, çiçek tarhları ve aromatik bahçeler için ideal bir seçimdir. Düzenli budama ve çiçeklenme sonrası kurutma, uzun ömürlü kullanım sağlar. Sizin bahçenizde lavanta nasıl bir rol oynar? Yorumlarda paylaşın.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #PeyzajTasarımı #BahçeDüzenleme #LandscapeDesign",
+  "kind": "post",
+  "time": "18:30",
+  "slot": "18:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

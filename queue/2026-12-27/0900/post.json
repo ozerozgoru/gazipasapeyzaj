@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Lavanta Bakımı",
+    "text": "Lavanta, tam güneşte ve iyi drene toprakta en iyi gelişir.",
+    "image_query": "lavender plant care",
+    "ai_prompt": "Single lavender plant in full sun on a light limestone bed, dry well‑drained soil, gentle shadows, photorealistic detail, no people, no branding.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "guvo59",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/wellness-carafe-oil-towel-white-4630950/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Lavanta Tanıtımı"
+}

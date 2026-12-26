@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Seçim",
+    "text": "Lavanta ekimi için A) Açık alan B) Gölgelik alan?",
+    "options": [
+      "Açık alan",
+      "Gölgelik alan"
+    ],
+    "image_query": "lavender garden options",
+    "ai_prompt": "Two side‑by‑side garden sections, left bright open meadow with lavender rows, right partially shaded terrace with lavender, contrast lighting, realistic textures, photorealistic landscape render, no humans, no logos."
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "akirEVarga",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/bee-insect-pollinator-resting-eye-10368436/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Lavanta Tanıtımı"
+}

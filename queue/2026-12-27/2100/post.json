@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Yeni Yıl Bahçeniz",
+    "text": "Lavanta ile kışın da aromatik bir dokunuş ekleyin.",
+    "image_query": "lavender winter garden",
+    "ai_prompt": "Winter garden scene with evergreen lavender plants dusted by mild frost, soft evening light, stone pathway, Mediterranean backdrop, photorealistic rendering, no people, no branding.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Lavanta Tanıtımı"
+}
