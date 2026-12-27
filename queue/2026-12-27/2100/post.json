@@ -13,6 +13,10 @@
   },
   "credit": null,
   "approved": true,
-  "instagram": null,
-  "topic": "Lavanta Tanıtımı"
+  "instagram": {
+    "media_id": "18508720489109317",
+    "published_at": "2026-12-27T21:07:39.410927+03:00"
+  },
+  "topic": "Lavanta Tanıtımı",
+  "attempts": 1
 }
