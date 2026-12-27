@@ -18,6 +18,10 @@
     "url": "https://pixabay.com/photos/wellness-carafe-oil-towel-white-4630950/"
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Lavanta Tanıtımı"
+  "instagram": {
+    "media_id": "18654346369058005",
+    "published_at": "2026-12-27T09:08:46.505854+03:00"
+  },
+  "topic": "Lavanta Tanıtımı",
+  "attempts": 1
 }
