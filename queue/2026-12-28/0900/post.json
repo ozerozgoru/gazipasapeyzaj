@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Hibiskus Bakımı",
+    "text": "Hibiskus (Hibiscus rosa‑sinensis) güneşi sever; çiçeklenme dönemi sonunda hafif budama yapın ve toprağı nemli tutun.",
+    "image_query": "hibiscus rosa-sinensis",
+    "ai_prompt": "Close‑up of a thriving Hibiscus rosa‑sinensis shrub in full bloom, bright red flowers, dewy leaves, soft daylight, no people, photorealistic garden detail",
+    "options": []
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Tropikal Bahçe Tasarımı Nasıl Yapılır?"
+}

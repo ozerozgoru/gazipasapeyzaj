@@ -1,0 +1,154 @@
+{
+  "topic": "Tropikal Bahçe Tasarımı Nasıl Yapılır?",
+  "category": "tasarim",
+  "cover_headline": "6 *Adım* ile Tropikal Bahçe Tasarımı",
+  "subtitle": "Sıcak iklimde egzotik bir bahçe yaratmanın püf noktaları",
+  "cover_image_query": "tropical garden design",
+  "cover_ai_prompt": "Open‑air tropical garden on a Mediterranean hillside near Gazipaşa, with Bird of Paradise (Strelitzia reginae), Hibiscus rosa‑sinensis, Banana plant (Musa acuminata), natural stone terraces, wooden deck, bright sunlight, photorealistic architectural landscape render, no people, no logos",
+  "slides": [
+    {
+      "title": "A: Doğal Toprak Hazırlığı",
+      "text": "Toprak yapısını iyileştirin, organik madde ekleyin",
+      "image_query": "soil preparation tropical garden",
+      "ai_prompt": "Close‑up of freshly turned soil in a tropical garden, rich dark earth mixed with compost, small stones visible, early morning light, camera dolly forward across the beds, photorealistic, no people, Mediterranean context",
+      "scene": "Kamera toprağın üzerinden ileri doğru dolly hareketi yapar"
+    },
+    {
+      "title": "B: Bitki Seçimi",
+      "text": "Yerel ve tropikal türleri harmanlayın",
+      "image_query": "bird of paradise hibiscus banana plant",
+      "ai_prompt": "Mid‑range view of a planting bed showing Bird of Paradise (Strelitzia reginae), Hibiscus rosa‑sinensis, and Banana plant (Musa acuminata) arranged together, natural stone mulch, soft afternoon light, pan left‑to‑right, photorealistic, no people",
+      "scene": "Kamera soldan sağa yavaşça pan yapar"
+    },
+    {
+      "title": "A: Su Yönetimi",
+      "text": "Damlama sulama ile su tasarrufu",
+      "image_query": "drip irrigation tropical garden",
+      "ai_prompt": "Overhead view of a drip‑irrigation network winding through tropical planting beds, water droplets visible, sun low, gentle shadow, camera descends to focus on emitters, photorealistic, no people",
+      "scene": "Kamera yukarıdan aşağı doğru inmeye başlar"
+    },
+    {
+      "title": "B: Sert Yüzey Düzeni",
+      "text": "Doğal taş ve ahşap yürüyüş yolları",
+      "image_query": "natural stone wooden pathway tropical garden",
+      "ai_prompt": "Wide shot of a winding garden path composed of natural stone slabs alternating with wooden decking, surrounded by tropical foliage, golden hour light, tracking shot along the path, photorealistic, no people",
+      "scene": "Kamera patikayı izleyerek ilerler"
+    },
+    {
+      "title": "A: Aydınlatma",
+      "text": "Gece atmosferi için düşük enerji ışıklar",
+      "image_query": "garden lighting tropical night",
+      "ai_prompt": "Dusk to night transition in a tropical garden, low‑energy LED uplights highlighting trees, soft glow on stone steps, firefly‑like effect, camera slowly tilts upward to capture sky, photorealistic, no people",
+      "scene": "Kamera hafifçe yukarı doğru tilt yapar"
+    },
+    {
+      "title": "B: Son Dokunuş",
+      "text": "Renkli çiçekler ve oturma alanı",
+      "image_query": "tropical garden seating colorful flowers",
+      "ai_prompt": "Crane shot pulling back to reveal a complete tropical garden with a wooden bench, colorful flowering shrubs, Bird of Paradise in bloom, sea breeze suggested, bright morning, photorealistic, no people",
+      "scene": "Kamera geriye doğru crane hareketi yapar"
+    }
+  ],
+  "caption": "Tropikal bir bahçeyi hayal etmek, doğru adımlarla gerçeğe dönüşür. Toprak yapısını organik maddeyle güçlendirin, bölgenin sıcak iklimine uygun Bird of Paradise, Hibiscus ve Muz gibi bitkileri seçin. Damlama sulama sistemi su tüketimini dengeleyerek uzun ömürlü bir peyzaj sağlar. Sert yüzeylerde doğal taş ve ahşap kullanarak hem estetik hem fonksiyonel yürüyüş yolları oluşturabilirsiniz. Düşük enerjili aydınlatma gece atmosferini zenginleştirirken, renkli çiçekler ve konforlu oturma alanı bahçenizi bir yaşam sahnesine dönüştürür. Bu adımları uygulayarak kendi tropikal vahanızı yaratabilirsiniz.",
+  "cta": "Siz bahçenizde hangi tropikal bitkiyi tercih ederdiniz?",
+  "hashtags": [
+    "#TropikalBahçe",
+    "#Gazipaşa",
+    "#PeyzajTasarımı",
+    "#LandscapeDesign"
+  ],
+  "summary": "Doğru toprak, bitki seçimi ve su yönetimiyle tropikal bahçenizi hayata geçirin.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Hibiskus Bakımı",
+      "text": "Hibiskus (Hibiscus rosa‑sinensis) güneşi sever; çiçeklenme dönemi sonunda hafif budama yapın ve toprağı nemli tutun.",
+      "image_query": "hibiscus rosa-sinensis",
+      "ai_prompt": "Close‑up of a thriving Hibiscus rosa‑sinensis shrub in full bloom, bright red flowers, dewy leaves, soft daylight, no people, photorealistic garden detail",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Patika Malzemesi",
+      "text": "Yürüyüş yolunuzda doğal taş mı yoksa ahşap mı tercih edersiniz?",
+      "options": [
+        "Doğal taş",
+        "Ahşap"
+      ],
+      "image_query": "stone versus wood garden path",
+      "ai_prompt": "Split view showing a garden pathway: left side natural stone slabs, right side wooden decking, tropical plants on both sides, midday light, photorealistic, no people"
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Tropikal Bahçe Reels",
+      "text": "6 adımda tropikal bahçe tasarımını keşfedin, ilham alın ve projenizi planlayın!",
+      "image_query": "tropical garden reels preview",
+      "ai_prompt": "Dynamic still from a reels video showing a montage of tropical garden scenes: planting, irrigation, pathway, lighting, all under Mediterranean sky, vibrant colors, photorealistic, no people",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "İçerikte iklime uyumsuz bilgi bulunmadığı için tüm slayt ve story'ler korundu",
+    "Yüzde, istatistik ve promosyonel ifadeler zaten yoktu",
+    "Hashtag sayısı 4 ile sınırlı tutuldu"
+  ],
+  "reject": false,
+  "pillar": "tasarim",
+  "plan_source": "takvim",
+  "plan_topic": "Tropikal bahçe tasarımı nasıl yapılır?",
+  "credits": [
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    }
+  ],
+  "final_caption": "Tropikal bir bahçeyi hayal etmek, doğru adımlarla gerçeğe dönüşür. Toprak yapısını organik maddeyle güçlendirin, bölgenin sıcak iklimine uygun Bird of Paradise, Hibiscus ve Muz gibi bitkileri seçin. Damlama sulama sistemi su tüketimini dengeleyerek uzun ömürlü bir peyzaj sağlar. Sert yüzeylerde doğal taş ve ahşap kullanarak hem estetik hem fonksiyonel yürüyüş yolları oluşturabilirsiniz. Düşük enerjili aydınlatma gece atmosferini zenginleştirirken, renkli çiçekler ve konforlu oturma alanı bahçenizi bir yaşam sahnesine dönüştürür. Bu adımları uygulayarak kendi tropikal vahanızı yaratabilirsiniz.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller yapay zekâ ile hazırlanmış konsept tasarımlardır, gerçek bir uygulama değildir.\n\n#GazipaşaPeyzaj #TropikalBahçe #Gazipaşa #PeyzajTasarımı #LandscapeDesign",
+  "kind": "post",
+  "time": "20:30",
+  "slot": "20:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": true
+}

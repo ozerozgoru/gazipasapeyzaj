@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Patika Malzemesi",
+    "text": "Yürüyüş yolunuzda doğal taş mı yoksa ahşap mı tercih edersiniz?",
+    "options": [
+      "Doğal taş",
+      "Ahşap"
+    ],
+    "image_query": "stone versus wood garden path",
+    "ai_prompt": "Split view showing a garden pathway: left side natural stone slabs, right side wooden decking, tropical plants on both sides, midday light, photorealistic, no people"
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Tropikal Bahçe Tasarımı Nasıl Yapılır?"
+}

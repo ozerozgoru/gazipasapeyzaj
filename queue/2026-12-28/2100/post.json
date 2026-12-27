@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Tropikal Bahçe Reels",
+    "text": "6 adımda tropikal bahçe tasarımını keşfedin, ilham alın ve projenizi planlayın!",
+    "image_query": "tropical garden reels preview",
+    "ai_prompt": "Dynamic still from a reels video showing a montage of tropical garden scenes: planting, irrigation, pathway, lighting, all under Mediterranean sky, vibrant colors, photorealistic, no people",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Tropikal Bahçe Tasarımı Nasıl Yapılır?"
+}
