@@ -149,6 +149,12 @@
   "time": "20:30",
   "slot": "20:30",
   "approved": true,
-  "instagram": null,
-  "ai_generated": true
+  "instagram": {
+    "media_id": "18116928335630143",
+    "published_at": "2026-12-28T20:38:26.133208+03:00",
+    "permalink": "https://www.instagram.com/reel/DhgDlohKxl7/",
+    "video_url": "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@ad7179e5a900d40f3868af69db3cd7338cbd1352/queue/2026-12-28/2030/reel.mp4"
+  },
+  "ai_generated": true,
+  "attempts": 1
 }
