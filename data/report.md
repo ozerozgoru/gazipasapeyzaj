@@ -1,6 +1,6 @@
 # Haftalık performans raporu
 
-Güncelleme: 2026-12-21 14:44
+Güncelleme: 2026-12-28 15:59
 
 | Slot | Gönderi | Ort. erişim | Ort. kaydetme | Kaydetme/erişim |
 |---|---|---|---|---|
