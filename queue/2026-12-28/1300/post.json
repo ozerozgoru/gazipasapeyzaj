@@ -21,6 +21,10 @@
     "ai": true
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Tropikal Bahçe Tasarımı Nasıl Yapılır?"
+  "instagram": {
+    "media_id": "17919983967473416",
+    "published_at": "2026-12-28T13:10:23.387171+03:00"
+  },
+  "topic": "Tropikal Bahçe Tasarımı Nasıl Yapılır?",
+  "attempts": 1
 }
