@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Kış Bahçenizi Planlayın",
+    "text": "Toprak hazırlığıyla başlayan tasarım, bahçenizi yıl boyunca keyifli kılar. Detaylar için DM.",
+    "image_query": "winter garden design",
+    "ai_prompt": "Winter garden layout with prepared beds, stone borders, low shrubs, distant sea horizon, soft evening light, photorealistic architectural landscape render, no people, focus on overall design",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Toprak Hazırlığı"
+}

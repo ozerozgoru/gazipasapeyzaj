@@ -1,0 +1,142 @@
+{
+  "topic": "Toprak Hazırlığı",
+  "category": "egitici",
+  "cover_headline": "5 *Adım* ile Toprak Hazırlığı",
+  "subtitle": "Kış bahçeniz için sağlam temel oluşturmanın pratik yolu",
+  "cover_image_query": "garden soil preparation",
+  "cover_ai_prompt": "Winter garden scene in Gazipaşa, open-air plot with freshly turned soil, wooden tools, native limestone edging, mulch layers, subtle low-angle natural light, clear sky, photorealistic architectural landscape render, no people, no text, focus on soil texture and terrain",
+  "slides": [
+    {
+      "title": "Toprak Analizi ve pH Kontrolü",
+      "text": "İlk adım, toprağın pH değerini ölçmek ve gerekirse kireç ekleyerek asitliği dengelemektir. Gazipaşa’nın hafif kireçli toprakları için ideal pH aralığı 6.5‑7.0’dir.",
+      "image_query": "soil pH test",
+      "ai_prompt": "Close-up of a handheld pH meter on a dark soil surface, winter light casting soft shadows, surrounding Mediterranean garden elements, photorealistic render, no people, focus on instrument and soil texture",
+      "scene": ""
+    },
+    {
+      "title": "Organik Madde ve Kompost Katkısı",
+      "text": "Toprağa organik kompost eklemek su tutma kapasitesini artırır ve kök gelişimini destekler. Kış aylarında ince bir kompost tabakası yeterlidir.",
+      "image_query": "compost mulch garden",
+      "ai_prompt": "Dark compost being spread over a garden bed, wooden rake, faint winter sunlight, surrounding stone borders, photorealistic landscape render, no logos or people, emphasis on texture of compost and soil",
+      "scene": ""
+    },
+    {
+      "title": "Drenaj ve Su Yönetimi",
+      "text": "İyi drenaj, su birikmesini önler. Hafriyatla hafif eğim vererek yağmur suyunu doğal bir akışa yönlendirebilirsiniz.",
+      "image_query": "garden drainage slope",
+      "ai_prompt": "Gentle slope of garden soil with exposed gravel and a discreet drainage pipe, winter sky, soft shadows, Mediterranean rocks, photorealistic render, no human figures, focus on terrain shaping",
+      "scene": ""
+    },
+    {
+      "title": "Toprak Havalandırma ve Çürük Malzeme",
+      "text": "Toprağı hafifçe kazmak havalanmasını sağlar ve kök oksijen alımını artırır. Mini ekskavatörle nazik bir kazı, toprak yapısını bozmadan yapılabilir.",
+      "image_query": "mini excavator soil",
+      "ai_prompt": "Mini excavator gently loosening winter soil on a garden plot, low-angle view, surrounding stone edging, clear sky, photorealistic architectural render, no branding, focus on machinery and soil disturbance",
+      "scene": ""
+    },
+    {
+      "title": "Ekim Öncesi Yatak Hazırlığı",
+      "text": "Bitkileri ekmeden önce yatakları düzleştirip, taş ve çakıl ile kenarları sabitleyin. Böylece rüzgâra karşı dayanıklı bir alan oluşur.",
+      "image_query": "garden bed preparation",
+      "ai_prompt": "Prepared garden bed with leveled soil, rows of small river stones outlining the perimeter, winter light, distant olive trees, photorealistic landscape render, no people, focus on clean edges and soil surface",
+      "scene": ""
+    }
+  ],
+  "caption": "Kış aylarında bahçenizin temelini sağlam atmak uzun vadeli başarı demektir. Toprak pH kontrolünden kompost katmanına, drenajdan havalandırmaya kadar beş adımda bahçenizi kışa hazır hale getirebilirsiniz. En kritik adım sizce hangisi? Yorumlarda paylaşın.",
+  "cta": "Kış bahçeniz için hangi adımı en kritik buluyorsunuz? Yorumlarda paylaşın.",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#PeyzajMimarlığı",
+    "#BahçeBakımı",
+    "#LandscapeDesign"
+  ],
+  "summary": "Toprak hazırlığıyla kış bahçeniz güçlü bir temele kavuşur.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Kış Bitkileri için Toprak İpuçları",
+      "text": "Toprağın pH dengesini korumak, köklerin sağlıklı büyümesini destekler.",
+      "image_query": "soil pH winter",
+      "ai_prompt": "Winter garden soil with a pH meter placed on the surface, soft daylight, surrounding Mediterranean plants, photorealistic render, no humans, focus on measurement tool and soil texture",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Ekim Öncesi Hazırlık",
+      "text": "Toprağı havalandırmayı mı, yoksa kompost eklemeyi mi tercih edersiniz?",
+      "options": [
+        "Havalandırma",
+        "Kompost"
+      ],
+      "image_query": "garden soil options",
+      "ai_prompt": "Split-screen view of two garden soil preparations: left side shows a mini excavator loosening soil, right side shows dark compost being spread, winter lighting, photorealistic landscape render, no branding"
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Kış Bahçenizi Planlayın",
+      "text": "Toprak hazırlığıyla başlayan tasarım, bahçenizi yıl boyunca keyifli kılar. Detaylar için DM.",
+      "image_query": "winter garden design",
+      "ai_prompt": "Winter garden layout with prepared beds, stone borders, low shrubs, distant sea horizon, soft evening light, photorealistic architectural landscape render, no people, focus on overall design",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Kompost tabakası kalınlığına dair kesin ölçü kaldırıldı, 'ince bir tabaka' olarak değiştirildi",
+    "Caption uzunluğu sadeleştirildi ve İngilizce kısım kaldırıldı",
+    "Hashtag sayısı 4 ile sınırlı bırakıldı",
+    "Metinlerdeki ölçü ve tarih gibi kesin rakamlar gerektiği kadar niteliksel hâle getirildi"
+  ],
+  "reject": false,
+  "pillar": "egitici",
+  "plan_source": "takvim",
+  "plan_topic": "Peyzaj uygulamasında toprak hazırlığı",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "Chuotanhls",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/bride-veil-wedding-dress-10502958/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "PublicDomainPictures",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/biology-research-laboratory-316571/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "StockSnap",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/dirty-hand-palm-soil-sand-2573292/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Ralf1403",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/hiking-mountains-nature-europe-10374972/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "joannakkphotography",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/chocolate-cake-cake-dessert-sweets-4446608/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "blandinejoannic",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/breakfast-waffle-bed-morning-6526807/"
+    }
+  ],
+  "final_caption": "Kış aylarında bahçenizin temelini sağlam atmak uzun vadeli başarı demektir. Toprak pH kontrolünden kompost katmanına, drenajdan havalandırmaya kadar beş adımda bahçenizi kışa hazır hale getirebilirsiniz. En kritik adım sizce hangisi? Yorumlarda paylaşın.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #PeyzajMimarlığı #BahçeBakımı #LandscapeDesign",
+  "kind": "post",
+  "time": "19:00",
+  "slot": "19:00",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

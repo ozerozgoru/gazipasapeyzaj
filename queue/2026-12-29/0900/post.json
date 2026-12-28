@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Kış Bitkileri için Toprak İpuçları",
+    "text": "Toprağın pH dengesini korumak, köklerin sağlıklı büyümesini destekler.",
+    "image_query": "soil pH winter",
+    "ai_prompt": "Winter garden soil with a pH meter placed on the surface, soft daylight, surrounding Mediterranean plants, photorealistic render, no humans, focus on measurement tool and soil texture",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "ELG21",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/landscape-tree-estate-darling-wood-4928266/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Toprak Hazırlığı"
+}

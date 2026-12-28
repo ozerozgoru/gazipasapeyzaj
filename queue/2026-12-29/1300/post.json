@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Ekim Öncesi Hazırlık",
+    "text": "Toprağı havalandırmayı mı, yoksa kompost eklemeyi mi tercih edersiniz?",
+    "options": [
+      "Havalandırma",
+      "Kompost"
+    ],
+    "image_query": "garden soil options",
+    "ai_prompt": "Split-screen view of two garden soil preparations: left side shows a mini excavator loosening soil, right side shows dark compost being spread, winter lighting, photorealistic landscape render, no branding"
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "mariya_m",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/garden-gardening-wheelbarrow-plants-6969941/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Toprak Hazırlığı"
+}
