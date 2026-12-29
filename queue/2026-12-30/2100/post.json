@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Drenaj Tasarımı",
+    "text": "Kış öncesi bahçenizi su birikiminden koruyun ve drenaj planınızı gözden geçirin.",
+    "image_query": "garden drainage design",
+    "ai_prompt": "Aerial view of a garden layout highlighting drainage trenches, permeable walkways, and native planting zones, evening twilight, photorealistic architectural rendering.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Bahçe Drenajı"
+}

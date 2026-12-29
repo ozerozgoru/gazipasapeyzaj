@@ -1,0 +1,153 @@
+{
+  "topic": "Bahçe Drenajı",
+  "category": "egitici",
+  "cover_headline": "6 *Adım* ile Bahçe Drenajı",
+  "subtitle": "Kış aylarında su birikimini önleyerek sağlıklı bir bahçe oluşturun",
+  "cover_image_query": "garden drainage",
+  "cover_ai_prompt": "Open-air Mediterranean garden on a gentle slope in Gazipaşa, showing a French drain trench filled with crushed stone, geotextile, and perforated pipe, surrounded by lavender (Lavandula angustifolia), olive (Olea europaea) and sage (Salvia officinalis). Sunlight at golden hour, photorealistic architectural landscape render, no people, no logos.",
+  "slides": [
+    {
+      "title": "Neden Drenaj Gerekli?",
+      "text": "Aşırı yağışlarda su birikmesi kök çürümesine ve yol kaymalarına yol açar.",
+      "image_query": "garden water pooling",
+      "ai_prompt": "A garden area with visible water puddles on the surface, cross‑section view of soil showing saturated layer, nearby Mediterranean plants like rosemary and thyme, early winter light, photorealistic render.",
+      "scene": "Reels: slow tilt from surface water to soil cross‑section"
+    },
+    {
+      "title": "Toprak Yapısı ve Geçirgenlik",
+      "text": "Kireçli toprak suyu hızlı geçirir; organik madde ekleyerek toprak yapısını iyileştirip drenajı destekleyebilirsiniz.",
+      "image_query": "soil cross section",
+      "ai_prompt": "Cross‑section of calcareous soil with a thin sand layer, water percolating downwards, small roots of lavender, natural daylight, photorealistic architectural illustration.",
+      "scene": "Reels: vertical pan through soil layers"
+    },
+    {
+      "title": "Fransız Drenajı Tasarımı",
+      "text": "Kırılmış taş ve geotekstil kullanarak yer altı su yolları oluşturun.",
+      "image_query": "french drain stones",
+      "ai_prompt": "Trench filled with crushed stone and geotextile fabric, perforated pipe visible, bordered by low‑growth lavender, Mediterranean backdrop, late afternoon shadows, photorealistic render.",
+      "scene": "Reels: side‑view sweep along the trench"
+    },
+    {
+      "title": "Geçirgen Yüzeyler",
+      "text": "Çakıl, çakıl taşı veya permeable beton yol yüzeyleri suyun sızmasını sağlar.",
+      "image_query": "permeable paving garden",
+      "ai_prompt": "Garden pathway made of permeable pavers with water infiltrating through gaps, surrounding olive trees, soft winter light, photorealistic architectural scene.",
+      "scene": "Reels: tracking shot along the permeable path"
+    },
+    {
+      "title": "Bitki Seçimi ve Su Kullanımı",
+      "text": "Kuraklığa dayanıklı Lavanta, Zeytin ve Adaçayı gibi bitkiler su ihtiyacını azaltır.",
+      "image_query": "lavender olive garden",
+      "ai_prompt": "Mediterranean garden with rows of lavender, mature olive trees, and sage, dry soil texture visible, bright winter sun, photorealistic render without people.",
+      "scene": "Reels: gentle crane shot over the planting beds"
+    },
+    {
+      "title": "Drenaj Bakımı",
+      "text": "Drenaj kanallarını periyodik olarak temizleyin; tıkanıklık su birikmesini önler.",
+      "image_query": "drain cleaning garden",
+      "ai_prompt": "Open garden showing a maintenance worker (out of frame) clearing debris from a French drain trench, water flowing freely, surrounding stone mulch, soft winter lighting, photorealistic.",
+      "scene": "Reels: close‑up of cleaning the trench"
+    }
+  ],
+  "caption": "Bahçenizde su birikmesi, kışın en büyük sorunlarından biridir. Doğru drenaj sistemi, suyun toprağa hızlı sızmasını sağlayarak kök çürümesini ve kaygan yolları önler. Kireçli toprak yapısına organik madde eklemek, Fransız drenajı oluşturmak ve permeable yol yüzeyleri kullanmak, su yönetimini kolaylaştırır. Lavanta, zeytin ve adaçayı gibi yerel, kuraklığa dayanıklı bitkilerle su ihtiyacını da azaltabilirsiniz. Drenaj kanallarını düzenli olarak temizlemeyi unutmayın. Bahçenizde drenaj planı yaparken hangi yöntemi tercih edersiniz? Yorumlarda paylaşın. EN: Proper drainage prevents winter water pooling and protects your garden.",
+  "cta": "Siz hangi drenaj yöntemini seçerdiniz?",
+  "hashtags": [
+    "#PeyzajTasarımı",
+    "#BahçeBakımı",
+    "#Gazipaşa",
+    "#LandscapeDesign"
+  ],
+  "summary": "Doğru drenaj, kışın su birikimini önler ve bahçenizi korur.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Drenaj Bilgisi",
+      "text": "Kireçli toprak suyu hızlı geçirir; ekstra kum eklemek drenajı artırır.",
+      "image_query": "soil sand mixture",
+      "ai_prompt": "Close‑up of calcareous soil mixed with fine sand, water droplets percolating, Mediterranean plant roots, natural daylight, photorealistic macro view.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Tercih Soru",
+      "text": "Bahçenizde hangi drenaj yöntemi daha uygun?",
+      "options": [
+        "Fransız drenaj",
+        "Geçirgen yol"
+      ],
+      "image_query": "drainage options",
+      "ai_prompt": "Split‑screen illustration: left side shows a French drain trench with stone, right side shows a permeable paving path, both set in a Gazipaşa garden with lavender and olive trees, soft winter light."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Drenaj Tasarımı",
+      "text": "Kış öncesi bahçenizi su birikiminden koruyun ve drenaj planınızı gözden geçirin.",
+      "image_query": "garden drainage design",
+      "ai_prompt": "Aerial view of a garden layout highlighting drainage trenches, permeable walkways, and native planting zones, evening twilight, photorealistic architectural rendering.",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Slide 2'de kum ekleme önerisi yerine organik madde ekleme önerildi.",
+    "Story 3'te doğrudan DM talebi kaldırıldı, genel öneri olarak değiştirildi."
+  ],
+  "reject": false,
+  "pillar": "egitici",
+  "plan_source": "takvim",
+  "plan_topic": "Bahçelerde drenaj neden önemlidir?",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "Efraimstochter",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/granules-stones-pebbles-pebble-233750/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "12019",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/eiffel-tower-paris-france-landmark-2613935/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "guvo59",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/root-grass-nature-growth-botany-6742800/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Pexels",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/bicycle-building-city-1851497/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "0126UT",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/cat-animal-outdoor-sitting-park-10551850/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "akirEVarga",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/bee-insect-pollinator-resting-eye-10368436/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "00luvicecream",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/cat-kitten-adorable-orange-cat-10300356/"
+    }
+  ],
+  "final_caption": "Bahçenizde su birikmesi, kışın en büyük sorunlarından biridir. Doğru drenaj sistemi, suyun toprağa hızlı sızmasını sağlayarak kök çürümesini ve kaygan yolları önler. Kireçli toprak yapısına organik madde eklemek, Fransız drenajı oluşturmak ve permeable yol yüzeyleri kullanmak, su yönetimini kolaylaştırır. Lavanta, zeytin ve adaçayı gibi yerel, kuraklığa dayanıklı bitkilerle su ihtiyacını da azaltabilirsiniz. Drenaj kanallarını düzenli olarak temizlemeyi unutmayın. Bahçenizde drenaj planı yaparken hangi yöntemi tercih edersiniz? Yorumlarda paylaşın. EN: Proper drainage prevents winter water pooling and protects your garden.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #PeyzajTasarımı #BahçeBakımı #Gazipaşa #LandscapeDesign",
+  "kind": "post",
+  "time": "19:00",
+  "slot": "19:00",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

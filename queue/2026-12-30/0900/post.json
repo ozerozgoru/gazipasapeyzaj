@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Drenaj Bilgisi",
+    "text": "Kireçli toprak suyu hızlı geçirir; ekstra kum eklemek drenajı artırır.",
+    "image_query": "soil sand mixture",
+    "ai_prompt": "Close‑up of calcareous soil mixed with fine sand, water droplets percolating, Mediterranean plant roots, natural daylight, photorealistic macro view.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "hansbenn",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/chick-burrow-sand-martin-nature-10538703/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Bahçe Drenajı"
+}

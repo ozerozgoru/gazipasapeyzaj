@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Tercih Soru",
+    "text": "Bahçenizde hangi drenaj yöntemi daha uygun?",
+    "options": [
+      "Fransız drenaj",
+      "Geçirgen yol"
+    ],
+    "image_query": "drainage options",
+    "ai_prompt": "Split‑screen illustration: left side shows a French drain trench with stone, right side shows a permeable paving path, both set in a Gazipaşa garden with lavender and olive trees, soft winter light."
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "652234",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/tube-water-pipes-building-materials-4644320/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Bahçe Drenajı"
+}
