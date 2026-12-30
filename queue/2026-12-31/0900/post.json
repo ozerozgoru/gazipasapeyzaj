@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Kış Bitkisi: Lavanta",
+    "text": "Lavanta, soğukta da çiçek açar ve düşük su ihtiyacıyla kış bahçenize renk katar.",
+    "image_query": "lavender winter",
+    "ai_prompt": "Winter garden close‑up of Lavandula angustifolia, frosted leaves, soft diffused light, low‑angle view from ground level, surrounding light brown soil, photorealistic rendering, no people, no logos.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Kış Bahçesi ve Hafriyat Hizmetleri"
+}

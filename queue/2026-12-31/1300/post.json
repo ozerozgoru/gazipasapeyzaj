@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Taş mı, Çim mi?",
+    "text": "Bahçe sınırında doğal taş mı tercih edersiniz?",
+    "options": [
+      "Doğal taş",
+      "Çim"
+    ],
+    "image_query": "stone vs grass",
+    "ai_prompt": "Split screen winter garden showing natural stone edging on left and a short grass strip on right, light frost on both, muted winter light, camera centered, photorealistic, no people, no branding."
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Kış Bahçesi ve Hafriyat Hizmetleri"
+}

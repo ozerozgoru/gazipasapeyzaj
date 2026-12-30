@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Kış Bahçenizi Şekillendirin",
+    "text": "Arazi tesviyesi ve hafriyat hizmetlerimizle bahçenizi yeni yıla hazır hâle getirin.",
+    "image_query": "winter garden work",
+    "ai_prompt": "Open‑air winter garden with mini excavator finishing grading work, surrounding natural stone border, young olive saplings, soft overcast sky, camera positioned at eye level moving forward to capture the scene, photorealistic architectural render, no humans, no logos.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Kış Bahçesi ve Hafriyat Hizmetleri"
+}

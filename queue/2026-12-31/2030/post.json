@@ -1,0 +1,154 @@
+{
+  "topic": "Kış Bahçesi ve Hafriyat Hizmetleri",
+  "category": "hizmet",
+  "cover_headline": "*Kış* Bahçeniz: Hafriyat ve Tasarım",
+  "subtitle": "Kış aylarında bahçenizi güvenli ve estetik hâle getirin",
+  "cover_image_query": "winter garden excavation",
+  "cover_ai_prompt": "A winter landscape in Gazipaşa, Mediterranean coast, showing a freshly graded garden bed after mini excavator work. Light brown soil, natural stone edging, rows of Lavandula angustifolia and Olea europaea saplings dusted with frost, soft overcast light, low camera angle sweeping across the terrain, photorealistic architectural rendering, no people, no logos.",
+  "slides": [
+    {
+      "title": "Arazi Tesviyesi",
+      "text": "Mini ekskavatörle toprak düzleştirerek drenajı iyileştirir.",
+      "image_query": "mini excavator grading",
+      "ai_prompt": "Open‑air garden scene in winter, a compact mini excavator smoothing soil on a sloped plot, light brown earth, surrounding Mediterranean shrubs, subtle frost on ground, natural stone border visible, daylight diffused by clouds, camera pans left to right following the excavator blade, photorealistic render, no humans, no branding.",
+      "scene": "Camera pans left to right following the excavator blade as it smooths the soil."
+    },
+    {
+      "title": "Doğal Taş Sınır",
+      "text": "Kireçli toprakta dayanıklı doğal taşlarla sınır oluşturun.",
+      "image_query": "natural stone border",
+      "ai_prompt": "Winter garden view with a clean line of weather‑resistant natural stone edging along a garden terrace, surrounding low‑evergreen shrubs, light frost on stones, soft ambient light, camera positioned slightly elevated looking straight ahead, photorealistic architectural rendering, no people, no logos.",
+      "scene": "Static wide shot from a slightly elevated angle showing stone border along garden edge."
+    },
+    {
+      "title": "Kış Bitkileri Seçimi",
+      "text": "Lavanta ve zeytin fidanları soğukta dayanıklı.",
+      "image_query": "lavender olive winter",
+      "ai_prompt": "Open garden in winter with rows of Lavandula angustifolia and young Olea europaea saplings, light dusting of frost on foliage, muted blue‑gray sky, natural gravel path, camera close‑up tilting up from ground level to reveal plants, photorealistic rendering, no humans, no branding.",
+      "scene": "Close‑up tilt up from ground level to reveal lavender rows and young olive trees dusted with frost."
+    },
+    {
+      "title": "Damlama Sulama",
+      "text": "Yeraltı damlama sistemi, yağışlı dönemlerde suyun verimli kullanımını destekler.",
+      "image_query": "drip irrigation winter",
+      "ai_prompt": "Winter garden bed with underground drip irrigation lines visible as faint lines in the soil, surrounding low‑maintenance shrubs, faint frost on soil surface, soft daylight, overhead drone‑like view tracing water paths, photorealistic architectural render, no people, no logos.",
+      "scene": "Overhead view tracing thin water lines along planting beds."
+    },
+    {
+      "title": "Aydınlatma Tasarımı",
+      "text": "LED spotlar gece bahçenizi vurgular.",
+      "image_query": "garden LED lighting",
+      "ai_prompt": "Nighttime garden scene with warm LED spotlights highlighting natural stone edging and frost‑kissed lavender, subtle glow on olive saplings, dark sky, camera slowly dolly forward to emphasize illuminated areas, photorealistic render, no humans, no branding.",
+      "scene": "Nighttime shot with warm LED spots highlighting stone and plants, camera slowly dolly forward."
+    },
+    {
+      "title": "Bakım ve Destek",
+      "text": "Kış sonu ve bahar öncesi bakım planı ile bahçeniz hazır.",
+      "image_query": "garden maintenance plan",
+      "ai_prompt": "Winter garden with a gardener's hand marking rows on a frost‑covered plan, background shows prepared soil and stone border, soft daylight, camera stationary focusing on the plan, photorealistic architectural rendering, no people visible, no logos.",
+      "scene": "Time‑lapse of a gardener marking rows, camera stationary."
+    }
+  ],
+  "caption": "Kış aylarında bahçenizi güvenli ve estetik bir yaşam alanına dönüştürmek, doğru arazi tesviyesi, dayanıklı doğal taş sınırları ve uygun bitki seçimleriyle mümkün. Mini ekskavatörle yapılan hafriyat drenajı iyileştirir, lavanta ve zeytin fidanları soğukta renk katar, damlama sulama suyun verimli kullanılmasını sağlar ve LED aydınlatma gecenin karanlığını sıcak bir sahneye çevirir. Bu adımlarla bahçeniz yıl boyunca konforlu olur.",
+  "cta": "Bize yazın, kış bahçeniz için çözümlerimizi öğrenin.",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#PeyzajTasarımı",
+    "#Hafriyat",
+    "#GardenDesign"
+  ],
+  "summary": "Kış bahçeniz için hafriyat, drenaj ve doğru bitki seçimi bir arada.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Kış Bitkisi: Lavanta",
+      "text": "Lavanta, soğukta da çiçek açar ve düşük su ihtiyacıyla kış bahçenize renk katar.",
+      "image_query": "lavender winter",
+      "ai_prompt": "Winter garden close‑up of Lavandula angustifolia, frosted leaves, soft diffused light, low‑angle view from ground level, surrounding light brown soil, photorealistic rendering, no people, no logos.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Taş mı, Çim mi?",
+      "text": "Bahçe sınırında doğal taş mı tercih edersiniz?",
+      "options": [
+        "Doğal taş",
+        "Çim"
+      ],
+      "image_query": "stone vs grass",
+      "ai_prompt": "Split screen winter garden showing natural stone edging on left and a short grass strip on right, light frost on both, muted winter light, camera centered, photorealistic, no people, no branding."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Kış Bahçenizi Şekillendirin",
+      "text": "Arazi tesviyesi ve hafriyat hizmetlerimizle bahçenizi yeni yıla hazır hâle getirin.",
+      "image_query": "winter garden work",
+      "ai_prompt": "Open‑air winter garden with mini excavator finishing grading work, surrounding natural stone border, young olive saplings, soft overcast sky, camera positioned at eye level moving forward to capture the scene, photorealistic architectural render, no humans, no logos.",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Slide 4 metni, kış döneminde su tasarrufu vurgusunu yağışlı dönemlerde verimli su kullanımına çevrildi",
+    "Slide 6 metni, kış‑bahar bakım döngüsüne uygun hale getirildi",
+    "Caption, tekrar eden çağrı ifadesi kaldırıldı ve daha nötr bir anlatıma getirildi"
+  ],
+  "reject": false,
+  "pillar": "hizmet",
+  "plan_source": "takvim",
+  "plan_topic": "Gazipaşa'da peyzaj ve hafriyat hizmetlerimiz",
+  "credits": [
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    }
+  ],
+  "final_caption": "Kış aylarında bahçenizi güvenli ve estetik bir yaşam alanına dönüştürmek, doğru arazi tesviyesi, dayanıklı doğal taş sınırları ve uygun bitki seçimleriyle mümkün. Mini ekskavatörle yapılan hafriyat drenajı iyileştirir, lavanta ve zeytin fidanları soğukta renk katar, damlama sulama suyun verimli kullanılmasını sağlar ve LED aydınlatma gecenin karanlığını sıcak bir sahneye çevirir. Bu adımlarla bahçeniz yıl boyunca konforlu olur.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller yapay zekâ ile hazırlanmış konsept tasarımlardır, gerçek bir uygulama değildir.\n\n#GazipaşaPeyzaj #PeyzajTasarımı #Hafriyat #GardenDesign",
+  "kind": "post",
+  "time": "20:30",
+  "slot": "20:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": true
+}
