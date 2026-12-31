@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Kış Bitkisi: Lavanta",
+    "text": "Lavanta, soğuk havada çiçek açar ve hoş koku yayar.",
+    "image_query": "lavender winter",
+    "ai_prompt": "Close-up of a single Lavandula angustifolia plant in winter, purple buds against muted green foliage, subtle frost on leaves, set beside a pool edge, soft daylight, photorealistic, no people.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Havuz Çevresi Kış Tasarımı"
+}

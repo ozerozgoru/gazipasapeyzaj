@@ -1,0 +1,152 @@
+{
+  "topic": "Havuz Çevresi Kış Tasarımı",
+  "category": "tasarim",
+  "cover_headline": "*Kışta Havuzunuzun Büyüsü*",
+  "subtitle": "Soğuk günlerde su kenarında sıcak bir atmosfer yaratın",
+  "cover_image_query": "poolside winter landscape",
+  "cover_ai_prompt": "A panoramic view of a Mediterranean poolside in Gazipaşa during winter, water slightly misty, surrounded by natural stone pavers, low evergreen shrubs, rows of lavender, subtle LED lighting, early afternoon light, no people, photorealistic architectural landscape render, high detail, warm tones, clear sky.",
+  "slides": [
+    {
+      "title": "Doğal Taş Zemin",
+      "text": "Doğal taş, kayma riskini azaltır ve soğuğa dayanır.",
+      "image_query": "natural stone poolside",
+      "ai_prompt": "Close-up of pool edge covered with natural stone slabs, textured limestone arranged in a geometric pattern, winter light casting soft shadows, water reflecting the stones, no visible people, photorealistic render, focus on material and safety.",
+      "scene": "Static wide shot, low angle, slow dolly forward along the stone edge"
+    },
+    {
+      "title": "Kışa Uyumlu Bitkiler",
+      "text": "Lavanta ve adaçayı gibi dayanıklı otlar ekleyin.",
+      "image_query": "lavender rosemary poolside",
+      "ai_prompt": "Side view of a poolside planting bed featuring Lavandula angustifolia and Salvia officinalis, winter foliage, muted purple spikes, aromatic leaves, set against stone border, gentle winter sunlight, photorealistic, no humans.",
+      "scene": "Slow pan from left to right across the planting bed"
+    },
+    {
+      "title": "Damlama Sulama Sistemi",
+      "text": "Su tasarrufu ve kök koruması için damlama tercih edin.",
+      "image_query": "drip irrigation poolside",
+      "ai_prompt": "Top-down perspective of a drip irrigation system installed along the pool perimeter, thin tubing delivering water to plant bases, mulched soil visible, winter setting, realistic rendering, emphasis on water efficiency.",
+      "scene": "Overhead static shot, slight zoom in on drip lines"
+    },
+    {
+      "title": "Akşam Aydınlatma",
+      "text": "LED spotlar ve yerden aydınlatma, atmosferi ısıtır.",
+      "image_query": "LED pool lighting night",
+      "ai_prompt": "Night scene of the pool area illuminated by warm white LED spotlights and recessed ground lights, reflections on water surface, soft glow highlighting stone steps, winter night sky, photorealistic, no people.",
+      "scene": "Static night view, slow push in towards the illuminated water"
+    },
+    {
+      "title": "Mini Ekskavatör ile Düzeltme",
+      "text": "İnce toprak hareketi, taş ve drenaj düzenlemesi.",
+      "image_query": "mini excavator landscaping",
+      "ai_prompt": "Side angle showing a compact mini excavator working gently on the soil near the pool, moving earth to level ground for proper drainage, surrounded by stone and planted beds, winter daylight, realistic render.",
+      "scene": "Medium shot following the excavator moving left to right"
+    },
+    {
+      "title": "Kış Koruma Özet",
+      "text": "Bitkileri mulçla, suyu izole et, düzenli kontrol.",
+      "image_query": "mulch poolside winter",
+      "ai_prompt": "Wide view of mulched planting beds around the pool, a layer of organic mulch covering soil, protective fabric visible, winter light, emphasizing soil insulation and plant protection, photorealistic, no humans.",
+      "scene": "Static wide shot, gentle crane up to reveal entire area"
+    }
+  ],
+  "caption": "Havuzunuzun kış görünümünü bir sanat eserine dönüştürün! Doğal taş zemin kayma riskini azaltırken, Lavanta ve adaçayı gibi dayanıklı otlar soğuğa direnç sağlar. Damlama sulama sistemi suyu korur, LED aydınlatma akşamları sıcak bir atmosfer yaratır. Mini ekskavatörle yapılan hafif arazi tesviyesi drenajı iyileştirir ve mulçlama kökleri izole eder. Bu adımlarla havuz çevreniz yıl boyu konforlu ve şık kalır. Siz havuz çevresinde hangi bitkiyi tercih edersiniz?",
+  "cta": "Siz havuz çevresinde hangi bitkiyi tercih edersiniz?",
+  "hashtags": [
+    "#GazipaşaPeyzaj",
+    "#PoolDesign",
+    "#WinterGarden",
+    "#LandscapeArchitecture"
+  ],
+  "summary": "Kışa uygun havuz çevresi tasarımıyla sıcak bir ortam yaratın.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Kış Bitkisi: Lavanta",
+      "text": "Lavanta, soğuk havada çiçek açar ve hoş koku yayar.",
+      "image_query": "lavender winter",
+      "ai_prompt": "Close-up of a single Lavandula angustifolia plant in winter, purple buds against muted green foliage, subtle frost on leaves, set beside a pool edge, soft daylight, photorealistic, no people.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "A/B Tasarım",
+      "text": "Taş zemini mi, yoksa ahşap deck mi tercih edersiniz?",
+      "options": [
+        "Doğal taş",
+        "Ahşap deck"
+      ],
+      "image_query": "stone deck poolside",
+      "ai_prompt": "Split-screen view showing left side a pool surrounded by natural stone pavers, right side the same pool edged with warm wooden decking, winter light, no people, photorealistic, emphasizing material contrast."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Kış Havuz Tasarımı",
+      "text": "Havuz çevresini kışa hazırlamak için bize DM'den ulaşın.",
+      "image_query": "poolside winter design",
+      "ai_prompt": "Evening view of a poolside with stone steps, mulched beds, LED strip lighting along the water edge, faint mist, winter atmosphere, photorealistic, no humans, inviting tone.",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "İçerik iklime uygun; değişiklik yapılmadı"
+  ],
+  "reject": false,
+  "pillar": "tasarim",
+  "plan_source": "takvim",
+  "plan_topic": "Havuz çevresi peyzaj tasarım önerileri",
+  "credits": [
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    },
+    {
+      "provider": "Yapay zekâ",
+      "photographer": "",
+      "license": "AI",
+      "ai": true
+    }
+  ],
+  "final_caption": "Havuzunuzun kış görünümünü bir sanat eserine dönüştürün! Doğal taş zemin kayma riskini azaltırken, Lavanta ve adaçayı gibi dayanıklı otlar soğuğa direnç sağlar. Damlama sulama sistemi suyu korur, LED aydınlatma akşamları sıcak bir atmosfer yaratır. Mini ekskavatörle yapılan hafif arazi tesviyesi drenajı iyileştirir ve mulçlama kökleri izole eder. Bu adımlarla havuz çevreniz yıl boyu konforlu ve şık kalır. Siz havuz çevresinde hangi bitkiyi tercih edersiniz?\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller yapay zekâ ile hazırlanmış konsept tasarımlardır, gerçek bir uygulama değildir.\n\n#GazipaşaPeyzaj #PoolDesign #WinterGarden #LandscapeArchitecture",
+  "kind": "post",
+  "time": "20:30",
+  "slot": "20:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": true
+}

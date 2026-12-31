@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "A/B Tasarım",
+    "text": "Taş zemini mi, yoksa ahşap deck mi tercih edersiniz?",
+    "options": [
+      "Doğal taş",
+      "Ahşap deck"
+    ],
+    "image_query": "stone deck poolside",
+    "ai_prompt": "Split-screen view showing left side a pool surrounded by natural stone pavers, right side the same pool edged with warm wooden decking, winter light, no people, photorealistic, emphasizing material contrast."
+  },
+  "credit": {
+    "provider": "Yapay zekâ",
+    "photographer": "",
+    "license": "AI",
+    "ai": true
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Havuz Çevresi Kış Tasarımı"
+}

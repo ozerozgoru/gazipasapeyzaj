@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Kış Havuz Tasarımı",
+    "text": "Havuz çevresini kışa hazırlamak için bize DM'den ulaşın.",
+    "image_query": "poolside winter design",
+    "ai_prompt": "Evening view of a poolside with stone steps, mulched beds, LED strip lighting along the water edge, faint mist, winter atmosphere, photorealistic, no humans, inviting tone.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Havuz Çevresi Kış Tasarımı"
+}
