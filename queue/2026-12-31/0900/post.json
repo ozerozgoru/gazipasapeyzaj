@@ -18,6 +18,10 @@
     "ai": true
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Kış Bahçesi ve Hafriyat Hizmetleri"
+  "instagram": {
+    "media_id": "18067131788649603",
+    "published_at": "2026-12-31T09:10:05.461847+03:00"
+  },
+  "topic": "Kış Bahçesi ve Hafriyat Hizmetleri",
+  "attempts": 1
 }
