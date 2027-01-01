@@ -21,6 +21,10 @@
     "ai": true
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Havuz Çevresi Kış Tasarımı"
+  "instagram": {
+    "media_id": "18123262469171802",
+    "published_at": "2027-01-01T13:08:38.307434+03:00"
+  },
+  "topic": "Havuz Çevresi Kış Tasarımı",
+  "attempts": 1
 }
