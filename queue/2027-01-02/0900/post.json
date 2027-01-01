@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Areka Palmiyesi",
+    "text": "Yumuşak gölgeli alanlarda da gelişir, hafif tuzlu rüzgârlara dayanıklıdır.",
+    "image_query": "areca palm garden",
+    "ai_prompt": "A serene open‑air garden in Gazipaşa featuring a Dypsis lutescens, soft shadows indicating partial shade, surrounding limestone pavers, gentle sea breeze, photorealistic, no people or logos.",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "sarangib",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/palm-bamboo-ornamental-tree-stem-262767/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Areka Palmiyesi"
+}

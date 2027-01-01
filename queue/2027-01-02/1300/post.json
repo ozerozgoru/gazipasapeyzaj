@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Güneş Tercihi",
+    "text": "Tam güneş mi, yoksa yarı gölge mi?",
+    "options": [
+      "Tam Güneş",
+      "Yarı Gölge"
+    ],
+    "image_query": "areca palm sun shade",
+    "ai_prompt": "Two side‑by‑side views of a Dypsis lutescens: left under full sun with bright illumination, right under light shade with diffused light, Mediterranean garden backdrop, photorealistic, no text."
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "huba22",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/palm-trees-sunset-silhouettes-323350/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Areka Palmiyesi"
+}

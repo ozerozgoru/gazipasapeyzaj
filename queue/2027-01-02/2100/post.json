@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Bugün Paylaşım",
+    "text": "Areka palmiyesiyle kış bahçenizi güçlendirin.",
+    "image_query": "areca palm winter garden",
+    "ai_prompt": "A winter garden scene in Gazipaşa with a Dypsis lutescens retaining its green fronds, subtle frost on surrounding stones, soft evening light, photorealistic, no people, no logos.",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Areka Palmiyesi"
+}

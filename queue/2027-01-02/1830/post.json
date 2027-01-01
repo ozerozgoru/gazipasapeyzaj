@@ -1,0 +1,99 @@
+{
+  "topic": "Areka Palmiyesi",
+  "category": "bitki",
+  "cover_headline": "3 *İdeal* Areka Palmiyesi: Kışta Sağlam Seçim",
+  "subtitle": "Dypsis lutescens",
+  "cover_image_query": "areca palm landscape",
+  "cover_ai_prompt": "A photorealistic open-air Mediterranean garden in Gazipaşa, featuring a mature Dypsis lutescens (Areca palm) as focal point, surrounded by natural limestone slabs, low‑maintenance succulents, and a subtle drip‑irrigation line. Warm golden afternoon light, slight sea breeze, no people, no logos, rendered in ultra‑realistic architectural landscape style.",
+  "slides": [
+    {
+      "title": "Güneş",
+      "text": "Tam güneş",
+      "image_query": "areca palm full sun",
+      "ai_prompt": "Close-up of a Dypsis lutescens under full Mediterranean sun in a coastal garden, bright light casting soft shadows on feather-like fronds, limestone ground, minimal background, photorealistic render, no humans, no text.",
+      "scene": ""
+    },
+    {
+      "title": "Su",
+      "text": "Düzenli sulama",
+      "image_query": "areca palm irrigation",
+      "ai_prompt": "Dypsis lutescens with a drip‑irrigation emitter delivering water to its root zone, clear droplets visible on terracotta mulch, Mediterranean setting, realistic lighting, high detail, no people or logos.",
+      "scene": ""
+    },
+    {
+      "title": "Toprak",
+      "text": "İyi drene",
+      "image_query": "areca palm well draining soil",
+      "ai_prompt": "Dypsis lutescens planted in well‑draining sandy‑loam soil, cross‑section showing soil layers and roots, natural stone border, sunny day, photorealistic, no humans, no text.",
+      "scene": ""
+    }
+  ],
+  "caption": "Gazipaşa bahçenizde kışa dayanıklı bir dokunuş arıyorsanız, Areka palmiyesi (Dypsis lutescens) ideal bir seçimdir. Tam güneş alan yerlerde en iyi gelişir, hafif gölgeli alanlarda da büyür. Düzenli, fakat aşırı olmayan sulama; iyi drene eden kireçli‑kumlu toprak gerekir. Ortalama 2‑3 m yüksekliğe ulaşır, hafif soğuğa dayanabilir; -5 °C altındaki don olaylarından korunmalıdır. Peyzajda grup halinde, teras köşelerinde ya da havuz kenarında şık bir arka plan oluşturur. Gazipaşa’nın sıcak‑kurak iklimi ve tuzlu rüzgârına uyumlu, bakım gereksinimi düşük bir bitkidir. Haftalık yaprak temizliği ve kök bölgesinde mulçlama önerilir.",
+  "cta": "Siz bahçenizde hangi palmiye türünü tercih ederdiniz?",
+  "hashtags": [
+    "#ArecaPalm",
+    "#GazipasaPeyzaj",
+    "#LandscapeDesign",
+    "#GardenPlants"
+  ],
+  "summary": "Areka palmiyesi, sıcak Gazipaşa iklimine uygun, düşük bakım ve şık bir seçim.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Areka Palmiyesi",
+      "text": "Yumuşak gölgeli alanlarda da gelişir, hafif tuzlu rüzgârlara dayanıklıdır.",
+      "image_query": "areca palm garden",
+      "ai_prompt": "A serene open‑air garden in Gazipaşa featuring a Dypsis lutescens, soft shadows indicating partial shade, surrounding limestone pavers, gentle sea breeze, photorealistic, no people or logos.",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Güneş Tercihi",
+      "text": "Tam güneş mi, yoksa yarı gölge mi?",
+      "options": [
+        "Tam Güneş",
+        "Yarı Gölge"
+      ],
+      "image_query": "areca palm sun shade",
+      "ai_prompt": "Two side‑by‑side views of a Dypsis lutescens: left under full sun with bright illumination, right under light shade with diffused light, Mediterranean garden backdrop, photorealistic, no text."
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Bugün Paylaşım",
+      "text": "Areka palmiyesiyle kış bahçenizi güçlendirin.",
+      "image_query": "areca palm winter garden",
+      "ai_prompt": "A winter garden scene in Gazipaşa with a Dypsis lutescens retaining its green fronds, subtle frost on surrounding stones, soft evening light, photorealistic, no people, no logos.",
+      "options": []
+    }
+  ],
+  "format": "image",
+  "review_notes": [
+    "Caption'tan çiçeklenmeyle ilgili kesin olmayan ifade kaldırıldı.",
+    "Caption'da ölçü dışı istatistik ve yüzde ifadeleri yok edildi.",
+    "Hashtag sayısı 4 ile sınırlandırıldı.",
+    "Story 3'teki doğrudan DM çağrısı sadeleştirildi.",
+    "Metinlerde gereksiz reklam dili azaltıldı."
+  ],
+  "reject": false,
+  "pillar": "bitki",
+  "plan_source": "takvim",
+  "plan_topic": "Bitki tanıtımı: Areka palmiyesi",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "ThaiThu007",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/areca-nut-fruit-red-ripe-plant-4671646/"
+    }
+  ],
+  "final_caption": "Gazipaşa bahçenizde kışa dayanıklı bir dokunuş arıyorsanız, Areka palmiyesi (Dypsis lutescens) ideal bir seçimdir. Tam güneş alan yerlerde en iyi gelişir, hafif gölgeli alanlarda da büyür. Düzenli, fakat aşırı olmayan sulama; iyi drene eden kireçli‑kumlu toprak gerekir. Ortalama 2‑3 m yüksekliğe ulaşır, hafif soğuğa dayanabilir; -5 °C altındaki don olaylarından korunmalıdır. Peyzajda grup halinde, teras köşelerinde ya da havuz kenarında şık bir arka plan oluşturur. Gazipaşa’nın sıcak‑kurak iklimi ve tuzlu rüzgârına uyumlu, bakım gereksinimi düşük bir bitkidir. Haftalık yaprak temizliği ve kök bölgesinde mulçlama önerilir.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #ArecaPalm #GazipasaPeyzaj #LandscapeDesign #GardenPlants",
+  "kind": "post",
+  "time": "18:30",
+  "slot": "18:30",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
