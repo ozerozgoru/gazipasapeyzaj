@@ -1,0 +1,137 @@
+{
+  "topic": "Az bakım gerektiren bahçeler nasıl tasarlanır?",
+  "category": "egitici",
+  "cover_headline": "*Az bakım* bahçeler: 5 adım",
+  "subtitle": "Kış aylarında su tasarrufu sağlayan, dayanıklı bitkilerle minimal bakım",
+  "cover_image_query": "drought tolerant garden",
+  "cover_ai_prompt": "Photorealistic open-air garden in Gazipaşa winter, sandy‑loam soil, drought‑tolerant plants like Lavandula angustifolia, Rosmarinus officinalis, Olea europaea, natural stone pathways, corten steel benches, low sun angle, soft shadows, no people, no logos, Mediterranean context, high detail render",
+  "slides": [
+    {
+      "title": "Toprak ve drenaj planlaması",
+      "text": "Kireçli toprakta hafif kum ekleyerek drenajı artırın; suyun hızlı akması kök çürümesini önler.",
+      "image_query": "soil drainage garden",
+      "ai_prompt": "Winter garden bed with light sandy amendment on calcareous soil, visible drainage pipes, natural stone edging, low camera angle, soft winter light, no humans, photorealistic landscape render",
+      "scene": "Reels: sabit kamera, yavaş pan"
+    },
+    {
+      "title": "Su tasarrufu sağlayan sulama",
+      "text": "Damlama sulama sistemleri, bitki kök bölgesine doğrudan su verir; su kaybını en aza indirir.",
+      "image_query": "drip irrigation garden",
+      "ai_prompt": "Close‑up of drip irrigation tubing laid among drought‑tolerant shrubs, winter light, muted colors, natural stone mulch, photorealistic render, no people",
+      "scene": "Reels: sabit kamera, yavaş pan"
+    },
+    {
+      "title": "Yerel ve kurak dayanıklı bitkiler",
+      "text": "Lavandula angustifolia, Rosmarinus officinalis ve Olea europaea gibi otları seçin; az su ve bakım ister.",
+      "image_query": "lavender rosemary olive garden",
+      "ai_prompt": "Mediterranean garden showing lavender rows, rosemary bushes, an olive tree, winter sky, natural stone paths, corten accents, photorealistic, no humans",
+      "scene": "Reels: sabit kamera, yavaş pan"
+    },
+    {
+      "title": "Çok yıllı ve sukulent örtüler",
+      "text": "Agave attenuata ve Sedum spp. gibi sukulentler toprak örtüsü sağlar, yabani otları baskılar.",
+      "image_query": "agave sedum groundcover",
+      "ai_prompt": "Groundcover of Agave attenuata rosettes and Sedum low mats on rocky soil, winter lighting, natural stone mulch, photorealistic landscape, no people",
+      "scene": "Reels: sabit kamera, yavaş pan"
+    },
+    {
+      "title": "Dayanıklı doğal taş ve oturma alanları",
+      "text": "Corten çelik ve doğal taş banklar, düşük bakım gerektirir; kışın da estetik görünür.",
+      "image_query": "corten steel stone seating garden",
+      "ai_prompt": "Winter garden seating area with corten steel bench, natural stone slab, surrounding drought‑tolerant plants, soft diffuse light, photorealistic, no humans",
+      "scene": "Reels: sabit kamera, yavaş pan"
+    }
+  ],
+  "caption": "Az bakım gerektiren bir bahçe, kışın bile huzur verir. Toprak ve drenajı iyileştirerek suyun hızlı akmasını sağlayın, damlama sulama ile su tüketimini azaltın, Lavanta, Biberiye ve Zeytin gibi yerel otları tercih edin. Sukulent örtüler yabani otları baskılar, sert yapılar ise kış boyunca estetik kalır. Bu adımlarla bahçeniz düşük bakım, yüksek dayanıklılık kazanır. Sizin bahçenizde hangi düşük bakım bitkisi öne çıkmalı? EN: Low‑maintenance garden design for winter resilience.",
+  "cta": "Siz bahçenizde hangi düşük bakım bitkisini tercih ederdiniz?",
+  "hashtags": [
+    "#Gazipaşa",
+    "#PeyzajTasarımı",
+    "#AzBakım",
+    "#AkdenizPeyzaj"
+  ],
+  "summary": "Doğru toprak, sulama, bitki ve sert yapı seçimiyle az bakım bahçeniz kışa hazır.",
+  "stories": [
+    {
+      "time": "09:00",
+      "type": "bilgi",
+      "title": "Kışa uygun bitki: Lavanta",
+      "text": "Lavandula angustifolia, soğukta çiçek açar, suyu az tüketir.",
+      "image_query": "lavender garden winter",
+      "ai_prompt": "Winter garden scene with blooming lavender (Lavandula angustifolia) under soft light, frosty ground, natural stone border, photorealistic, no people",
+      "options": []
+    },
+    {
+      "time": "13:00",
+      "type": "etkilesim",
+      "title": "Bitki seçimi",
+      "text": "Aşağıdaki seçeneklerden hangisi sizin bahçenizde daha çok yer almalı?",
+      "options": [
+        "Lavanta",
+        "Zeytin"
+      ],
+      "image_query": "garden plant options",
+      "ai_prompt": "Split screen garden showing left side with dense lavender rows, right side with mature olive tree, winter ambience, natural stone path, photorealistic, no people"
+    },
+    {
+      "time": "21:00",
+      "type": "tanitim",
+      "title": "Az bakım bahçenizi planlayın",
+      "text": "Kışa dayanıklı, su tasarruflu tasarım için bize DM’den ulaşın.",
+      "image_query": "minimalist garden winter",
+      "ai_prompt": "Minimalist winter garden with drought‑tolerant plants, natural stone walkway, corten bench, soft evening light, photorealistic, no humans",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [],
+  "reject": false,
+  "pillar": "egitici",
+  "plan_source": "takvim",
+  "plan_topic": "Az bakım gerektiren bahçeler nasıl tasarlanır?",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "AnnieSpratt",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/succulent-escheveria-plant-1031033/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Efraimstochter",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/granules-stones-pebbles-pebble-233750/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Shutterbug26",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/background-clean-connection-1239373/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "akirEVarga",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/bee-insect-pollinator-resting-eye-10368436/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Jonny_Joka",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/greece-lefkada-coast-island-nature-6773683/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "realworkhard",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/sculpture-metal-rusty-rusted-99484/"
+    }
+  ],
+  "final_caption": "Az bakım gerektiren bir bahçe, kışın bile huzur verir. Toprak ve drenajı iyileştirerek suyun hızlı akmasını sağlayın, damlama sulama ile su tüketimini azaltın, Lavanta, Biberiye ve Zeytin gibi yerel otları tercih edin. Sukulent örtüler yabani otları baskılar, sert yapılar ise kış boyunca estetik kalır. Bu adımlarla bahçeniz düşük bakım, yüksek dayanıklılık kazanır. Sizin bahçenizde hangi düşük bakım bitkisi öne çıkmalı? EN: Low‑maintenance garden design for winter resilience.\n\nGAZİPAŞA PEYZAJ | Doğadan ilham, tasarımla yaşam.\nPeyzaj tasarımı · Uygulama · Bakım · Hafriyat ve mini ekskavatör\nGazipaşa · Alanya · Antalya · Projeleriniz için DM\n\nGörseller temsilidir. Fotoğraf: Pixabay.\n\n#GazipaşaPeyzaj #Gazipaşa #PeyzajTasarımı #AzBakım #AkdenizPeyzaj",
+  "kind": "post",
+  "time": "19:00",
+  "slot": "19:00",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

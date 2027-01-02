@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "time": "13:00",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "13:00",
+    "type": "etkilesim",
+    "title": "Bitki seçimi",
+    "text": "Aşağıdaki seçeneklerden hangisi sizin bahçenizde daha çok yer almalı?",
+    "options": [
+      "Lavanta",
+      "Zeytin"
+    ],
+    "image_query": "garden plant options",
+    "ai_prompt": "Split screen garden showing left side with dense lavender rows, right side with mature olive tree, winter ambience, natural stone path, photorealistic, no people"
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "marri63",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/snail-plant-foliage-nature-green-8577681/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Az bakım gerektiren bahçeler nasıl tasarlanır?"
+}

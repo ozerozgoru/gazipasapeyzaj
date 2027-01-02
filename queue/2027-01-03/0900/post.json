@@ -1,0 +1,23 @@
+{
+  "kind": "story",
+  "time": "09:00",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:00",
+    "type": "bilgi",
+    "title": "Kışa uygun bitki: Lavanta",
+    "text": "Lavandula angustifolia, soğukta çiçek açar, suyu az tüketir.",
+    "image_query": "lavender garden winter",
+    "ai_prompt": "Winter garden scene with blooming lavender (Lavandula angustifolia) under soft light, frosty ground, natural stone border, photorealistic, no people",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "Letiha",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/lavender-snow-winter-1159622/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Az bakım gerektiren bahçeler nasıl tasarlanır?"
+}

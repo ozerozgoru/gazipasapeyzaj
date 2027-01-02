@@ -1,0 +1,18 @@
+{
+  "kind": "story",
+  "time": "21:00",
+  "story_type": "tanitim",
+  "story": {
+    "time": "21:00",
+    "type": "tanitim",
+    "title": "Az bakım bahçenizi planlayın",
+    "text": "Kışa dayanıklı, su tasarruflu tasarım için bize DM’den ulaşın.",
+    "image_query": "minimalist garden winter",
+    "ai_prompt": "Minimalist winter garden with drought‑tolerant plants, natural stone walkway, corten bench, soft evening light, photorealistic, no humans",
+    "options": []
+  },
+  "credit": null,
+  "approved": true,
+  "instagram": null,
+  "topic": "Az bakım gerektiren bahçeler nasıl tasarlanır?"
+}
