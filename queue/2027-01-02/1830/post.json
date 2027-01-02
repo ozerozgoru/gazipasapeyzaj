@@ -94,6 +94,14 @@
   "time": "18:30",
   "slot": "18:30",
   "approved": true,
-  "instagram": null,
-  "ai_generated": false
+  "instagram": {
+    "media_id": "18094446914286314",
+    "published_at": "2027-01-02T18:37:36.664166+03:00",
+    "permalink": "https://www.instagram.com/p/Dhstyd7DVYt/",
+    "image_urls": [
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/gazipasapeyzaj@eee08ca3ab586fd360f64ba9929866c94b4ef85c/queue/2027-01-02/1830/00_cover.jpg"
+    ]
+  },
+  "ai_generated": false,
+  "attempts": 1
 }
